@@ -21,6 +21,12 @@ Never commit secrets or share them in chat. If using Telegram instead, omit both
 4. Open [Actions](https://github.com/rs-ragul/H1-ScopeWatch/actions), select **H1 ScopeWatch**, click **Run workflow**, tick **Test API and alert delivery without scanning all programs**, then run. A successful test sends a notification and does not alter the scope baseline.
 5. Run again with the test option unchecked, or wait for the scheduled scan. The first baseline records existing scopes without treating them as new. Later changes trigger alerts. Unavailable programs are retried.
 
+## Signal Directory
+
+The separate **HackerOne Signal Directory** workflow refreshes a public-program directory every day at 07:03 IST (01:33 UTC), subject to GitHub scheduling delays. It also supports manual runs from [Actions](https://github.com/rs-ragul/H1-ScopeWatch/actions/workflows/signal-directory.yml).
+
+After the first successful run, open [the Signal directory](signal-directory/README.md) or [download the CSV](signal-directory/programs.csv). Programs are sorted by minimum Signal, with explicit no-requirement programs first and unavailable requirements last. Both bounty and non-bounty public programs are included, with submission state. No personal eligibility, private program names, or credentials are published. The existing scope monitor remains separate.
+
 ## Schedule and limits
 
 - At minutes 7 and 37 each hour; GitHub schedules can be delayed or skipped under load.
