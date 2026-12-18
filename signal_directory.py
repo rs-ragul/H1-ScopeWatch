@@ -75,6 +75,16 @@ def md_safe(value):
     return text
 
 
+def detail_attributes(response):
+    """Accept both documented JSON:API wrapper and live unwrapped object."""
+    if not isinstance(response, dict):
+        raise ValueError("Invalid response object")
+    resource = response.get("data", response)
+    if not isinstance(resource, dict) or not isinstance(resource.get("attributes"), dict):
+        raise ValueError("Invalid detail resource")
+    return resource["attributes"]
+
+
 def collect(client):
     rows, seen = [], set()
     total = failed = 0
@@ -87,9 +97,7 @@ def collect(client):
         seen.add(handle)
         total += 1
         try:
-            detail = client.get(BASE + "programs/" + quote(handle, safe=""))["data"]["attributes"]
-            if not isinstance(detail, dict):
-                raise ValueError("Invalid program details")
+            detail = detail_attributes(client.get(BASE + "programs/" + quote(handle, safe="")))
             row = build_row(attributes, detail)
             if row is not None:
                 rows.append(row)
@@ -98,7 +106,10 @@ def collect(client):
                 raise
             failed += 1
             rows.append(initial)
-            print(f"::warning::Could not verify Signal for public program {quote(handle, safe='')}.", flush=True)
+            reason = str(exc)
+            if not (reason.startswith("HackerOne HTTP ") and reason[len("HackerOne HTTP "):].isdigit()):
+                reason = type(exc).__name__
+            print(f"::warning::Could not verify Signal for public program {quote(handle, safe='')} ({reason}).", flush=True)
     if not rows or all(r["signal_status"] == "Unknown" for r in rows):
         raise RuntimeError("No verified Signal requirements; refusing to replace directory")
     return sorted(rows, key=sort_key), total, failed
