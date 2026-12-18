@@ -1,7 +1,7 @@
 import unittest
 import tempfile
 from pathlib import Path
-from signal_directory import build_row, collect, csv_safe, signal_requirement, sort_key, write_directory
+from signal_directory import build_row, collect, csv_safe, detail_attributes, signal_requirement, sort_key, write_directory
 
 def attrs(handle, signal=None, state="public_mode"):
     return {"handle": handle, "name": handle, "state": state, "offers_bounties": True,
@@ -33,6 +33,13 @@ class DirectoryTests(unittest.TestCase):
                 output = (Path(dest) / name).read_text()
                 self.assertNotIn("remaining_trial_reports", output)
                 self.assertNotIn("987", output)
+    def test_live_unwrapped_details(self):
+        a = attrs("koho", 1.0)
+        self.assertEqual(detail_attributes({"id": "123", "type": "program", "attributes": a}), a)
+        self.assertEqual(detail_attributes({"data": {"attributes": a}}), a)
+        with self.assertRaises(ValueError):
+            detail_attributes({"errors": []})
+
     def test_partial_failure(self):
         class FakeClient:
             def pages(self, path):
