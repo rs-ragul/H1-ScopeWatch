@@ -1,0 +1,53 @@
+name: HackerOne Signal API Diagnostic
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/signal-api-probe.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check official API response format
+        env:
+          H1_API_USERNAME: ${{ secrets.H1_API_USERNAME }}
+          H1_API_TOKEN: ${{ secrets.H1_API_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request, urllib.error
+          auth = base64.b64encode((os.environ["H1_API_USERNAME"] + ":" + os.environ["H1_API_TOKEN"]).encode()).decode()
+          base = "https://api.hackerone.com/v1/hackers/"
+          def request(path):
+              try:
+                  req = urllib.request.Request(base + path, headers={"Authorization":"Basic "+auth, "Accept":"application/json"})
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      result = json.load(r)
+                      print(path.split("?")[0], "HTTP", r.status, "object:", type(result).__name__)
+                      return result
+              except urllib.error.HTTPError as exc:
+                  print(path.split("?")[0], "HTTP", exc.code)
+              except Exception as exc:
+                  print(path.split("?")[0], type(exc).__name__)
+              return None
+          listing = request("programs?page%5Bsize%5D=1")
+          if isinstance(listing, dict):
+              print("Listing data type:", type(listing.get("data")).__name__)
+          for handle in ("koho", "github"):
+              result = request("programs/"+handle)
+              if not isinstance(result, dict):
+                  continue
+              data = result.get("data")
+              print("Detail data type:", type(data).__name__)
+              if isinstance(data, dict):
+                  a = data.get("attributes")
+                  print("Attributes type:", type(a).__name__)
+                  if isinstance(a, dict):
+                      sr = a.get("submission_requirements")
+                      print("Has submission requirements:", "submission_requirements" in a)
+                      print("Requirement object type:", type(sr).__name__)
+                      print("Has Signal key:", isinstance(sr,dict) and "signal_requirement" in sr)
+                      print("Has state and handle:", "state" in a, "handle" in a)
+          PY
