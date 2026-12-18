@@ -1,0 +1,41 @@
+name: HackerOne Signal Directory
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'signal_directory.py'
+      - 'test_signal_directory.py'
+      - '.github/workflows/signal-directory.yml'
+  schedule:
+    - cron: '33 1 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: h1-scopewatch
+  cancel-in-progress: false
+jobs:
+  directory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Offline tests
+        run: python3 -m unittest -v test_signal_directory.py
+      - name: Retrieve and organize public program requirements
+        env:
+          H1_API_USERNAME: ${{ secrets.H1_API_USERNAME }}
+          H1_API_TOKEN: ${{ secrets.H1_API_TOKEN }}
+        run: python3 signal_directory.py
+      - name: Publish sorted directory
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add signal-directory/README.md signal-directory/programs.csv
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh HackerOne public Signal directory'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
