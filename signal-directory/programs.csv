@@ -1,0 +1,594 @@
+﻿program,handle,program_type,submission_state,signal_status,minimum_signal,url
+Apache Kafka (European Commission - DIGIT),apache_kafka_h1c,Bug bounty,paused,No requirement,,https://hackerone.com/apache_kafka_h1c
+FileZilla (European Commission - DIGIT),filezilla_h1c,Bug bounty,paused,No requirement,,https://hackerone.com/filezilla_h1c
+Midpoint (European Commission - DIGIT),midpoint_h1c,Bug bounty,paused,No requirement,,https://hackerone.com/midpoint_h1c
+PuTTY (European Commission - DIGIT),putty_h1c,Bug bounty,paused,No requirement,,https://hackerone.com/putty_h1c
+VLC (European Commission - DIGIT),vlc_h1c,Bug bounty,paused,No requirement,,https://hackerone.com/vlc_h1c
+1win,1win_com,Bug bounty,open,Required,-1.0,https://hackerone.com/1win_com
+Affirm,affirm,Bug bounty,open,Required,-1.0,https://hackerone.com/affirm
+Alibaba BBP,alibaba,Bug bounty,paused,Required,-1.0,https://hackerone.com/alibaba
+BILL VDP,bill_vdp,Non-bounty / VDP,open,Required,-1.0,https://hackerone.com/bill_vdp
+Cloudflare Public Bug Bounty,cloudflare,Bug bounty,open,Required,-1.0,https://hackerone.com/cloudflare
+Crypto.com,crypto,Bug bounty,open,Required,-1.0,https://hackerone.com/crypto
+delight.im,delight_im,Non-bounty / VDP,paused,Required,-1.0,https://hackerone.com/delight_im
+Fastly VDP,fastly-vdp,Non-bounty / VDP,open,Required,-1.0,https://hackerone.com/fastly-vdp
+Khan Academy,khanacademy,Non-bounty / VDP,open,Required,-1.0,https://hackerone.com/khanacademy
+Kubernetes,kubernetes,Bug bounty,open,Required,-1.0,https://hackerone.com/kubernetes
+Nutanix,nutanix,Non-bounty / VDP,open,Required,-1.0,https://hackerone.com/nutanix
+Raivo,raivo,Non-bounty / VDP,paused,Required,-1.0,https://hackerone.com/raivo
+RATELIMITED,ratelimited,Non-bounty / VDP,paused,Required,-1.0,https://hackerone.com/ratelimited
+SIX Group,six-group,Bug bounty,open,Required,-1.0,https://hackerone.com/six-group
+Upserve ,upserve,Bug bounty,paused,Required,-1.0,https://hackerone.com/upserve
+6sense VDP,6sense-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/6sense-vdp
+ABB Information Systems Ltd,abb,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/abb
+Abercrombie & Fitch Bug Bounty,abercrombie_fitch_bbp,Bug bounty,open,Required,0.0,https://hackerone.com/abercrombie_fitch_bbp
+Abercrombie & Fitch Management Co.,abercrombie_fitch,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/abercrombie_fitch
+ABN AMRO Bank VDP,abn_amro_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/abn_amro_vdp
+Adevinta,adevinta_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/adevinta_vdp
+Aeromexico VDP,aeromexico_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/aeromexico_vdp
+Aiven Ltd,aiven_ltd,Bug bounty,paused,Required,0.0,https://hackerone.com/aiven_ltd
+Algolia,algolia,Bug bounty,paused,Required,0.0,https://hackerone.com/algolia
+Alibaba VDP,alibaba_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/alibaba_vdp
+Alohi,alohi,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/alohi
+ALSCO,alsco,Bug bounty,open,Required,0.0,https://hackerone.com/alsco
+Alshaya,alshaya,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/alshaya
+Amitree Inc,amitree_inc,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/amitree_inc
+Anywhere Real Estate,anywhererealestate,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/anywhererealestate
+AODocs,aodocs,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/aodocs
+Aon,aon,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/aon
+APNIC,apnic,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/apnic
+arkadiyt-projects,arkadiyt-projects,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/arkadiyt-projects
+Assa Abloy Americas,assa_abloy_americas,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/assa_abloy_americas
+Autodesk,autodesk,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/autodesk
+Automattic,automattic,Bug bounty,open,Required,0.0,https://hackerone.com/automattic
+Avalara,avalara,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/avalara
+Aven (Response),aven_response,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/aven_response
+Badoo,badoo,Bug bounty,paused,Required,0.0,https://hackerone.com/badoo
+Baird,baird_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/baird_vdp
+Banco BMG VDP,banco_bmg,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/banco_bmg
+Best Buy,bestbuy,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/bestbuy
+BlackRock,blackrock,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/blackrock
+Blend Labs,blend-labs,Bug bounty,open,Required,0.0,https://hackerone.com/blend-labs
+Bose (VDP),bose_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/bose_vdp
+Brightspeed,brightspeed,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/brightspeed
+BTFS,btfs,Bug bounty,paused,Required,0.0,https://hackerone.com/btfs
+Bumba,bumba_bbp,Bug bounty,open,Required,0.0,https://hackerone.com/bumba_bbp
+Bykea,bykea,Bug bounty,open,Required,0.0,https://hackerone.com/bykea
+Callsign,callsign,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/callsign
+Canada Goose Inc.,canada_goose_inc,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/canada_goose_inc
+Capital One,capital-one,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/capital-one
+Capital One Bug Bounty,capital-one-bounty,Bug bounty,open,Required,0.0,https://hackerone.com/capital-one-bounty
+Caterpillar,caterpillar,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/caterpillar
+CBRE,cbre,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/cbre
+Cedars-Sinai,cedars-sinai,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/cedars-sinai
+Central Security Project,central-security-project,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/central-security-project
+CERT/CC,cert,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/cert
+CFP Time,cfptime,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/cfptime
+Chaturbate,chaturbate,Bug bounty,open,Required,0.0,https://hackerone.com/chaturbate
+Chia Network,chia_network,Bug bounty,open,Required,0.0,https://hackerone.com/chia_network
+Chorus,chorus_jg4l2,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/chorus_jg4l2
+Cirrus Insight,cirrusinsight,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/cirrusinsight
+Citi Group,citi_group,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/citi_group
+City of Los Angeles,city_of_los_angeles_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/city_of_los_angeles_vdp
+Clarivate,clarivate,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/clarivate
+"Coalition, Inc.",coalition,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/coalition
+CodeIgniter,codeigniter,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/codeigniter
+Cognition,cognition,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/cognition
+Cognizant,cognizant,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/cognizant
+CoinDCX Vulnerability Disclosure,coindcx_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/coindcx_vdp
+CoinMate.io,coinmate,Bug bounty,open,Required,0.0,https://hackerone.com/coinmate
+CompanyHub,companyhub,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/companyhub
+Compass,compass-bbp,Bug bounty,open,Required,0.0,https://hackerone.com/compass-bbp
+Concrete CMS,concretecms,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/concretecms
+Corebridge Financial,corebridge_financial,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/corebridge_financial
+Corporate Tools,corporatetools,Bug bounty,open,Required,0.0,https://hackerone.com/corporatetools
+Costco,costco,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/costco
+Courier,trycourier,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/trycourier
+Coursera,coursera,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/coursera
+Credit Karma,creditkarma,Bug bounty,open,Required,0.0,https://hackerone.com/creditkarma
+Crowdstrike,crowdstrike,Bug bounty,open,Required,0.0,https://hackerone.com/crowdstrike
+curl,curl,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/curl
+DailyPay VDP,dailypay_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/dailypay_vdp
+Daimler Truck,daimler_truck,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/daimler_truck
+Databricks,databricks,Bug bounty,open,Required,0.0,https://hackerone.com/databricks
+Deconf,deconf_com,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/deconf_com
+Deribit,deribit,Bug bounty,open,Required,0.0,https://hackerone.com/deribit
+DIB-VDP,dib-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/dib-vdp
+DigitalSellz,digitalsellz,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/digitalsellz
+Disclosure Assistance,disclosure-assistance,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/disclosure-assistance
+Discourse,discourse,Bug bounty,open,Required,0.0,https://hackerone.com/discourse
+Divvy Homes,divvy-homes,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/divvy-homes
+Django,django,Bug bounty,paused,Required,0.0,https://hackerone.com/django
+DocuSign,docusign,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/docusign
+DoorDash,doordash,Bug bounty,open,Required,0.0,https://hackerone.com/doordash
+Dropcontact,dropcontact,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/dropcontact
+Drugs.com,drugs_com,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/drugs_com
+DuckDuckGo,duckduckgo,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/duckduckgo
+Dust,dust,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/dust
+Dyson,dyson,Bug bounty,open,Required,0.0,https://hackerone.com/dyson
+Earny,earny,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/earny
+Ed,ed,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/ed
+eero,eero,Bug bounty,open,Required,0.0,https://hackerone.com/eero
+eMoney Advisor,emoney-advisor,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/emoney-advisor
+Endless Group,endless_group,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/endless_group
+Epic Games VDP,epicgames-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/epicgames-vdp
+Equifax-vdp,equifax,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/equifax
+ESLint,eslint,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/eslint
+Essity,essity,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/essity
+Expedia Group Bug Bounty,expediagroup_bbp,Bug bounty,paused,Required,0.0,https://hackerone.com/expediagroup_bbp
+Expedia Group VDP,expediagroup,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/expediagroup
+Experian,experian,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/experian
+ExpressionEngine,expressionengine,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/expressionengine
+FanDuel Response,fanduel-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/fanduel-vdp
+"Faraday, Inc.",faraday_inc,Bug bounty,open,Required,0.0,https://hackerone.com/faraday_inc
+Ferrero,ferrero,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/ferrero
+Fidelity,fidelity,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/fidelity
+Fifth Third Bank VDP,fifth_third_bank_vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/fifth_third_bank_vdp
+Fig,fig,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/fig
+Figma,figma,Bug bounty,open,Required,0.0,https://hackerone.com/figma
+FileZilla,filezilla,Bug bounty,paused,Required,0.0,https://hackerone.com/filezilla
+Finnair Vulnerability Disclosure,finnair_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/finnair_vdp
+FINRA Response,finra,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/finra
+Fiserv,fiserv,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/fiserv
+Flexport VDP,flexport_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/flexport_vdp
+Flickr,flickr,Bug bounty,open,Required,0.0,https://hackerone.com/flickr
+FloQast,floqast,Bug bounty,open,Required,0.0,https://hackerone.com/floqast
+ForeScout Technologies,forescout_technologies,Bug bounty,open,Required,0.0,https://hackerone.com/forescout_technologies
+FormAssembly,formassembly,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/formassembly
+Fresenius,fresenius,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/fresenius
+Front,fronthq,Bug bounty,open,Required,0.0,https://hackerone.com/fronthq
+GCash Vulnerability Disclosure,gcash_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/gcash_vdp
+General Motors,gm,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/gm
+GlassWire,glasswire,Bug bounty,paused,Required,0.0,https://hackerone.com/glasswire
+Global Payments,global-payments,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/global-payments
+Glovo,glovo,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/glovo
+Gmelius,gmelius,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/gmelius
+GoDaddy VDP,godaddy-vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/godaddy-vdp
+Goldman Sachs,goldmansachs,Bug bounty,open,Required,0.0,https://hackerone.com/goldmansachs
+GoodRx,goodrx,Bug bounty,open,Required,0.0,https://hackerone.com/goodrx
+Greenfly,greenfly,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/greenfly
+Greenhouse.io,greenhouse,Bug bounty,open,Required,0.0,https://hackerone.com/greenhouse
+Grindr,grindr,Bug bounty,open,Required,0.0,https://hackerone.com/grindr
+GSA Bounty,gsa_bbp,Bug bounty,paused,Required,0.0,https://hackerone.com/gsa_bbp
+Gymshark,gymshark,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/gymshark
+h1-ctf,h1-ctf,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/h1-ctf
+Hanno's projects,hannob,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/hannob
+HCL Software Inc.,hcl_software,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hcl_software
+Hemi VDP,hemi_labs_vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/hemi_labs_vdp
+Hertz VDP,hertz,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hertz
+Hotmart (VDP),hotmartvdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hotmartvdp
+HPE VDP,hpe_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hpe_vdp
+HubSpot,hubspot,Bug bounty,open,Required,0.0,https://hackerone.com/hubspot
+Hud App,hudapp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/hudapp
+Hy-Vee,hy-vee,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hy-vee
+Hyland Software,hyland_software,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hyland_software
+Ian Dunn,iandunn-projects,Bug bounty,paused,Required,0.0,https://hackerone.com/iandunn-projects
+Imgur,imgur,Bug bounty,paused,Required,0.0,https://hackerone.com/imgur
+ImpressCMS,impresscms,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/impresscms
+Inditex,inditex,Bug bounty,open,Required,0.0,https://hackerone.com/inditex
+inDrive,indrive,Bug bounty,open,Required,0.0,https://hackerone.com/indrive
+Infogram,infogram,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/infogram
+Informatica,informatica,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/informatica
+Insightly,insightly,Bug bounty,paused,Required,0.0,https://hackerone.com/insightly
+Inspectorio,inspectorio,Bug bounty,open,Required,0.0,https://hackerone.com/inspectorio
+Insulet Corporation,insulet_corporation,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/insulet_corporation
+Inter & Co. VDP,interco_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/interco_vdp
+Internet Bug Bounty,ibb,Bug bounty,paused,Required,0.0,https://hackerone.com/ibb
+Intuit,intuit_rdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/intuit_rdp
+InvestNext,investnext,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/investnext
+ION Group,ion,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/ion
+JamieWeb,jamieweb,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/jamieweb
+JetBlue,jetblue,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/jetblue
+JNJ Mobile,jnj_mobile,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/jnj_mobile
+John Deere,john-deere,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/john-deere
+Judge.me ,judgeme,Bug bounty,open,Required,0.0,https://hackerone.com/judgeme
+Kartpay,kartpay,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/kartpay
+Kaseya,kaseya,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/kaseya
+KAYAK,kayak,Bug bounty,open,Required,0.0,https://hackerone.com/kayak
+KeyBank,keybank,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/keybank
+KKR-VDP,kkr_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/kkr_vdp
+Krisp,krisp,Bug bounty,open,Required,0.0,https://hackerone.com/krisp
+Lark Technologies,lark_technologies,Bug bounty,open,Required,0.0,https://hackerone.com/lark_technologies
+LATAM Airlines,latamairlines,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/latamairlines
+LaunchDarkly,launchdarkly,Bug bounty,paused,Required,0.0,https://hackerone.com/launchdarkly
+lemlist,lemlist,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/lemlist
+Liberapay,liberapay,Bug bounty,paused,Required,0.0,https://hackerone.com/liberapay
+LibSass,libsass,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/libsass
+Lichess,lichess,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/lichess
+Linux Foundation Decentralized Trust,hyperledger,Bug bounty,paused,Required,0.0,https://hackerone.com/hyperledger
+Liverpool Victoria,liverpool_victoria,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/liverpool_victoria
+LogSnitch,logsnitch,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/logsnitch
+Lovable VDP,lovable-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/lovable-vdp
+Lowe's Companies VDP,lowes,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/lowes
+LPL Financial VDP,lpl_financial-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/lpl_financial-vdp
+Luminor,luminor,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/luminor
+LY Corporation,line,Bug bounty,paused,Required,0.0,https://hackerone.com/line
+M&T Bank Vulnerability Disclosure,mtb,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mtb
+Mailtime Technology Inc.,mailtime_technology_inc,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/mailtime_technology_inc
+MariaDB,mariadb,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/mariadb
+Mars,mars,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mars
+McGraw Hill,mcgrawhill,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mcgrawhill
+MCUboot,mcuboot,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/mcuboot
+Meesho,meesho_bbp,Bug bounty,open,Required,0.0,https://hackerone.com/meesho_bbp
+Mendix,mendix,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mendix
+Mintel,mintel,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mintel
+Mobile Vikings,mobilevikings,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/mobilevikings
+MobiSystems Ltd.,mobisystems_ltd,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/mobisystems_ltd
+MOD Supply Chain VDP,mod_supply_chain_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mod_supply_chain_vdp
+Modern Treasury,modern_treasury,Bug bounty,open,Required,0.0,https://hackerone.com/modern_treasury
+Monarch Money,monarch_money,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/monarch_money
+Mondelēz International,mondelez,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/mondelez
+Monero,monero,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/monero
+Moov,moov,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/moov
+MSCI,msci,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/msci
+MTN Group,mtn_group,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mtn_group
+Mueller Water Products (VDP),mueller_water_products_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mueller_water_products_vdp
+MUFG VDP,mufg-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mufg-vdp
+Myndr,myndr,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/myndr
+N45HT,n45ht,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/n45ht
+Navient Solutions LLC,navient_solutions,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/navient_solutions
+Nebius AI Vulnerability Disclosure,nebius_ai_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/nebius_ai_vdp
+Netflix,netflix,Bug bounty,open,Required,0.0,https://hackerone.com/netflix
+NetScaler Public Program,netscaler_public_program,Bug bounty,open,Required,0.0,https://hackerone.com/netscaler_public_program
+Nimiq,nimiq,Bug bounty,paused,Required,0.0,https://hackerone.com/nimiq
+Nintendo,nintendo,Bug bounty,open,Required,0.0,https://hackerone.com/nintendo
+NISC-VDP,nisc,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/nisc
+Nokogiri,nokogiri,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/nokogiri
+Nominet,nominet,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/nominet
+"Notion Labs, Inc.",notion,Bug bounty,open,Required,0.0,https://hackerone.com/notion
+OakNorth Bank,oaknorth_bank,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/oaknorth_bank
+OANDA,oanda,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/oanda
+Oasis Protocol Foundation,oasisprotocol,Bug bounty,paused,Required,0.0,https://hackerone.com/oasisprotocol
+Octopus Energy Group,octopus-energy,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/octopus-energy
+Ohio Secretary of State,ohiosecretaryofstate,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/ohiosecretaryofstate
+Omarchy,omarchy,Bug bounty,open,Required,0.0,https://hackerone.com/omarchy
+Omise,omise,Bug bounty,open,Required,0.0,https://hackerone.com/omise
+Omnicell,omnicell,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/omnicell
+On ,on,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/on
+OpenMage,openmage,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/openmage
+Oportun,oportun_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/oportun_vdp
+OPPO,oppo_bbp,Bug bounty,open,Required,0.0,https://hackerone.com/oppo_bbp
+Overloop,overloop,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/overloop
+ownCloud,owncloud,Bug bounty,paused,Required,0.0,https://hackerone.com/owncloud
+"OWOX, Inc.",owox,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/owox
+PagerDuty,pagerduty,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/pagerduty
+Palo Alto Software,palo_alto_software,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/palo_alto_software
+Paragon Initiative Enterprises,paragonie,Bug bounty,paused,Required,0.0,https://hackerone.com/paragonie
+passhash,passhash,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/passhash
+PayPal,paypal,Bug bounty,open,Required,0.0,https://hackerone.com/paypal
+Paystack Vulnerability Disclosure,paystack-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/paystack-vdp
+Peloton,peloton,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/peloton
+Penn Entertainment,penn_entertainment,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/penn_entertainment
+Pfizer,pfizer,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/pfizer
+Phabricator,phabricator,Bug bounty,open,Required,0.0,https://hackerone.com/phabricator
+Picsart,picsart,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/picsart
+Polygon Technology,polygon-technology,Bug bounty,open,Required,0.0,https://hackerone.com/polygon-technology
+Priceline,priceline,Bug bounty,open,Required,0.0,https://hackerone.com/priceline
+PRISM,prism_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/prism_vdp
+"ProductBoard, Inc.",productboard,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/productboard
+Prudential Financial,prudential-financial,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/prudential-financial
+PUBG,pubg,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/pubg
+Pushwoosh,pushwoosh,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/pushwoosh
+Python Cryptographic Authority,pyca,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/pyca
+QinetiQ Response,qinetiq,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/qinetiq
+R3,r3,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/r3
+Razorpay,razorpay,Bug bounty,open,Required,0.0,https://hackerone.com/razorpay
+RBKmoney,rbkmoney,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/rbkmoney
+Rebellion Defense,rebellion-defense,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/rebellion-defense
+Recreation.gov,recreation_gov_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/recreation_gov_vdp
+Regions Financial,regions_financial,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/regions_financial
+REI BBP,rei_bbp,Bug bounty,open,Required,0.0,https://hackerone.com/rei_bbp
+REI VDP,rei_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/rei_vdp
+Remitano,remitano,Bug bounty,paused,Required,0.0,https://hackerone.com/remitano
+Remitly,remitly,Bug bounty,open,Required,0.0,https://hackerone.com/remitly
+Render,render,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/render
+Replyify,replyify,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/replyify
+ResMed,resmed,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/resmed
+RGhost,rghost,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/rghost
+Ring,ring,Bug bounty,open,Required,0.0,https://hackerone.com/ring
+Ripio,ripio,Bug bounty,open,Required,0.0,https://hackerone.com/ripio
+Ro,ro,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/ro
+Robinhood Markets,robinhood_markets,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/robinhood_markets
+Robinhood Markets Bounty,robinhood,Bug bounty,open,Required,0.0,https://hackerone.com/robinhood
+SecNews,secnews,Bug bounty,paused,Required,0.0,https://hackerone.com/secnews
+Semtech,semtech,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/semtech
+Sheer,sheer_bbp,Bug bounty,paused,Required,0.0,https://hackerone.com/sheer_bbp
+SHEIN,shein,Bug bounty,open,Required,0.0,https://hackerone.com/shein
+SideFX,sidefx,Bug bounty,paused,Required,0.0,https://hackerone.com/sidefx
+Simple Poll,simple_poll,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/simple_poll
+SingleStore,singlestore,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/singlestore
+SKALE Network,skale_network,Bug bounty,paused,Required,0.0,https://hackerone.com/skale_network
+SMTP2GO BBP,smtp2go,Bug bounty,open,Required,0.0,https://hackerone.com/smtp2go
+Snapchat,snapchat,Bug bounty,open,Required,0.0,https://hackerone.com/snapchat
+Solidus,solidus,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/solidus
+Sony,sony,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/sony
+Sorare,sorare,Bug bounty,open,Required,0.0,https://hackerone.com/sorare
+Spell,spell,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/spell
+Staging.every.org,stagingdoteverydotorg,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/stagingdoteverydotorg
+Standard Notes,standard_notes,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/standard_notes
+Streak,streak_com,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/streak_com
+Stripchat,stripchat,Bug bounty,open,Required,0.0,https://hackerone.com/stripchat
+Stripo Inc,stripo,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/stripo
+Sweatco Ltd,sweatco_ltd,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/sweatco_ltd
+Taxwell VDP,taxwell-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/taxwell-vdp
+TD Bank Group,td-bank,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/td-bank
+Temu,temu,Bug bounty,open,Required,0.0,https://hackerone.com/temu
+Tenable,tenable,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/tenable
+Teradici,teradici,Bug bounty,paused,Required,0.0,https://hackerone.com/teradici
+Tesco,tesco,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/tesco
+The Browser Company of NYC,bcny,Bug bounty,open,Required,0.0,https://hackerone.com/bcny
+Thomson Reuters,thomsonreuters-public,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/thomsonreuters-public
+TikTok,tiktok,Bug bounty,open,Required,0.0,https://hackerone.com/tiktok
+Tines (VDP),tines_automation_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/tines_automation_vdp
+TomTom,tomtom,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/tomtom
+Top Echelon Software,top_echelon_software,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/top_echelon_software
+Tor,torproject,Bug bounty,open,Required,0.0,https://hackerone.com/torproject
+Toyota,toyota,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/toyota
+TransUnion LLC,transunion,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/transunion
+Treasury Board of Canada Secretariat/Secrétariat du Conseil du Trésor du Canada,tbs-sct,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/tbs-sct
+Trellix,trellix,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/trellix
+Trendyol,trendyol,Bug bounty,open,Required,0.0,https://hackerone.com/trendyol
+Trip.com,trip_com,Bug bounty,open,Required,0.0,https://hackerone.com/trip_com
+Truist Financial,truist_financial,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/truist_financial
+Tucows (VDP),tucows_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/tucows_vdp
+U.S. Department of State,us-department-of-state,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/us-department-of-state
+U.S. General Services Administration,gsa_vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/gsa_vdp
+Uber,uber,Bug bounty,open,Required,0.0,https://hackerone.com/uber
+Uniti,unitigroup,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/unitigroup
+UPS VDP,ups,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/ups
+USPS - United States Postal Service,usps,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/usps
+Vanguard,vanguard,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/vanguard
+Varonis,varonis,Bug bounty,open,Required,0.0,https://hackerone.com/varonis
+"Vectra AI, Inc. (Response)",vectra_ai_vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/vectra_ai_vdp
+Veeam,veeam,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/veeam
+Vendasta,vendasta,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/vendasta
+Vercel Sandbox,vercel_sandbox,Bug bounty,paused,Required,0.0,https://hackerone.com/vercel_sandbox
+Verisk VDP,verisk_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/verisk_vdp
+VF Corporation - VDP,vf-corporation-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/vf-corporation-vdp
+Via,ridewithvia,Bug bounty,open,Required,0.0,https://hackerone.com/ridewithvia
+Vodafone Oman,vodafone_oman,Bug bounty,open,Required,0.0,https://hackerone.com/vodafone_oman
+Vueling,vueling_vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/vueling_vdp
+Walt.io,walt_io,Bug bounty,open,Required,0.0,https://hackerone.com/walt_io
+Wealthsimple,wealthsimple,Bug bounty,open,Required,0.0,https://hackerone.com/wealthsimple
+Weblate,weblate,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/weblate
+WebSummit,websummit,Bug bounty,paused,Required,0.0,https://hackerone.com/websummit
+Wells Fargo Bounty,wellsfargo-bbp,Bug bounty,open,Required,0.0,https://hackerone.com/wellsfargo-bbp
+WHO COVID-19 Mobile App,who-covid-19-mobile-app,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/who-covid-19-mobile-app
+WINK,wink_jq3al,Bug bounty,paused,Required,0.0,https://hackerone.com/wink_jq3al
+WordPoints,wordpoints,Bug bounty,paused,Required,0.0,https://hackerone.com/wordpoints
+Worklytics,worklytics,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/worklytics
+Worldpay,worldpay,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/worldpay
+WP API,wp-api,Bug bounty,paused,Required,0.0,https://hackerone.com/wp-api
+XP Inc Vulnerability Disclosure,xp_inc_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/xp_inc_vdp
+Y Combinator,ycombinator,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/ycombinator
+Yoti,yoti,Bug bounty,open,Required,0.0,https://hackerone.com/yoti
+Zebra VDP,zebra_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/zebra_vdp
+Zurich Insurance,zurich-insurance,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/zurich-insurance
+ Esteé  Lauder,estee-lauder,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/estee-lauder
+3CX,3cx,Bug bounty,open,Required,1.0,https://hackerone.com/3cx
+Acronis,acronis,Bug bounty,open,Required,1.0,https://hackerone.com/acronis
+Aegean Airlines Vulnerability Disclosure,aegean_airlines_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/aegean_airlines_vdp
+Agoda Public,agoda-public,Bug bounty,open,Required,1.0,https://hackerone.com/agoda-public
+Agoric,agoric,Bug bounty,paused,Required,1.0,https://hackerone.com/agoric
+Airbnb,airbnb,Bug bounty,open,Required,1.0,https://hackerone.com/airbnb
+Allegion,allegion,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/allegion
+Alvosec,alvosec,Bug bounty,paused,Required,1.0,https://hackerone.com/alvosec
+Anker,anker,Bug bounty,open,Required,1.0,https://hackerone.com/anker
+Arkose Labs,arkose_labs,Bug bounty,open,Required,1.0,https://hackerone.com/arkose_labs
+Aspen,aspen,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/aspen
+AT&T,att,Bug bounty,open,Required,1.0,https://hackerone.com/att
+Audible,audible,Bug bounty,open,Required,1.0,https://hackerone.com/audible
+BankUnited,bankunited,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/bankunited
+Basecamp,basecamp,Bug bounty,open,Required,1.0,https://hackerone.com/basecamp
+Bime,bime,Bug bounty,paused,Required,1.0,https://hackerone.com/bime
+bitaccess,bitaccess,Bug bounty,paused,Required,1.0,https://hackerone.com/bitaccess
+BitMEX,bitmex,Bug bounty,open,Required,1.0,https://hackerone.com/bitmex
+Bitwarden,bitwarden,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/bitwarden
+Booking.com,bookingcom,Bug bounty,open,Required,1.0,https://hackerone.com/bookingcom
+Boozt Fashion AB,boozt,Bug bounty,open,Required,1.0,https://hackerone.com/boozt
+Box BB,box_private,Bug bounty,open,Required,1.0,https://hackerone.com/box_private
+British Airways VDP,british_airways_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/british_airways_vdp
+Bumble,bumble,Bug bounty,open,Required,1.0,https://hackerone.com/bumble
+Bybit Fintech Ltd,bybit_fintech,Bug bounty,open,Required,1.0,https://hackerone.com/bybit_fintech
+Chainlink,chainlink,Bug bounty,open,Required,1.0,https://hackerone.com/chainlink
+Circle,circle-bbp,Bug bounty,open,Required,1.0,https://hackerone.com/circle-bbp
+CLEAR,clear,Bug bounty,open,Required,1.0,https://hackerone.com/clear
+Clear Street Disclosure Program,clear_street_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/clear_street_vdp
+Cloud Software Group,csg-public,Bug bounty,open,Required,1.0,https://hackerone.com/csg-public
+Coinbase,coinbase,Bug bounty,open,Required,1.0,https://hackerone.com/coinbase
+CoinSpot,coinspot,Bug bounty,open,Required,1.0,https://hackerone.com/coinspot
+Copper,copper,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/copper
+Cosmos,cosmos,Bug bounty,paused,Required,1.0,https://hackerone.com/cosmos
+Coupang,coupang,Bug bounty,open,Required,1.0,https://hackerone.com/coupang
+Coupang Taiwan,coupang_tw,Bug bounty,paused,Required,1.0,https://hackerone.com/coupang_tw
+CS Money,cs_money,Bug bounty,open,Required,1.0,https://hackerone.com/cs_money
+DefectDojo,defectdojo,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/defectdojo
+Discover VDP,discover-vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/discover-vdp
+Doppler,doppler,Bug bounty,open,Required,1.0,https://hackerone.com/doppler
+Early Warning,early_warning,Bug bounty,open,Required,1.0,https://hackerone.com/early_warning
+Elastic,elastic,Bug bounty,open,Required,1.0,https://hackerone.com/elastic
+Enjin,enjin,Bug bounty,paused,Required,1.0,https://hackerone.com/enjin
+Epic Games,epicgames,Bug bounty,open,Required,1.0,https://hackerone.com/epicgames
+Eternal,eternal,Bug bounty,open,Required,1.0,https://hackerone.com/eternal
+EXNESS,exness,Bug bounty,open,Required,1.0,https://hackerone.com/exness
+Exodus,exodus,Bug bounty,open,Required,1.0,https://hackerone.com/exodus
+Fastify,fastify,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/fastify
+Fertitta Entertainment,fertitta_entertainment,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/fertitta_entertainment
+FetLife,fetlife,Bug bounty,open,Required,1.0,https://hackerone.com/fetlife
+Files.com,files,Bug bounty,open,Required,1.0,https://hackerone.com/files
+Flipkart,flipkart,Bug bounty,open,Required,1.0,https://hackerone.com/flipkart
+Ford,ford,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/ford
+Freshworks ,freshworks,Bug bounty,paused,Required,1.0,https://hackerone.com/freshworks
+Gener8,gener8,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/gener8
+GetYourGuide VDP,getyourguide_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/getyourguide_vdp
+GitLab,gitlab,Bug bounty,open,Required,1.0,https://hackerone.com/gitlab
+GoCardless Bug Bounty Program,gocardless_bbp,Bug bounty,paused,Required,1.0,https://hackerone.com/gocardless_bbp
+GoCD,gocd,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/gocd
+Gogo VDP,gogo_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/gogo_vdp
+Grab,grab,Bug bounty,open,Required,1.0,https://hackerone.com/grab
+Hack The Box,hack_the_box,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/hack_the_box
+Helium,helium,Bug bounty,paused,Required,1.0,https://hackerone.com/helium
+Hexagon-VDP,hexagon_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/hexagon_vdp
+Hilton,hilton,Bug bounty,open,Required,1.0,https://hackerone.com/hilton
+Hiro,hiro,Bug bounty,paused,Required,1.0,https://hackerone.com/hiro
+Home Bargains,homebargains,Bug bounty,paused,Required,1.0,https://hackerone.com/homebargains
+Homebrew,homebrew,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/homebrew
+HYPR,hypr-corp,Bug bounty,open,Required,1.0,https://hackerone.com/hypr-corp
+Instacart,instacart,Bug bounty,open,Required,1.0,https://hackerone.com/instacart
+"Invision Power Services, Inc.",ips,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/ips
+IRCCloud,irccloud,Bug bounty,paused,Required,1.0,https://hackerone.com/irccloud
+Itaú Unibanco,itau_unibanco,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/itau_unibanco
+Kiwi.com,kiwicom,Bug bounty,open,Required,1.0,https://hackerone.com/kiwicom
+KIWI.KI GmbH,kiwi-ki,Bug bounty,paused,Required,1.0,https://hackerone.com/kiwi-ki
+KOHO,koho,Bug bounty,open,Required,1.0,https://hackerone.com/koho
+Kraken Tech (VDP),kraken-tech,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/kraken-tech
+Legal Robot,legalrobot,Bug bounty,paused,Required,1.0,https://hackerone.com/legalrobot
+LinkedIn,linkedin,Bug bounty,open,Required,1.0,https://hackerone.com/linkedin
+Localize,localizejs,Bug bounty,paused,Required,1.0,https://hackerone.com/localizejs
+Logitech,logitech,Bug bounty,open,Required,1.0,https://hackerone.com/logitech
+Lyst,lyst,Bug bounty,open,Required,1.0,https://hackerone.com/lyst
+Magic Eden,magic-eden,Bug bounty,open,Required,1.0,https://hackerone.com/magic-eden
+MainWP,mainwp,Bug bounty,paused,Required,1.0,https://hackerone.com/mainwp
+Malwarebytes,malwarebytes,Bug bounty,paused,Required,1.0,https://hackerone.com/malwarebytes
+Mapbox,mapbox,Bug bounty,paused,Required,1.0,https://hackerone.com/mapbox
+MapsMarker.com e.U.,mapsmarker_com_e_u,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/mapsmarker_com_e_u
+Marriott Bug Bounty Program,marriott,Bug bounty,open,Required,1.0,https://hackerone.com/marriott
+Matomo,matomo,Bug bounty,paused,Required,1.0,https://hackerone.com/matomo
+Mavenlink,mavenlink,Bug bounty,paused,Required,1.0,https://hackerone.com/mavenlink
+MercadoLibre,mercadolibre,Bug bounty,open,Required,1.0,https://hackerone.com/mercadolibre
+Mergify,mergify,Bug bounty,open,Required,1.0,https://hackerone.com/mergify
+MetaMask,metamask,Bug bounty,paused,Required,1.0,https://hackerone.com/metamask
+Moneybird,moneybird,Bug bounty,open,Required,1.0,https://hackerone.com/moneybird
+MoonPay ,moonpay,Bug bounty,open,Required,1.0,https://hackerone.com/moonpay
+Mozilla,mozilla,Bug bounty,paused,Required,1.0,https://hackerone.com/mozilla
+NBA Public Bug Bounty,nba-public,Bug bounty,open,Required,1.0,https://hackerone.com/nba-public
+Neon,neon_bbp,Bug bounty,open,Required,1.0,https://hackerone.com/neon_bbp
+Newegg,newegg,Bug bounty,open,Required,1.0,https://hackerone.com/newegg
+Nextcloud,nextcloud,Bug bounty,open,Required,1.0,https://hackerone.com/nextcloud
+Node.js,nodejs,Bug bounty,open,Required,1.0,https://hackerone.com/nodejs
+Nuri,nuri,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/nuri
+OKG,okg,Bug bounty,open,Required,1.0,https://hackerone.com/okg
+Palantir Public,palantir_public,Bug bounty,open,Required,1.0,https://hackerone.com/palantir_public
+Panther Labs,panther_labs,Bug bounty,paused,Required,1.0,https://hackerone.com/panther_labs
+Payoneer,payoneer,Bug bounty,open,Required,1.0,https://hackerone.com/payoneer
+PepsiCo VDP,pepsico_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/pepsico_vdp
+PhonePe,phonepe_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/phonepe_vdp
+phpBB,phpbb,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/phpbb
+Ping Identity,pingidentity,Bug bounty,open,Required,1.0,https://hackerone.com/pingidentity
+pixiv,pixiv,Bug bounty,open,Required,1.0,https://hackerone.com/pixiv
+Plaid,plaid,Bug bounty,open,Required,1.0,https://hackerone.com/plaid
+Planet Labs,planet-labs,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/planet-labs
+PlayStation,playstation,Bug bounty,open,Required,1.0,https://hackerone.com/playstation
+Playtika,playtika,Bug bounty,open,Required,1.0,https://hackerone.com/playtika
+PornBox,pornbox,Bug bounty,open,Required,1.0,https://hackerone.com/pornbox
+Privy (Bounty),privy-bbp,Bug bounty,open,Required,1.0,https://hackerone.com/privy-bbp
+Publitas,publitas,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/publitas
+Quora,quora,Bug bounty,open,Required,1.0,https://hackerone.com/quora
+Reddit,reddit,Bug bounty,paused,Required,1.0,https://hackerone.com/reddit
+Redis VDP,redis-vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/redis-vdp
+Redox,redox_bbp,Bug bounty,open,Required,1.0,https://hackerone.com/redox_bbp
+Revive Adserver,revive_adserver,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/revive_adserver
+Roblox,roblox,Bug bounty,open,Required,1.0,https://hackerone.com/roblox
+Rockstar Games,rockstargames,Bug bounty,open,Required,1.0,https://hackerone.com/rockstargames
+RubyGems,rubygems,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/rubygems
+S-Pankki,s-pankki,Bug bounty,open,Required,1.0,https://hackerone.com/s-pankki
+Shopify,shopify,Bug bounty,open,Required,1.0,https://hackerone.com/shopify
+Shutterfly VDP,shutterfly_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/shutterfly_vdp
+Slack,slack,Bug bounty,open,Required,1.0,https://hackerone.com/slack
+Smartsheet (VDP),smartsheet_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/smartsheet_vdp
+Smule,smule,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/smule
+Starbucks,starbucks,Bug bounty,open,Required,1.0,https://hackerone.com/starbucks
+Starbucks China,starbucks_china,Bug bounty,open,Required,1.0,https://hackerone.com/starbucks_china
+Starbucks Japan,starbucks_japan,Bug bounty,open,Required,1.0,https://hackerone.com/starbucks_japan
+Starling Bank VDP,starling_bank,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/starling_bank
+Stellar.org,stellar,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/stellar
+StopTheHacker,stopthehacker,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/stopthehacker
+Stripe,stripe,Bug bounty,open,Required,1.0,https://hackerone.com/stripe
+Supabase,supabase,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/supabase
+Syfe,syfe_bbp,Bug bounty,open,Required,1.0,https://hackerone.com/syfe_bbp
+The Walt Disney Company,disney,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/disney
+Thnks,thnks,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/thnks
+Tinder,tinder,Bug bounty,open,Required,1.0,https://hackerone.com/tinder
+Traffic Factory,trafficfactory,Bug bounty,paused,Required,1.0,https://hackerone.com/trafficfactory
+TRON DAO,tron_dao,Bug bounty,open,Required,1.0,https://hackerone.com/tron_dao
+Twilio,twilio,Bug bounty,open,Required,1.0,https://hackerone.com/twilio
+Ubiquiti Inc.,ui,Bug bounty,open,Required,1.0,https://hackerone.com/ui
+Udemy,udemy,Bug bounty,open,Required,1.0,https://hackerone.com/udemy
+Unico IDtech,unico_idtech,Bug bounty,open,Required,1.0,https://hackerone.com/unico_idtech
+Unikrn,unikrn,Bug bounty,paused,Required,1.0,https://hackerone.com/unikrn
+UPchieve,upchieve,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/upchieve
+UpHabit,uphabit,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/uphabit
+Urban Company,urbancompany,Bug bounty,open,Required,1.0,https://hackerone.com/urbancompany
+Urban Dictionary,urbandictionary,Bug bounty,paused,Required,1.0,https://hackerone.com/urbandictionary
+Valve,valve,Bug bounty,open,Required,1.0,https://hackerone.com/valve
+Vercel,vercel,Bug bounty,open,Required,1.0,https://hackerone.com/vercel
+Vercel Open Source,vercel-open-source,Bug bounty,paused,Required,1.0,https://hackerone.com/vercel-open-source
+WakaTime,wakatime,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/wakatime
+WellHive,wellhive,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/wellhive
+Whatnot,whatnot,Bug bounty,open,Required,1.0,https://hackerone.com/whatnot
+Whoop Bug Bounty,whoop_bug_bounty,Bug bounty,open,Required,1.0,https://hackerone.com/whoop_bug_bounty
+"WisdomTree, Inc.",wisdomtree,Bug bounty,open,Required,1.0,https://hackerone.com/wisdomtree
+Wolt,wolt,Bug bounty,open,Required,1.0,https://hackerone.com/wolt
+WordPress,wordpress,Bug bounty,open,Required,1.0,https://hackerone.com/wordpress
+XVIDEOS,xvideos,Bug bounty,open,Required,1.0,https://hackerone.com/xvideos
+Yelp,yelp,Bug bounty,open,Required,1.0,https://hackerone.com/yelp
+Yuga Labs,yuga_labs,Bug bounty,open,Required,1.0,https://hackerone.com/yuga_labs
+Zabbix,zabbix,Bug bounty,paused,Required,1.0,https://hackerone.com/zabbix
+Zooplus,zooplus,Bug bounty,open,Required,1.0,https://hackerone.com/zooplus
+FanDuel,fanduel,Bug bounty,open,Required,1.5,https://hackerone.com/fanduel
+Deriv.com,deriv,Bug bounty,open,Required,2.0,https://hackerone.com/deriv
+Flutter UK&I,flutteruki,Bug bounty,open,Required,2.0,https://hackerone.com/flutteruki
+HackerOne,security,Bug bounty,open,Required,2.0,https://hackerone.com/security
+Hyatt Hotels,hyatt,Bug bounty,open,Required,2.0,https://hackerone.com/hyatt
+KHealth,khealth,Bug bounty,open,Required,2.0,https://hackerone.com/khealth
+Klarna,klarna,Bug bounty,open,Required,2.0,https://hackerone.com/klarna
+PortSwigger Web Security,portswigger,Bug bounty,open,Required,2.0,https://hackerone.com/portswigger
+Scopely,scopely,Bug bounty,open,Required,2.0,https://hackerone.com/scopely
+Spotify,spotify,Bug bounty,open,Required,2.0,https://hackerone.com/spotify
+Verily Life Sciences,verily_life_sciences,Bug bounty,open,Required,2.0,https://hackerone.com/verily_life_sciences
+23andMe Bug Bounty,23andme_bbp,Bug bounty,open,Required,3.0,https://hackerone.com/23andme_bbp
+8x8,8x8-bounty,Bug bounty,open,Required,3.0,https://hackerone.com/8x8-bounty
+Arc,arc-bbp,Bug bounty,open,Required,3.0,https://hackerone.com/arc-bbp
+"Braze, Inc.",braze_inc,Bug bounty,open,Required,3.0,https://hackerone.com/braze_inc
+Evernote,evernote,Bug bounty,open,Required,3.0,https://hackerone.com/evernote
+GitHub,github,Bug bounty,open,Required,3.0,https://hackerone.com/github
+Live Nation,live_nation,Bug bounty,open,Required,3.0,https://hackerone.com/live_nation
+Tools for Humanity,toolsforhumanity,Bug bounty,open,Required,3.0,https://hackerone.com/toolsforhumanity
+Vimeo,vimeo,Bug bounty,open,Required,3.0,https://hackerone.com/vimeo
+Visa,visa,Bug bounty,open,Required,3.0,https://hackerone.com/visa
+Semrush,semrush,Bug bounty,open,Required,3.2,https://hackerone.com/semrush
+Anduril Industries,anduril_industries,Bug bounty,open,Required,4.0,https://hackerone.com/anduril_industries
+Banco Plata,banco_plata,Bug bounty,open,Required,4.0,https://hackerone.com/banco_plata
+Northern.tech,northerntechhq,Bug bounty,paused,Required,4.0,https://hackerone.com/northerntechhq
+Wickr,wickr,Bug bounty,open,Required,4.0,https://hackerone.com/wickr
+Airtable,airtable,Bug bounty,open,Required,5.0,https://hackerone.com/airtable
+Superhuman (formerly Grammarly),superhuman,Bug bounty,open,Required,5.0,https://hackerone.com/superhuman
+Vodafone,vodafone,Non-bounty / VDP,open,Required,5.0,https://hackerone.com/vodafone
+Dynatrace,dynatrace,Bug bounty,paused,Required,6.0,https://hackerone.com/dynatrace
+MongoDB,mongodb,Bug bounty,open,Required,6.0,https://hackerone.com/mongodb
+Brave Software,brave,Bug bounty,open,Required,7.0,https://hackerone.com/brave
+AIG,aig,Non-bounty / VDP,open,Unknown,,https://hackerone.com/aig
+Amazon Vulnerability Research Program,amazonvrp,Bug bounty,open,Unknown,,https://hackerone.com/amazonvrp
+Anthropic,anthropic,Bug bounty,open,Unknown,,https://hackerone.com/anthropic
+Anthropic Model Safety,anthropic-model-safety,Non-bounty / VDP,open,Unknown,,https://hackerone.com/anthropic-model-safety
+AWS VDP,aws_vdp,Non-bounty / VDP,open,Unknown,,https://hackerone.com/aws_vdp
+Beiersdorf,beiersdorf,Non-bounty / VDP,open,Unknown,,https://hackerone.com/beiersdorf
+Cornershop,cornershop,Bug bounty,paused,Unknown,,https://hackerone.com/cornershop
+d-you App & German EUDI Wallet Ecosystem,common_codes,Bug bounty,open,Unknown,,https://hackerone.com/common_codes
+FantasyTote,fantasytote,Non-bounty / VDP,paused,Unknown,,https://hackerone.com/fantasytote
+Henkel,henkel_vdp,Non-bounty / VDP,open,Unknown,,https://hackerone.com/henkel_vdp
+hostinger ,hostinger,Bug bounty,open,Unknown,,https://hackerone.com/hostinger
+IBM,ibm,Non-bounty / VDP,open,Unknown,,https://hackerone.com/ibm
+"Merck & Co., Inc., Rahway, NJ, USA",msd,Non-bounty / VDP,open,Unknown,,https://hackerone.com/msd
+Parrot Sec,parrot_sec,Non-bounty / VDP,paused,Unknown,,https://hackerone.com/parrot_sec
+People Interactive,people_interactive,Non-bounty / VDP,paused,Unknown,,https://hackerone.com/people_interactive
+Rocket.Chat,rocket_chat,Non-bounty / VDP,paused,Unknown,,https://hackerone.com/rocket_chat
+Ruby,ruby,Bug bounty,open,Unknown,,https://hackerone.com/ruby
+Ruby on Rails,rails,Non-bounty / VDP,open,Unknown,,https://hackerone.com/rails
+ServiceNow Disclosure,servicenow-disclosure,Non-bounty / VDP,open,Unknown,,https://hackerone.com/servicenow-disclosure
+shopify-scripts,shopify-scripts,Bug bounty,paused,Unknown,,https://hackerone.com/shopify-scripts
+SpaceXSI,spacexsi,Bug bounty,open,Unknown,,https://hackerone.com/spacexsi
+Superbet,superbet,Bug bounty,open,Unknown,,https://hackerone.com/superbet
+U.S. Dept Of Defense,deptofdefense,Non-bounty / VDP,open,Unknown,,https://hackerone.com/deptofdefense
+Version Cake,versioncake,Non-bounty / VDP,open,Unknown,,https://hackerone.com/versioncake
+Xiaomi,xiaomi,Bug bounty,open,Unknown,,https://hackerone.com/xiaomi
