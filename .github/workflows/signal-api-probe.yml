@@ -39,6 +39,13 @@ jobs:
               result = request("programs/"+handle)
               if not isinstance(result, dict):
                   continue
+              # Print keys/types only, never values from account-specific fields.
+              print("Root keys:", [k for k in result.keys() if isinstance(k,str) and k.replace("_","").isalnum() and len(k)<65][:40])
+              for k in ("attributes", "program", "team", "errors", "submission_requirements"):
+                  v = result.get(k)
+                  print("Root", k, "type:", type(v).__name__)
+                  if isinstance(v,dict):
+                      print("Nested known keys:", [x for x in ("data","attributes","handle","state","submission_requirements","signal_requirement") if x in v])
               data = result.get("data")
               print("Detail data type:", type(data).__name__)
               if isinstance(data, dict):
