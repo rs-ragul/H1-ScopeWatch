@@ -173,6 +173,11 @@ def save(state):
     tmp.replace(STATE)
 
 
+def scan_exit_code(total, failed, delivery_failed):
+    """Fail on alert delivery errors or when more than 5% of programs fail."""
+    return int(delivery_failed > 0 or total <= 0 or failed * 100 > total * 5)
+
+
 def main():
     for name in ("H1_API_USERNAME", "H1_API_TOKEN"):
         if not os.environ.get(name):
@@ -197,11 +202,13 @@ def main():
         save(state)
     baseline_keys = set(state.get("baseline_keys", []))
     failed = 0
+    delivery_failed = 0
     for program in programs:
         handle = program["handle"]
         # Only hashed public metadata reaches the repository. Private programs never queried.
         key = fingerprint(handle)
         old = state["programs"].get(key)
+        stage = "scope fetch"
         try:
             assets = client.pages(f"programs/{quote(handle, safe='')}/structured_scopes", scope=True)
             bounty = program.get("offers_bounties") is True
@@ -214,14 +221,23 @@ def main():
                 if bounty and not old["bounty"]:
                     messages.insert(0, "PROGRAM NOW OFFERS BOUNTIES")
             if messages:
+                stage = "notification delivery"
                 body = "\n\n".join(messages)
                 notify(f"H1 ScopeWatch — {handle}\n\n{body}\n\nhttps://hackerone.com/{quote(handle, safe='')}", f"H1 ScopeWatch — {handle} ({len(messages)} changes)")
+            stage = "state save"
             state["programs"][key] = {"bounty": bounty, "scopes": current}
             save(state)
         except (RuntimeError, ValueError, KeyError, TypeError) as exc:
             failed += 1
-            print(f"A public program could not be fully checked ({type(exc).__name__}); keeping its previous state.", flush=True)
-            # Authentication failures are global; avoid repeating them for every program.
+            if stage == "notification delivery":
+                delivery_failed += 1
+            if stage == "state save":
+                raise
+            # Only log safe error details, never credentials or API response bodies.
+            detail = str(exc)
+            if not (detail.startswith("HackerOne HTTP ") and detail[len("HackerOne HTTP "):].isdigit()):
+                detail = type(exc).__name__
+            print(f"::warning::{quote(handle, safe='')} — {stage} failed ({detail}); retry on next scan.", flush=True)
             if isinstance(exc, RuntimeError) and str(exc) == "HackerOne HTTP 401":
                 raise
     if not state["initialized"] and failed < len(programs):
@@ -229,7 +245,9 @@ def main():
         state["initialized"] = True
         save(state)
     print(f"Completed {len(programs) - failed}/{len(programs)} public programs.", flush=True)
-    return int(failed > 0)
+    if failed:
+        print(f"::warning::{failed} program(s) incomplete; {delivery_failed} notification delivery failure(s). Previously saved snapshots are retained.", flush=True)
+    return scan_exit_code(len(programs), failed, delivery_failed)
 
 
 if __name__ == "__main__":
