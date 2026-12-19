@@ -1,6 +1,6 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-18 14:19 UTC**
+Last checked: **2026-12-19 06:55 UTC**
 
 Public programs listed: **593** · Public candidates: 593 · Detail request failures: 0
 
@@ -15,17 +15,16 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | Minimum Signal | Programs |
 |---|---:|
 | No requirement | 5 |
-| -1.0 | 15 |
-| 0.0 | 345 |
-| 1.0 | 171 |
+| -1.0 | 14 |
+| 0.0 | 346 |
+| 1.0 | 170 |
 | 1.5 | 1 |
 | 2.0 | 10 |
 | 3.0 | 10 |
 | 3.2 | 1 |
 | 4.0 | 4 |
-| 5.0 | 3 |
+| 5.0 | 5 |
 | 6.0 | 2 |
-| 7.0 | 1 |
 | Unknown / unavailable | 25 |
 
 
@@ -47,7 +46,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Affirm](https://hackerone.com/affirm) | Bug bounty | open | -1.0 |
 | [Alibaba BBP](https://hackerone.com/alibaba) | Bug bounty | paused | -1.0 |
 | [BILL VDP](https://hackerone.com/bill_vdp) | Non-bounty / VDP | open | -1.0 |
-| [Cloudflare Public Bug Bounty](https://hackerone.com/cloudflare) | Bug bounty | open | -1.0 |
 | [Crypto.com](https://hackerone.com/crypto) | Bug bounty | open | -1.0 |
 | [delight.im](https://hackerone.com/delight_im) | Non-bounty / VDP | paused | -1.0 |
 | [Fastly VDP](https://hackerone.com/fastly-vdp) | Non-bounty / VDP | open | -1.0 |
@@ -115,6 +113,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Citi Group](https://hackerone.com/citi_group) | Non-bounty / VDP | open | 0.0 |
 | [City of Los Angeles](https://hackerone.com/city_of_los_angeles_vdp) | Non-bounty / VDP | open | 0.0 |
 | [Clarivate](https://hackerone.com/clarivate) | Non-bounty / VDP | open | 0.0 |
+| [Cloudflare Public Bug Bounty](https://hackerone.com/cloudflare) | Bug bounty | open | 0.0 |
 | [Coalition, Inc.](https://hackerone.com/coalition) | Non-bounty / VDP | open | 0.0 |
 | [CodeIgniter](https://hackerone.com/codeigniter) | Non-bounty / VDP | paused | 0.0 |
 | [Cognition](https://hackerone.com/cognition) | Non-bounty / VDP | open | 0.0 |
@@ -543,7 +542,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [S-Pankki](https://hackerone.com/s-pankki) | Bug bounty | open | 1.0 |
 | [Shopify](https://hackerone.com/shopify) | Bug bounty | open | 1.0 |
 | [Shutterfly VDP](https://hackerone.com/shutterfly_vdp) | Non-bounty / VDP | open | 1.0 |
-| [Slack](https://hackerone.com/slack) | Bug bounty | open | 1.0 |
 | [Smartsheet (VDP)](https://hackerone.com/smartsheet_vdp) | Non-bounty / VDP | open | 1.0 |
 | [Smule](https://hackerone.com/smule) | Non-bounty / VDP | paused | 1.0 |
 | [Starbucks](https://hackerone.com/starbucks) | Bug bounty | open | 1.0 |
@@ -641,6 +639,8 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | Program | Type | Submissions | Minimum Signal |
 |---|---|---|---:|
 | [Airtable](https://hackerone.com/airtable) | Bug bounty | open | 5.0 |
+| [Brave Software](https://hackerone.com/brave) | Bug bounty | paused | 5.0 |
+| [Slack](https://hackerone.com/slack) | Bug bounty | open | 5.0 |
 | [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) | Bug bounty | open | 5.0 |
 | [Vodafone](https://hackerone.com/vodafone) | Non-bounty / VDP | open | 5.0 |
 
@@ -650,12 +650,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 |---|---|---|---:|
 | [Dynatrace](https://hackerone.com/dynatrace) | Bug bounty | paused | 6.0 |
 | [MongoDB](https://hackerone.com/mongodb) | Bug bounty | open | 6.0 |
-
-## Minimum Signal 7.0
-
-| Program | Type | Submissions | Minimum Signal |
-|---|---|---|---:|
-| [Brave Software](https://hackerone.com/brave) | Bug bounty | open | 7.0 |
 
 ## Unknown
 

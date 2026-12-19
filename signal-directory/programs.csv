@@ -8,7 +8,6 @@ VLC (European Commission - DIGIT),vlc_h1c,Bug bounty,paused,No requirement,,http
 Affirm,affirm,Bug bounty,open,Required,-1.0,https://hackerone.com/affirm
 Alibaba BBP,alibaba,Bug bounty,paused,Required,-1.0,https://hackerone.com/alibaba
 BILL VDP,bill_vdp,Non-bounty / VDP,open,Required,-1.0,https://hackerone.com/bill_vdp
-Cloudflare Public Bug Bounty,cloudflare,Bug bounty,open,Required,-1.0,https://hackerone.com/cloudflare
 Crypto.com,crypto,Bug bounty,open,Required,-1.0,https://hackerone.com/crypto
 delight.im,delight_im,Non-bounty / VDP,paused,Required,-1.0,https://hackerone.com/delight_im
 Fastly VDP,fastly-vdp,Non-bounty / VDP,open,Required,-1.0,https://hackerone.com/fastly-vdp
@@ -71,6 +70,7 @@ Cirrus Insight,cirrusinsight,Non-bounty / VDP,paused,Required,0.0,https://hacker
 Citi Group,citi_group,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/citi_group
 City of Los Angeles,city_of_los_angeles_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/city_of_los_angeles_vdp
 Clarivate,clarivate,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/clarivate
+Cloudflare Public Bug Bounty,cloudflare,Bug bounty,open,Required,0.0,https://hackerone.com/cloudflare
 "Coalition, Inc.",coalition,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/coalition
 CodeIgniter,codeigniter,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/codeigniter
 Cognition,cognition,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/cognition
@@ -494,7 +494,6 @@ RubyGems,rubygems,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/rubyg
 S-Pankki,s-pankki,Bug bounty,open,Required,1.0,https://hackerone.com/s-pankki
 Shopify,shopify,Bug bounty,open,Required,1.0,https://hackerone.com/shopify
 Shutterfly VDP,shutterfly_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/shutterfly_vdp
-Slack,slack,Bug bounty,open,Required,1.0,https://hackerone.com/slack
 Smartsheet (VDP),smartsheet_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/smartsheet_vdp
 Smule,smule,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/smule
 Starbucks,starbucks,Bug bounty,open,Required,1.0,https://hackerone.com/starbucks
@@ -562,11 +561,12 @@ Banco Plata,banco_plata,Bug bounty,open,Required,4.0,https://hackerone.com/banco
 Northern.tech,northerntechhq,Bug bounty,paused,Required,4.0,https://hackerone.com/northerntechhq
 Wickr,wickr,Bug bounty,open,Required,4.0,https://hackerone.com/wickr
 Airtable,airtable,Bug bounty,open,Required,5.0,https://hackerone.com/airtable
+Brave Software,brave,Bug bounty,paused,Required,5.0,https://hackerone.com/brave
+Slack,slack,Bug bounty,open,Required,5.0,https://hackerone.com/slack
 Superhuman (formerly Grammarly),superhuman,Bug bounty,open,Required,5.0,https://hackerone.com/superhuman
 Vodafone,vodafone,Non-bounty / VDP,open,Required,5.0,https://hackerone.com/vodafone
 Dynatrace,dynatrace,Bug bounty,paused,Required,6.0,https://hackerone.com/dynatrace
 MongoDB,mongodb,Bug bounty,open,Required,6.0,https://hackerone.com/mongodb
-Brave Software,brave,Bug bounty,open,Required,7.0,https://hackerone.com/brave
 AIG,aig,Non-bounty / VDP,open,Unknown,,https://hackerone.com/aig
 Amazon Vulnerability Research Program,amazonvrp,Bug bounty,open,Unknown,,https://hackerone.com/amazonvrp
 Anthropic,anthropic,Bug bounty,open,Unknown,,https://hackerone.com/anthropic
