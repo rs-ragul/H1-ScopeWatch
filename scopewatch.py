@@ -2,6 +2,7 @@
 import base64
 import hashlib
 import json
+import math
 import os
 import smtplib
 import ssl
@@ -59,25 +60,25 @@ class Client:
         self.auth = "Basic " + base64.b64encode(f"{user}:{token}".encode()).decode()
         self.last_scope = 0.0
 
-    def get(self, url, scope=False):
+    def get(self, url, scope=False, *, attempts=5, timeout=30):
         parsed = urlparse(url)
         if parsed.scheme != "https" or parsed.netloc != "api.hackerone.com" or not parsed.path.startswith("/v1/hackers/"):
             raise ValueError("Unexpected pagination URL")
-        for attempt in range(5):
+        for attempt in range(attempts):
             if scope:
                 time.sleep(max(0, 1.55 - (time.monotonic() - self.last_scope)))
                 self.last_scope = time.monotonic()
             try:
                 req = Request(url, headers={"Authorization": self.auth, "Accept": "application/json"})
-                with urlopen(req, timeout=30) as response:
+                with urlopen(req, timeout=timeout) as response:
                     return json.load(response)
             except HTTPError as e:
-                if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
+                if e.code not in (429, 500, 502, 503, 504) or attempt == attempts - 1:
                     raise RuntimeError(f"HackerOne HTTP {e.code}") from None
                 wait = e.headers.get("Retry-After", "")
                 time.sleep(max(2 ** attempt * 2, int(wait) if wait.isdigit() else (60 if e.code == 429 else 0)))
             except (URLError, TimeoutError):
-                if attempt == 4:
+                if attempt == attempts - 1:
                     raise RuntimeError("HackerOne network error") from None
                 time.sleep(2 ** attempt * 2)
 
@@ -93,6 +94,46 @@ class Client:
             output.extend(data["data"])
             url = (data.get("links") or {}).get("next")
         return output
+
+
+def fetch_signal_requirement(client, handle):
+    """Best-effort live lookup; never make a scope alert depend on this metadata."""
+    try:
+        response = client.get(BASE + "programs/" + quote(handle, safe=""),
+                              attempts=1, timeout=10)
+        if not isinstance(response, dict):
+            return "Unavailable"
+        resource = response.get("data", response)
+        if not isinstance(resource, dict):
+            return "Unavailable"
+        attributes = resource.get("attributes")
+        if not isinstance(attributes, dict) or attributes.get("state") != "public_mode" or attributes.get("handle") != handle:
+            return "Unavailable"
+        requirements = attributes.get("submission_requirements")
+        if not isinstance(requirements, dict) or "signal_requirement" not in requirements:
+            return "Unavailable"
+        value = requirements["signal_requirement"]
+        if value is None:
+            return "No requirement"
+        if isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value) and -1 <= value <= 7:
+            return str(float(value))
+        return "Unavailable"
+    except Exception:
+        # Optional enrichment must not interrupt delivery or leak API response data.
+        print(f"::warning::Signal lookup unavailable for {quote(handle, safe='')}; sending scope alert anyway.", flush=True)
+        return "Unavailable"
+
+
+def format_scope_alert(client, program, messages):
+    handle = program["handle"]
+    signal = fetch_signal_requirement(client, handle)
+    bounty = program.get("offers_bounties")
+    program_type = "Bug bounty" if bounty is True else "Non-bounty / VDP" if bounty is False else "Unknown"
+    body = "\n\n".join(messages)
+    return (f"H1 ScopeWatch — {handle}\n"
+            f"Minimum Signal: {signal}\n"
+            f"Program type: {program_type}\n\n"
+            f"{body}\n\nhttps://hackerone.com/{quote(handle, safe='')}")
 
 
 def telegram(message):
@@ -222,8 +263,8 @@ def main():
                     messages.insert(0, "PROGRAM NOW OFFERS BOUNTIES")
             if messages:
                 stage = "notification delivery"
-                body = "\n\n".join(messages)
-                notify(f"H1 ScopeWatch — {handle}\n\n{body}\n\nhttps://hackerone.com/{quote(handle, safe='')}", f"H1 ScopeWatch — {handle} ({len(messages)} changes)")
+                notify(format_scope_alert(client, program, messages),
+                       f"H1 ScopeWatch — {handle} ({len(messages)} changes)")
             stage = "state save"
             state["programs"][key] = {"bounty": bounty, "scopes": current}
             save(state)
