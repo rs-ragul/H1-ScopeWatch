@@ -1,6 +1,6 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-20 07:03 UTC**
+Last checked: **2026-12-21 07:49 UTC**
 
 Public programs listed: **593** · Public candidates: 593 · Detail request failures: 0
 
@@ -16,8 +16,8 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 |---|---:|
 | No requirement | 5 |
 | -1.0 | 14 |
-| 0.0 | 346 |
-| 1.0 | 170 |
+| 0.0 | 345 |
+| 1.0 | 171 |
 | 1.5 | 1 |
 | 2.0 | 10 |
 | 3.0 | 10 |
@@ -113,7 +113,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Citi Group](https://hackerone.com/citi_group) | Non-bounty / VDP | open | 0.0 |
 | [City of Los Angeles](https://hackerone.com/city_of_los_angeles_vdp) | Non-bounty / VDP | open | 0.0 |
 | [Clarivate](https://hackerone.com/clarivate) | Non-bounty / VDP | open | 0.0 |
-| [Cloudflare Public Bug Bounty](https://hackerone.com/cloudflare) | Bug bounty | open | 0.0 |
 | [Coalition, Inc.](https://hackerone.com/coalition) | Non-bounty / VDP | open | 0.0 |
 | [CodeIgniter](https://hackerone.com/codeigniter) | Non-bounty / VDP | paused | 0.0 |
 | [Cognition](https://hackerone.com/cognition) | Non-bounty / VDP | open | 0.0 |
@@ -443,6 +442,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [CLEAR](https://hackerone.com/clear) | Bug bounty | open | 1.0 |
 | [Clear Street Disclosure Program](https://hackerone.com/clear_street_vdp) | Non-bounty / VDP | open | 1.0 |
 | [Cloud Software Group](https://hackerone.com/csg-public) | Bug bounty | open | 1.0 |
+| [Cloudflare Public Bug Bounty](https://hackerone.com/cloudflare) | Bug bounty | open | 1.0 |
 | [Coinbase](https://hackerone.com/coinbase) | Bug bounty | open | 1.0 |
 | [CoinSpot](https://hackerone.com/coinspot) | Bug bounty | open | 1.0 |
 | [Copper](https://hackerone.com/copper) | Non-bounty / VDP | paused | 1.0 |
@@ -471,7 +471,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [GetYourGuide VDP](https://hackerone.com/getyourguide_vdp) | Non-bounty / VDP | open | 1.0 |
 | [GitLab](https://hackerone.com/gitlab) | Bug bounty | open | 1.0 |
 | [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) | Bug bounty | paused | 1.0 |
-| [GoCD](https://hackerone.com/gocd) | Non-bounty / VDP | paused | 1.0 |
+| [GoCD](https://hackerone.com/gocd) | Non-bounty / VDP | open | 1.0 |
 | [Gogo VDP](https://hackerone.com/gogo_vdp) | Non-bounty / VDP | open | 1.0 |
 | [Grab](https://hackerone.com/grab) | Bug bounty | open | 1.0 |
 | [Hack The Box](https://hackerone.com/hack_the_box) | Non-bounty / VDP | open | 1.0 |

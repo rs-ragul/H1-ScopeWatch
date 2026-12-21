@@ -70,7 +70,6 @@ Cirrus Insight,cirrusinsight,Non-bounty / VDP,paused,Required,0.0,https://hacker
 Citi Group,citi_group,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/citi_group
 City of Los Angeles,city_of_los_angeles_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/city_of_los_angeles_vdp
 Clarivate,clarivate,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/clarivate
-Cloudflare Public Bug Bounty,cloudflare,Bug bounty,open,Required,0.0,https://hackerone.com/cloudflare
 "Coalition, Inc.",coalition,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/coalition
 CodeIgniter,codeigniter,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/codeigniter
 Cognition,cognition,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/cognition
@@ -395,6 +394,7 @@ Circle,circle-bbp,Bug bounty,open,Required,1.0,https://hackerone.com/circle-bbp
 CLEAR,clear,Bug bounty,open,Required,1.0,https://hackerone.com/clear
 Clear Street Disclosure Program,clear_street_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/clear_street_vdp
 Cloud Software Group,csg-public,Bug bounty,open,Required,1.0,https://hackerone.com/csg-public
+Cloudflare Public Bug Bounty,cloudflare,Bug bounty,open,Required,1.0,https://hackerone.com/cloudflare
 Coinbase,coinbase,Bug bounty,open,Required,1.0,https://hackerone.com/coinbase
 CoinSpot,coinspot,Bug bounty,open,Required,1.0,https://hackerone.com/coinspot
 Copper,copper,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/copper
@@ -423,7 +423,7 @@ Gener8,gener8,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/gener8
 GetYourGuide VDP,getyourguide_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/getyourguide_vdp
 GitLab,gitlab,Bug bounty,open,Required,1.0,https://hackerone.com/gitlab
 GoCardless Bug Bounty Program,gocardless_bbp,Bug bounty,paused,Required,1.0,https://hackerone.com/gocardless_bbp
-GoCD,gocd,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/gocd
+GoCD,gocd,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/gocd
 Gogo VDP,gogo_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/gogo_vdp
 Grab,grab,Bug bounty,open,Required,1.0,https://hackerone.com/grab
 Hack The Box,hack_the_box,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/hack_the_box
