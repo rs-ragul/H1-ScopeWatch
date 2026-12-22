@@ -1,6 +1,6 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-21 07:49 UTC**
+Last checked: **2026-12-22 07:57 UTC**
 
 Public programs listed: **593** · Public candidates: 593 · Detail request failures: 0
 
@@ -16,13 +16,13 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 |---|---:|
 | No requirement | 5 |
 | -1.0 | 14 |
-| 0.0 | 345 |
+| 0.0 | 344 |
 | 1.0 | 171 |
 | 1.5 | 1 |
 | 2.0 | 10 |
 | 3.0 | 10 |
 | 3.2 | 1 |
-| 4.0 | 4 |
+| 4.0 | 5 |
 | 5.0 | 5 |
 | 6.0 | 2 |
 | Unknown / unavailable | 25 |
@@ -79,7 +79,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [AODocs](https://hackerone.com/aodocs) | Non-bounty / VDP | paused | 0.0 |
 | [Aon](https://hackerone.com/aon) | Non-bounty / VDP | open | 0.0 |
 | [APNIC](https://hackerone.com/apnic) | Non-bounty / VDP | open | 0.0 |
-| [arkadiyt-projects](https://hackerone.com/arkadiyt-projects) | Non-bounty / VDP | open | 0.0 |
 | [Assa Abloy Americas](https://hackerone.com/assa_abloy_americas) | Non-bounty / VDP | open | 0.0 |
 | [Autodesk](https://hackerone.com/autodesk) | Non-bounty / VDP | open | 0.0 |
 | [Automattic](https://hackerone.com/automattic) | Bug bounty | open | 0.0 |
@@ -161,7 +160,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Expedia Group VDP](https://hackerone.com/expediagroup) | Non-bounty / VDP | open | 0.0 |
 | [Experian](https://hackerone.com/experian) | Non-bounty / VDP | open | 0.0 |
 | [ExpressionEngine](https://hackerone.com/expressionengine) | Non-bounty / VDP | open | 0.0 |
-| [FanDuel Response](https://hackerone.com/fanduel-vdp) | Non-bounty / VDP | open | 0.0 |
+| [FanDuel Response](https://hackerone.com/fanduel-vdp) | Non-bounty / VDP | paused | 0.0 |
 | [Faraday, Inc.](https://hackerone.com/faraday_inc) | Bug bounty | open | 0.0 |
 | [Ferrero](https://hackerone.com/ferrero) | Non-bounty / VDP | open | 0.0 |
 | [Fidelity](https://hackerone.com/fidelity) | Non-bounty / VDP | open | 0.0 |
@@ -218,7 +217,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Internet Bug Bounty](https://hackerone.com/ibb) | Bug bounty | paused | 0.0 |
 | [Intuit](https://hackerone.com/intuit_rdp) | Non-bounty / VDP | open | 0.0 |
 | [InvestNext](https://hackerone.com/investnext) | Non-bounty / VDP | paused | 0.0 |
-| [ION Group](https://hackerone.com/ion) | Non-bounty / VDP | open | 0.0 |
+| [ION Group](https://hackerone.com/ion) | Non-bounty / VDP | paused | 0.0 |
 | [JamieWeb](https://hackerone.com/jamieweb) | Non-bounty / VDP | paused | 0.0 |
 | [JetBlue](https://hackerone.com/jetblue) | Non-bounty / VDP | open | 0.0 |
 | [JNJ Mobile](https://hackerone.com/jnj_mobile) | Non-bounty / VDP | paused | 0.0 |
@@ -375,7 +374,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Tucows (VDP)](https://hackerone.com/tucows_vdp) | Non-bounty / VDP | open | 0.0 |
 | [U.S. Department of State](https://hackerone.com/us-department-of-state) | Non-bounty / VDP | open | 0.0 |
 | [U.S. General Services Administration](https://hackerone.com/gsa_vdp) | Non-bounty / VDP | paused | 0.0 |
-| [Uber](https://hackerone.com/uber) | Bug bounty | open | 0.0 |
+| [Uber](https://hackerone.com/uber) | Bug bounty | paused | 0.0 |
 | [Uniti](https://hackerone.com/unitigroup) | Non-bounty / VDP | open | 0.0 |
 | [UPS VDP](https://hackerone.com/ups) | Non-bounty / VDP | open | 0.0 |
 | [USPS - United States Postal Service](https://hackerone.com/usps) | Non-bounty / VDP | open | 0.0 |
@@ -587,7 +586,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 
 | Program | Type | Submissions | Minimum Signal |
 |---|---|---|---:|
-| [FanDuel](https://hackerone.com/fanduel) | Bug bounty | open | 1.5 |
+| [FanDuel](https://hackerone.com/fanduel) | Bug bounty | paused | 1.5 |
 
 ## Minimum Signal 2.0
 
@@ -598,7 +597,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [HackerOne](https://hackerone.com/security) | Bug bounty | open | 2.0 |
 | [Hyatt Hotels](https://hackerone.com/hyatt) | Bug bounty | open | 2.0 |
 | [KHealth](https://hackerone.com/khealth) | Bug bounty | open | 2.0 |
-| [Klarna](https://hackerone.com/klarna) | Bug bounty | open | 2.0 |
+| [Klarna](https://hackerone.com/klarna) | Bug bounty | paused | 2.0 |
 | [PortSwigger Web Security](https://hackerone.com/portswigger) | Bug bounty | open | 2.0 |
 | [Scopely](https://hackerone.com/scopely) | Bug bounty | open | 2.0 |
 | [Spotify](https://hackerone.com/spotify) | Bug bounty | open | 2.0 |
@@ -630,6 +629,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | Program | Type | Submissions | Minimum Signal |
 |---|---|---|---:|
 | [Anduril Industries](https://hackerone.com/anduril_industries) | Bug bounty | open | 4.0 |
+| [arkadiyt-projects](https://hackerone.com/arkadiyt-projects) | Non-bounty / VDP | open | 4.0 |
 | [Banco Plata](https://hackerone.com/banco_plata) | Bug bounty | open | 4.0 |
 | [Northern.tech](https://hackerone.com/northerntechhq) | Bug bounty | paused | 4.0 |
 | [Wickr](https://hackerone.com/wickr) | Bug bounty | open | 4.0 |
@@ -639,7 +639,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | Program | Type | Submissions | Minimum Signal |
 |---|---|---|---:|
 | [Airtable](https://hackerone.com/airtable) | Bug bounty | open | 5.0 |
-| [Brave Software](https://hackerone.com/brave) | Bug bounty | paused | 5.0 |
+| [Brave Software](https://hackerone.com/brave) | Bug bounty | open | 5.0 |
 | [Slack](https://hackerone.com/slack) | Bug bounty | open | 5.0 |
 | [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) | Bug bounty | open | 5.0 |
 | [Vodafone](https://hackerone.com/vodafone) | Non-bounty / VDP | open | 5.0 |

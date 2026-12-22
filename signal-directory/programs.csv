@@ -36,7 +36,6 @@ Anywhere Real Estate,anywhererealestate,Non-bounty / VDP,open,Required,0.0,https
 AODocs,aodocs,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/aodocs
 Aon,aon,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/aon
 APNIC,apnic,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/apnic
-arkadiyt-projects,arkadiyt-projects,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/arkadiyt-projects
 Assa Abloy Americas,assa_abloy_americas,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/assa_abloy_americas
 Autodesk,autodesk,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/autodesk
 Automattic,automattic,Bug bounty,open,Required,0.0,https://hackerone.com/automattic
@@ -118,7 +117,7 @@ Expedia Group Bug Bounty,expediagroup_bbp,Bug bounty,paused,Required,0.0,https:/
 Expedia Group VDP,expediagroup,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/expediagroup
 Experian,experian,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/experian
 ExpressionEngine,expressionengine,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/expressionengine
-FanDuel Response,fanduel-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/fanduel-vdp
+FanDuel Response,fanduel-vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/fanduel-vdp
 "Faraday, Inc.",faraday_inc,Bug bounty,open,Required,0.0,https://hackerone.com/faraday_inc
 Ferrero,ferrero,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/ferrero
 Fidelity,fidelity,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/fidelity
@@ -175,7 +174,7 @@ Inter & Co. VDP,interco_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone
 Internet Bug Bounty,ibb,Bug bounty,paused,Required,0.0,https://hackerone.com/ibb
 Intuit,intuit_rdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/intuit_rdp
 InvestNext,investnext,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/investnext
-ION Group,ion,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/ion
+ION Group,ion,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/ion
 JamieWeb,jamieweb,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/jamieweb
 JetBlue,jetblue,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/jetblue
 JNJ Mobile,jnj_mobile,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/jnj_mobile
@@ -332,7 +331,7 @@ Truist Financial,truist_financial,Non-bounty / VDP,open,Required,0.0,https://hac
 Tucows (VDP),tucows_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/tucows_vdp
 U.S. Department of State,us-department-of-state,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/us-department-of-state
 U.S. General Services Administration,gsa_vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/gsa_vdp
-Uber,uber,Bug bounty,open,Required,0.0,https://hackerone.com/uber
+Uber,uber,Bug bounty,paused,Required,0.0,https://hackerone.com/uber
 Uniti,unitigroup,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/unitigroup
 UPS VDP,ups,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/ups
 USPS - United States Postal Service,usps,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/usps
@@ -534,13 +533,13 @@ Yelp,yelp,Bug bounty,open,Required,1.0,https://hackerone.com/yelp
 Yuga Labs,yuga_labs,Bug bounty,open,Required,1.0,https://hackerone.com/yuga_labs
 Zabbix,zabbix,Bug bounty,paused,Required,1.0,https://hackerone.com/zabbix
 Zooplus,zooplus,Bug bounty,open,Required,1.0,https://hackerone.com/zooplus
-FanDuel,fanduel,Bug bounty,open,Required,1.5,https://hackerone.com/fanduel
+FanDuel,fanduel,Bug bounty,paused,Required,1.5,https://hackerone.com/fanduel
 Deriv.com,deriv,Bug bounty,open,Required,2.0,https://hackerone.com/deriv
 Flutter UK&I,flutteruki,Bug bounty,open,Required,2.0,https://hackerone.com/flutteruki
 HackerOne,security,Bug bounty,open,Required,2.0,https://hackerone.com/security
 Hyatt Hotels,hyatt,Bug bounty,open,Required,2.0,https://hackerone.com/hyatt
 KHealth,khealth,Bug bounty,open,Required,2.0,https://hackerone.com/khealth
-Klarna,klarna,Bug bounty,open,Required,2.0,https://hackerone.com/klarna
+Klarna,klarna,Bug bounty,paused,Required,2.0,https://hackerone.com/klarna
 PortSwigger Web Security,portswigger,Bug bounty,open,Required,2.0,https://hackerone.com/portswigger
 Scopely,scopely,Bug bounty,open,Required,2.0,https://hackerone.com/scopely
 Spotify,spotify,Bug bounty,open,Required,2.0,https://hackerone.com/spotify
@@ -557,11 +556,12 @@ Vimeo,vimeo,Bug bounty,open,Required,3.0,https://hackerone.com/vimeo
 Visa,visa,Bug bounty,open,Required,3.0,https://hackerone.com/visa
 Semrush,semrush,Bug bounty,open,Required,3.2,https://hackerone.com/semrush
 Anduril Industries,anduril_industries,Bug bounty,open,Required,4.0,https://hackerone.com/anduril_industries
+arkadiyt-projects,arkadiyt-projects,Non-bounty / VDP,open,Required,4.0,https://hackerone.com/arkadiyt-projects
 Banco Plata,banco_plata,Bug bounty,open,Required,4.0,https://hackerone.com/banco_plata
 Northern.tech,northerntechhq,Bug bounty,paused,Required,4.0,https://hackerone.com/northerntechhq
 Wickr,wickr,Bug bounty,open,Required,4.0,https://hackerone.com/wickr
 Airtable,airtable,Bug bounty,open,Required,5.0,https://hackerone.com/airtable
-Brave Software,brave,Bug bounty,paused,Required,5.0,https://hackerone.com/brave
+Brave Software,brave,Bug bounty,open,Required,5.0,https://hackerone.com/brave
 Slack,slack,Bug bounty,open,Required,5.0,https://hackerone.com/slack
 Superhuman (formerly Grammarly),superhuman,Bug bounty,open,Required,5.0,https://hackerone.com/superhuman
 Vodafone,vodafone,Non-bounty / VDP,open,Required,5.0,https://hackerone.com/vodafone
