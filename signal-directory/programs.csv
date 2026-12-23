@@ -88,7 +88,6 @@ Crowdstrike,crowdstrike,Bug bounty,open,Required,0.0,https://hackerone.com/crowd
 curl,curl,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/curl
 DailyPay VDP,dailypay_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/dailypay_vdp
 Daimler Truck,daimler_truck,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/daimler_truck
-Databricks,databricks,Bug bounty,open,Required,0.0,https://hackerone.com/databricks
 Deconf,deconf_com,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/deconf_com
 Deribit,deribit,Bug bounty,open,Required,0.0,https://hackerone.com/deribit
 DIB-VDP,dib-vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/dib-vdp
@@ -130,7 +129,6 @@ FINRA Response,finra,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/fi
 Fiserv,fiserv,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/fiserv
 Flexport VDP,flexport_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/flexport_vdp
 Flickr,flickr,Bug bounty,open,Required,0.0,https://hackerone.com/flickr
-FloQast,floqast,Bug bounty,open,Required,0.0,https://hackerone.com/floqast
 ForeScout Technologies,forescout_technologies,Bug bounty,open,Required,0.0,https://hackerone.com/forescout_technologies
 FormAssembly,formassembly,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/formassembly
 Fresenius,fresenius,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/fresenius
@@ -347,8 +345,7 @@ Via,ridewithvia,Bug bounty,open,Required,0.0,https://hackerone.com/ridewithvia
 Vodafone Oman,vodafone_oman,Bug bounty,open,Required,0.0,https://hackerone.com/vodafone_oman
 Vueling,vueling_vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/vueling_vdp
 Walt.io,walt_io,Bug bounty,open,Required,0.0,https://hackerone.com/walt_io
-Wealthsimple,wealthsimple,Bug bounty,open,Required,0.0,https://hackerone.com/wealthsimple
-Weblate,weblate,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/weblate
+Weblate,weblate,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/weblate
 WebSummit,websummit,Bug bounty,paused,Required,0.0,https://hackerone.com/websummit
 Wells Fargo Bounty,wellsfargo-bbp,Bug bounty,open,Required,0.0,https://hackerone.com/wellsfargo-bbp
 WHO COVID-19 Mobile App,who-covid-19-mobile-app,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/who-covid-19-mobile-app
@@ -360,7 +357,7 @@ WP API,wp-api,Bug bounty,paused,Required,0.0,https://hackerone.com/wp-api
 XP Inc Vulnerability Disclosure,xp_inc_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/xp_inc_vdp
 Y Combinator,ycombinator,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/ycombinator
 Yoti,yoti,Bug bounty,open,Required,0.0,https://hackerone.com/yoti
-Zebra VDP,zebra_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/zebra_vdp
+Zebra VDP,zebra_vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/zebra_vdp
 Zurich Insurance,zurich-insurance,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/zurich-insurance
  Esteé  Lauder,estee-lauder,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/estee-lauder
 3CX,3cx,Bug bounty,open,Required,1.0,https://hackerone.com/3cx
@@ -416,6 +413,7 @@ Fertitta Entertainment,fertitta_entertainment,Non-bounty / VDP,open,Required,1.0
 FetLife,fetlife,Bug bounty,open,Required,1.0,https://hackerone.com/fetlife
 Files.com,files,Bug bounty,open,Required,1.0,https://hackerone.com/files
 Flipkart,flipkart,Bug bounty,open,Required,1.0,https://hackerone.com/flipkart
+FloQast,floqast,Bug bounty,open,Required,1.0,https://hackerone.com/floqast
 Ford,ford,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/ford
 Freshworks ,freshworks,Bug bounty,paused,Required,1.0,https://hackerone.com/freshworks
 Gener8,gener8,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/gener8
@@ -461,7 +459,6 @@ Moneybird,moneybird,Bug bounty,open,Required,1.0,https://hackerone.com/moneybird
 MoonPay ,moonpay,Bug bounty,open,Required,1.0,https://hackerone.com/moonpay
 Mozilla,mozilla,Bug bounty,paused,Required,1.0,https://hackerone.com/mozilla
 NBA Public Bug Bounty,nba-public,Bug bounty,open,Required,1.0,https://hackerone.com/nba-public
-Neon,neon_bbp,Bug bounty,open,Required,1.0,https://hackerone.com/neon_bbp
 Newegg,newegg,Bug bounty,open,Required,1.0,https://hackerone.com/newegg
 Nextcloud,nextcloud,Bug bounty,open,Required,1.0,https://hackerone.com/nextcloud
 Node.js,nodejs,Bug bounty,open,Required,1.0,https://hackerone.com/nodejs
@@ -522,6 +519,7 @@ Valve,valve,Bug bounty,open,Required,1.0,https://hackerone.com/valve
 Vercel,vercel,Bug bounty,open,Required,1.0,https://hackerone.com/vercel
 Vercel Open Source,vercel-open-source,Bug bounty,paused,Required,1.0,https://hackerone.com/vercel-open-source
 WakaTime,wakatime,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/wakatime
+Wealthsimple,wealthsimple,Bug bounty,open,Required,1.0,https://hackerone.com/wealthsimple
 WellHive,wellhive,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/wellhive
 Whatnot,whatnot,Bug bounty,open,Required,1.0,https://hackerone.com/whatnot
 Whoop Bug Bounty,whoop_bug_bounty,Bug bounty,open,Required,1.0,https://hackerone.com/whoop_bug_bounty
@@ -544,6 +542,8 @@ PortSwigger Web Security,portswigger,Bug bounty,open,Required,2.0,https://hacker
 Scopely,scopely,Bug bounty,open,Required,2.0,https://hackerone.com/scopely
 Spotify,spotify,Bug bounty,open,Required,2.0,https://hackerone.com/spotify
 Verily Life Sciences,verily_life_sciences,Bug bounty,open,Required,2.0,https://hackerone.com/verily_life_sciences
+Databricks,databricks,Bug bounty,open,Required,2.5,https://hackerone.com/databricks
+Neon,neon_bbp,Bug bounty,open,Required,2.5,https://hackerone.com/neon_bbp
 23andMe Bug Bounty,23andme_bbp,Bug bounty,open,Required,3.0,https://hackerone.com/23andme_bbp
 8x8,8x8-bounty,Bug bounty,open,Required,3.0,https://hackerone.com/8x8-bounty
 Arc,arc-bbp,Bug bounty,open,Required,3.0,https://hackerone.com/arc-bbp

@@ -1,6 +1,6 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-22 07:57 UTC**
+Last checked: **2026-12-23 07:49 UTC**
 
 Public programs listed: **593** · Public candidates: 593 · Detail request failures: 0
 
@@ -16,10 +16,11 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 |---|---:|
 | No requirement | 5 |
 | -1.0 | 14 |
-| 0.0 | 344 |
-| 1.0 | 171 |
+| 0.0 | 341 |
+| 1.0 | 172 |
 | 1.5 | 1 |
 | 2.0 | 10 |
+| 2.5 | 2 |
 | 3.0 | 10 |
 | 3.2 | 1 |
 | 4.0 | 5 |
@@ -131,7 +132,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [curl](https://hackerone.com/curl) | Non-bounty / VDP | open | 0.0 |
 | [DailyPay VDP](https://hackerone.com/dailypay_vdp) | Non-bounty / VDP | open | 0.0 |
 | [Daimler Truck](https://hackerone.com/daimler_truck) | Non-bounty / VDP | open | 0.0 |
-| [Databricks](https://hackerone.com/databricks) | Bug bounty | open | 0.0 |
 | [Deconf](https://hackerone.com/deconf_com) | Non-bounty / VDP | paused | 0.0 |
 | [Deribit](https://hackerone.com/deribit) | Bug bounty | open | 0.0 |
 | [DIB-VDP](https://hackerone.com/dib-vdp) | Non-bounty / VDP | open | 0.0 |
@@ -173,7 +173,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Fiserv](https://hackerone.com/fiserv) | Non-bounty / VDP | open | 0.0 |
 | [Flexport VDP](https://hackerone.com/flexport_vdp) | Non-bounty / VDP | open | 0.0 |
 | [Flickr](https://hackerone.com/flickr) | Bug bounty | open | 0.0 |
-| [FloQast](https://hackerone.com/floqast) | Bug bounty | open | 0.0 |
 | [ForeScout Technologies](https://hackerone.com/forescout_technologies) | Bug bounty | open | 0.0 |
 | [FormAssembly](https://hackerone.com/formassembly) | Non-bounty / VDP | open | 0.0 |
 | [Fresenius](https://hackerone.com/fresenius) | Non-bounty / VDP | open | 0.0 |
@@ -390,8 +389,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Vodafone Oman](https://hackerone.com/vodafone_oman) | Bug bounty | open | 0.0 |
 | [Vueling](https://hackerone.com/vueling_vdp) | Non-bounty / VDP | paused | 0.0 |
 | [Walt.io](https://hackerone.com/walt_io) | Bug bounty | open | 0.0 |
-| [Wealthsimple](https://hackerone.com/wealthsimple) | Bug bounty | open | 0.0 |
-| [Weblate](https://hackerone.com/weblate) | Non-bounty / VDP | open | 0.0 |
+| [Weblate](https://hackerone.com/weblate) | Non-bounty / VDP | paused | 0.0 |
 | [WebSummit](https://hackerone.com/websummit) | Bug bounty | paused | 0.0 |
 | [Wells Fargo Bounty](https://hackerone.com/wellsfargo-bbp) | Bug bounty | open | 0.0 |
 | [WHO COVID-19 Mobile App](https://hackerone.com/who-covid-19-mobile-app) | Non-bounty / VDP | open | 0.0 |
@@ -403,7 +401,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [XP Inc Vulnerability Disclosure](https://hackerone.com/xp_inc_vdp) | Non-bounty / VDP | open | 0.0 |
 | [Y Combinator](https://hackerone.com/ycombinator) | Non-bounty / VDP | paused | 0.0 |
 | [Yoti](https://hackerone.com/yoti) | Bug bounty | open | 0.0 |
-| [Zebra VDP](https://hackerone.com/zebra_vdp) | Non-bounty / VDP | open | 0.0 |
+| [Zebra VDP](https://hackerone.com/zebra_vdp) | Non-bounty / VDP | paused | 0.0 |
 | [Zurich Insurance](https://hackerone.com/zurich-insurance) | Non-bounty / VDP | open | 0.0 |
 
 ## Minimum Signal 1.0
@@ -464,6 +462,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [FetLife](https://hackerone.com/fetlife) | Bug bounty | open | 1.0 |
 | [Files.com](https://hackerone.com/files) | Bug bounty | open | 1.0 |
 | [Flipkart](https://hackerone.com/flipkart) | Bug bounty | open | 1.0 |
+| [FloQast](https://hackerone.com/floqast) | Bug bounty | open | 1.0 |
 | [Ford](https://hackerone.com/ford) | Non-bounty / VDP | open | 1.0 |
 | [Freshworks](https://hackerone.com/freshworks) | Bug bounty | paused | 1.0 |
 | [Gener8](https://hackerone.com/gener8) | Non-bounty / VDP | paused | 1.0 |
@@ -509,7 +508,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [MoonPay](https://hackerone.com/moonpay) | Bug bounty | open | 1.0 |
 | [Mozilla](https://hackerone.com/mozilla) | Bug bounty | paused | 1.0 |
 | [NBA Public Bug Bounty](https://hackerone.com/nba-public) | Bug bounty | open | 1.0 |
-| [Neon](https://hackerone.com/neon_bbp) | Bug bounty | open | 1.0 |
 | [Newegg](https://hackerone.com/newegg) | Bug bounty | open | 1.0 |
 | [Nextcloud](https://hackerone.com/nextcloud) | Bug bounty | open | 1.0 |
 | [Node.js](https://hackerone.com/nodejs) | Bug bounty | open | 1.0 |
@@ -570,6 +568,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Vercel](https://hackerone.com/vercel) | Bug bounty | open | 1.0 |
 | [Vercel Open Source](https://hackerone.com/vercel-open-source) | Bug bounty | paused | 1.0 |
 | [WakaTime](https://hackerone.com/wakatime) | Non-bounty / VDP | open | 1.0 |
+| [Wealthsimple](https://hackerone.com/wealthsimple) | Bug bounty | open | 1.0 |
 | [WellHive](https://hackerone.com/wellhive) | Non-bounty / VDP | open | 1.0 |
 | [Whatnot](https://hackerone.com/whatnot) | Bug bounty | open | 1.0 |
 | [Whoop Bug Bounty](https://hackerone.com/whoop_bug_bounty) | Bug bounty | open | 1.0 |
@@ -602,6 +601,13 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Scopely](https://hackerone.com/scopely) | Bug bounty | open | 2.0 |
 | [Spotify](https://hackerone.com/spotify) | Bug bounty | open | 2.0 |
 | [Verily Life Sciences](https://hackerone.com/verily_life_sciences) | Bug bounty | open | 2.0 |
+
+## Minimum Signal 2.5
+
+| Program | Type | Submissions | Minimum Signal |
+|---|---|---|---:|
+| [Databricks](https://hackerone.com/databricks) | Bug bounty | open | 2.5 |
+| [Neon](https://hackerone.com/neon_bbp) | Bug bounty | open | 2.5 |
 
 ## Minimum Signal 3.0
 
