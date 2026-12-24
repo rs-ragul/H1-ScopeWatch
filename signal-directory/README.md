@@ -1,8 +1,8 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-23 07:49 UTC**
+Last checked: **2026-12-24 07:52 UTC**
 
-Public programs listed: **593** · Public candidates: 593 · Detail request failures: 0
+Public programs listed: **592** · Public candidates: 592 · Detail request failures: 0
 
 Sorted by minimum Signal (no requirement first; unknown last). Public bug bounty and non-bounty programs returned by the Hacker API, including their submission state. Private programs and personal eligibility are excluded.
 
@@ -17,15 +17,16 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | No requirement | 5 |
 | -1.0 | 14 |
 | 0.0 | 341 |
-| 1.0 | 172 |
+| 1.0 | 171 |
 | 1.5 | 1 |
 | 2.0 | 10 |
 | 2.5 | 2 |
 | 3.0 | 10 |
 | 3.2 | 1 |
 | 4.0 | 5 |
-| 5.0 | 5 |
+| 5.0 | 4 |
 | 6.0 | 2 |
+| 7.0 | 1 |
 | Unknown / unavailable | 25 |
 
 
@@ -470,7 +471,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [GitLab](https://hackerone.com/gitlab) | Bug bounty | open | 1.0 |
 | [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) | Bug bounty | paused | 1.0 |
 | [GoCD](https://hackerone.com/gocd) | Non-bounty / VDP | open | 1.0 |
-| [Gogo VDP](https://hackerone.com/gogo_vdp) | Non-bounty / VDP | open | 1.0 |
 | [Grab](https://hackerone.com/grab) | Bug bounty | open | 1.0 |
 | [Hack The Box](https://hackerone.com/hack_the_box) | Non-bounty / VDP | open | 1.0 |
 | [Helium](https://hackerone.com/helium) | Bug bounty | paused | 1.0 |
@@ -646,7 +646,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 |---|---|---|---:|
 | [Airtable](https://hackerone.com/airtable) | Bug bounty | open | 5.0 |
 | [Brave Software](https://hackerone.com/brave) | Bug bounty | open | 5.0 |
-| [Slack](https://hackerone.com/slack) | Bug bounty | open | 5.0 |
 | [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) | Bug bounty | open | 5.0 |
 | [Vodafone](https://hackerone.com/vodafone) | Non-bounty / VDP | open | 5.0 |
 
@@ -656,6 +655,12 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 |---|---|---|---:|
 | [Dynatrace](https://hackerone.com/dynatrace) | Bug bounty | paused | 6.0 |
 | [MongoDB](https://hackerone.com/mongodb) | Bug bounty | open | 6.0 |
+
+## Minimum Signal 7.0
+
+| Program | Type | Submissions | Minimum Signal |
+|---|---|---|---:|
+| [Slack](https://hackerone.com/slack) | Bug bounty | paused | 7.0 |
 
 ## Unknown
 

@@ -421,7 +421,6 @@ GetYourGuide VDP,getyourguide_vdp,Non-bounty / VDP,open,Required,1.0,https://hac
 GitLab,gitlab,Bug bounty,open,Required,1.0,https://hackerone.com/gitlab
 GoCardless Bug Bounty Program,gocardless_bbp,Bug bounty,paused,Required,1.0,https://hackerone.com/gocardless_bbp
 GoCD,gocd,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/gocd
-Gogo VDP,gogo_vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/gogo_vdp
 Grab,grab,Bug bounty,open,Required,1.0,https://hackerone.com/grab
 Hack The Box,hack_the_box,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/hack_the_box
 Helium,helium,Bug bounty,paused,Required,1.0,https://hackerone.com/helium
@@ -562,11 +561,11 @@ Northern.tech,northerntechhq,Bug bounty,paused,Required,4.0,https://hackerone.co
 Wickr,wickr,Bug bounty,open,Required,4.0,https://hackerone.com/wickr
 Airtable,airtable,Bug bounty,open,Required,5.0,https://hackerone.com/airtable
 Brave Software,brave,Bug bounty,open,Required,5.0,https://hackerone.com/brave
-Slack,slack,Bug bounty,open,Required,5.0,https://hackerone.com/slack
 Superhuman (formerly Grammarly),superhuman,Bug bounty,open,Required,5.0,https://hackerone.com/superhuman
 Vodafone,vodafone,Non-bounty / VDP,open,Required,5.0,https://hackerone.com/vodafone
 Dynatrace,dynatrace,Bug bounty,paused,Required,6.0,https://hackerone.com/dynatrace
 MongoDB,mongodb,Bug bounty,open,Required,6.0,https://hackerone.com/mongodb
+Slack,slack,Bug bounty,paused,Required,7.0,https://hackerone.com/slack
 AIG,aig,Non-bounty / VDP,open,Unknown,,https://hackerone.com/aig
 Amazon Vulnerability Research Program,amazonvrp,Bug bounty,open,Unknown,,https://hackerone.com/amazonvrp
 Anthropic,anthropic,Bug bounty,open,Unknown,,https://hackerone.com/anthropic
