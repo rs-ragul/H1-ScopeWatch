@@ -102,7 +102,6 @@ Dropcontact,dropcontact,Non-bounty / VDP,paused,Required,0.0,https://hackerone.c
 Drugs.com,drugs_com,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/drugs_com
 DuckDuckGo,duckduckgo,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/duckduckgo
 Dust,dust,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/dust
-Dyson,dyson,Bug bounty,open,Required,0.0,https://hackerone.com/dyson
 Earny,earny,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/earny
 Ed,ed,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/ed
 eero,eero,Bug bounty,open,Required,0.0,https://hackerone.com/eero
@@ -238,7 +237,7 @@ Oasis Protocol Foundation,oasisprotocol,Bug bounty,paused,Required,0.0,https://h
 Octopus Energy Group,octopus-energy,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/octopus-energy
 Ohio Secretary of State,ohiosecretaryofstate,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/ohiosecretaryofstate
 Omarchy,omarchy,Bug bounty,open,Required,0.0,https://hackerone.com/omarchy
-Omise,omise,Bug bounty,open,Required,0.0,https://hackerone.com/omise
+Omise,omise,Bug bounty,paused,Required,0.0,https://hackerone.com/omise
 Omnicell,omnicell,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/omnicell
 On ,on,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/on
 OpenMage,openmage,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/openmage
@@ -560,7 +559,7 @@ Banco Plata,banco_plata,Bug bounty,open,Required,4.0,https://hackerone.com/banco
 Northern.tech,northerntechhq,Bug bounty,paused,Required,4.0,https://hackerone.com/northerntechhq
 Wickr,wickr,Bug bounty,open,Required,4.0,https://hackerone.com/wickr
 Airtable,airtable,Bug bounty,open,Required,5.0,https://hackerone.com/airtable
-Brave Software,brave,Bug bounty,open,Required,5.0,https://hackerone.com/brave
+Brave Software,brave,Bug bounty,paused,Required,5.0,https://hackerone.com/brave
 Superhuman (formerly Grammarly),superhuman,Bug bounty,open,Required,5.0,https://hackerone.com/superhuman
 Vodafone,vodafone,Non-bounty / VDP,open,Required,5.0,https://hackerone.com/vodafone
 Dynatrace,dynatrace,Bug bounty,paused,Required,6.0,https://hackerone.com/dynatrace

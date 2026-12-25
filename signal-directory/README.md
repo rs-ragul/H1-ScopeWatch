@@ -1,8 +1,8 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-24 07:52 UTC**
+Last checked: **2026-12-25 08:06 UTC**
 
-Public programs listed: **592** · Public candidates: 592 · Detail request failures: 0
+Public programs listed: **591** · Public candidates: 591 · Detail request failures: 0
 
 Sorted by minimum Signal (no requirement first; unknown last). Public bug bounty and non-bounty programs returned by the Hacker API, including their submission state. Private programs and personal eligibility are excluded.
 
@@ -16,7 +16,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 |---|---:|
 | No requirement | 5 |
 | -1.0 | 14 |
-| 0.0 | 341 |
+| 0.0 | 340 |
 | 1.0 | 171 |
 | 1.5 | 1 |
 | 2.0 | 10 |
@@ -147,7 +147,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Drugs.com](https://hackerone.com/drugs_com) | Non-bounty / VDP | paused | 0.0 |
 | [DuckDuckGo](https://hackerone.com/duckduckgo) | Non-bounty / VDP | open | 0.0 |
 | [Dust](https://hackerone.com/dust) | Non-bounty / VDP | open | 0.0 |
-| [Dyson](https://hackerone.com/dyson) | Bug bounty | open | 0.0 |
 | [Earny](https://hackerone.com/earny) | Non-bounty / VDP | paused | 0.0 |
 | [Ed](https://hackerone.com/ed) | Non-bounty / VDP | paused | 0.0 |
 | [eero](https://hackerone.com/eero) | Bug bounty | open | 0.0 |
@@ -283,7 +282,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Octopus Energy Group](https://hackerone.com/octopus-energy) | Non-bounty / VDP | open | 0.0 |
 | [Ohio Secretary of State](https://hackerone.com/ohiosecretaryofstate) | Non-bounty / VDP | open | 0.0 |
 | [Omarchy](https://hackerone.com/omarchy) | Bug bounty | open | 0.0 |
-| [Omise](https://hackerone.com/omise) | Bug bounty | open | 0.0 |
+| [Omise](https://hackerone.com/omise) | Bug bounty | paused | 0.0 |
 | [Omnicell](https://hackerone.com/omnicell) | Non-bounty / VDP | open | 0.0 |
 | [On](https://hackerone.com/on) | Non-bounty / VDP | open | 0.0 |
 | [OpenMage](https://hackerone.com/openmage) | Non-bounty / VDP | open | 0.0 |
@@ -645,7 +644,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | Program | Type | Submissions | Minimum Signal |
 |---|---|---|---:|
 | [Airtable](https://hackerone.com/airtable) | Bug bounty | open | 5.0 |
-| [Brave Software](https://hackerone.com/brave) | Bug bounty | open | 5.0 |
+| [Brave Software](https://hackerone.com/brave) | Bug bounty | paused | 5.0 |
 | [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) | Bug bounty | open | 5.0 |
 | [Vodafone](https://hackerone.com/vodafone) | Non-bounty / VDP | open | 5.0 |
 
