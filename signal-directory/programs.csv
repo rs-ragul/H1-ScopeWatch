@@ -410,7 +410,6 @@ Exodus,exodus,Bug bounty,open,Required,1.0,https://hackerone.com/exodus
 Fastify,fastify,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/fastify
 Fertitta Entertainment,fertitta_entertainment,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/fertitta_entertainment
 FetLife,fetlife,Bug bounty,open,Required,1.0,https://hackerone.com/fetlife
-Files.com,files,Bug bounty,open,Required,1.0,https://hackerone.com/files
 Flipkart,flipkart,Bug bounty,open,Required,1.0,https://hackerone.com/flipkart
 FloQast,floqast,Bug bounty,open,Required,1.0,https://hackerone.com/floqast
 Ford,ford,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/ford
@@ -547,6 +546,7 @@ Neon,neon_bbp,Bug bounty,open,Required,2.5,https://hackerone.com/neon_bbp
 Arc,arc-bbp,Bug bounty,open,Required,3.0,https://hackerone.com/arc-bbp
 "Braze, Inc.",braze_inc,Bug bounty,open,Required,3.0,https://hackerone.com/braze_inc
 Evernote,evernote,Bug bounty,open,Required,3.0,https://hackerone.com/evernote
+Files.com,files,Bug bounty,open,Required,3.0,https://hackerone.com/files
 GitHub,github,Bug bounty,open,Required,3.0,https://hackerone.com/github
 Live Nation,live_nation,Bug bounty,open,Required,3.0,https://hackerone.com/live_nation
 Tools for Humanity,toolsforhumanity,Bug bounty,open,Required,3.0,https://hackerone.com/toolsforhumanity

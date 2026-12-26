@@ -1,6 +1,6 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-25 08:06 UTC**
+Last checked: **2026-12-26 07:47 UTC**
 
 Public programs listed: **591** · Public candidates: 591 · Detail request failures: 0
 
@@ -17,11 +17,11 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | No requirement | 5 |
 | -1.0 | 14 |
 | 0.0 | 340 |
-| 1.0 | 171 |
+| 1.0 | 170 |
 | 1.5 | 1 |
 | 2.0 | 10 |
 | 2.5 | 2 |
-| 3.0 | 10 |
+| 3.0 | 11 |
 | 3.2 | 1 |
 | 4.0 | 5 |
 | 5.0 | 4 |
@@ -460,7 +460,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Fastify](https://hackerone.com/fastify) | Non-bounty / VDP | paused | 1.0 |
 | [Fertitta Entertainment](https://hackerone.com/fertitta_entertainment) | Non-bounty / VDP | open | 1.0 |
 | [FetLife](https://hackerone.com/fetlife) | Bug bounty | open | 1.0 |
-| [Files.com](https://hackerone.com/files) | Bug bounty | open | 1.0 |
 | [Flipkart](https://hackerone.com/flipkart) | Bug bounty | open | 1.0 |
 | [FloQast](https://hackerone.com/floqast) | Bug bounty | open | 1.0 |
 | [Ford](https://hackerone.com/ford) | Non-bounty / VDP | open | 1.0 |
@@ -617,6 +616,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Arc](https://hackerone.com/arc-bbp) | Bug bounty | open | 3.0 |
 | [Braze, Inc.](https://hackerone.com/braze_inc) | Bug bounty | open | 3.0 |
 | [Evernote](https://hackerone.com/evernote) | Bug bounty | open | 3.0 |
+| [Files.com](https://hackerone.com/files) | Bug bounty | open | 3.0 |
 | [GitHub](https://hackerone.com/github) | Bug bounty | open | 3.0 |
 | [Live Nation](https://hackerone.com/live_nation) | Bug bounty | open | 3.0 |
 | [Tools for Humanity](https://hackerone.com/toolsforhumanity) | Bug bounty | open | 3.0 |
