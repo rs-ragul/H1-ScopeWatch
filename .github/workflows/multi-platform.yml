@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: multi-platform-scopewatch
+  group: h1-scopewatch
   cancel-in-progress: false
 jobs:
   watch:
