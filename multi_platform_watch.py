@@ -1,0 +1,253 @@
+"""Read-only scope/program monitor for YesWeHack, Bugcrowd and Intigriti."""
+import csv, hashlib, json, os, sys, time
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode, quote
+from urllib.request import Request, urlopen
+from scopewatch import notify
+
+STATE = Path("multi_platform_state.json")
+OUT = Path("platform-directory")
+YWH = "https://apps.yeswehack.com"
+BC_US = "https://hacker-api.bugcrowd.com"
+BC_EU = "https://hacker-api.eu.bugcrowd.net"
+INTI = "https://api.intigriti.com/external/researcher"
+
+
+def fp(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False, default=str).encode()).hexdigest()
+
+
+def attrs(item):
+    if not isinstance(item, dict): return {}
+    return item.get("attributes") if isinstance(item.get("attributes"), dict) else item
+
+
+def items(payload):
+    if isinstance(payload, list): return payload
+    if isinstance(payload, dict):
+        for key in ("items", "data", "programs", "engagements"):
+            if isinstance(payload.get(key), list): return payload[key]
+    raise RuntimeError("Unexpected API list response")
+
+
+def get_json(base, path, headers=None, params=None):
+    url = base.rstrip("/") + "/" + path.lstrip("/")
+    if params: url += "?" + urlencode(params, doseq=True)
+    h = {"Accept": "application/json", "User-Agent": "H1-ScopeWatch/2.0"}
+    h.update(headers or {})
+    for attempt in range(4):
+        try:
+            with urlopen(Request(url, headers=h), timeout=25) as r: data = json.load(r)
+            if not isinstance(data, (dict, list)): raise RuntimeError("Unexpected API response")
+            time.sleep(0.25)
+            return data
+        except HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 3: raise RuntimeError(f"HTTP {e.code}") from None
+            retry = e.headers.get("Retry-After", "")
+            time.sleep(max(2 ** attempt, int(retry) if retry.isdigit() else 0))
+        except (URLError, TimeoutError, json.JSONDecodeError):
+            if attempt == 3: raise RuntimeError("Network/JSON error") from None
+            time.sleep(2 ** attempt)
+
+
+def ywh_headers():
+    names = ("YESWEHACK_CLIENT_ID", "YESWEHACK_CLIENT_SECRET", "YESWEHACK_REFRESH_TOKEN", "YESWEHACK_REDIRECT_URI", "YESWEHACK_APP_HEADER_NAME", "YESWEHACK_APP_HEADER_VALUE")
+    missing = [n for n in names if not os.environ.get(n)]
+    if missing: raise RuntimeError("Missing YesWeHack API-app secrets: " + ", ".join(missing))
+    body = urlencode({"client_id": os.environ[names[0]], "client_secret": os.environ[names[1]], "refresh_token": os.environ[names[2]], "grant_type": "refresh_token", "redirect_uri": os.environ[names[3]]}).encode()
+    req = Request(YWH + "/oauth/v2/token", data=body, headers={"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded"})
+    try:
+        with urlopen(req, timeout=25) as r: token = json.load(r)
+    except HTTPError as e: raise RuntimeError(f"OAuth refresh HTTP {e.code}") from None
+    except (URLError, TimeoutError, json.JSONDecodeError): raise RuntimeError("OAuth refresh failed") from None
+    access = token.get("access_token") if isinstance(token, dict) else None
+    if not isinstance(access, str) or not access: raise RuntimeError("No YesWeHack access token in OAuth response")
+    rotated = token.get("refresh_token")
+    if rotated and rotated != os.environ[names[2]]: raise RuntimeError("YesWeHack rotated the refresh token; update YESWEHACK_REFRESH_TOKEN in GitHub Secrets")
+    hn, hv = os.environ[names[4]].strip(), os.environ[names[5]].strip()
+    if not hn or any(c in hn for c in "\r\n:") or "\r" in hv or "\n" in hv: raise RuntimeError("Invalid YesWeHack app header")
+    return {"Authorization": "Bearer " + access, hn: hv}
+
+
+def send(platform, name, url, lines, note=""):
+    body = [f"ScopeWatch — {platform} — {name}"]
+    if note: body.append(note)
+    body += lines + [url]
+    notify("\n\n".join(body), f"ScopeWatch — {platform} — {name}")
+
+
+def url_for(platform, slug):
+    slug = quote(str(slug), safe="")
+    return {"YesWeHack": f"https://yeswehack.com/programs/{slug}", "Bugcrowd": f"https://bugcrowd.com/engagements/{slug}", "Intigriti": f"https://app.intigriti.com/researcher/programs/{slug}"}[platform]
+
+
+def ywh_cost(v):
+    return f"{v} credits" if isinstance(v, int) and not isinstance(v, bool) and v >= 0 else "Not exposed / not applicable"
+
+
+def run_ywh(state):
+    h = ywh_headers(); data = []; page = 1; pages = 1
+    while page <= pages:
+        p = get_json(YWH, "/programs", h, {"page": page, "resultsPerPage": 100})
+        data += items(p); pages = int(p.get("nb_pages", page)); page += 1
+    data = [x for x in data if attrs(x).get("public") is True and not attrs(x).get("disabled") and not attrs(x).get("archived") and not attrs(x).get("demo")]
+    store = state["platforms"].setdefault("yeswehack", {}); initialized = store.get("_initialized", False)
+    rows = []; errors = alerts = 0
+    for x in data:
+        p = attrs(x); slug = p.get("slug") or p.get("pid") or p.get("public_id")
+        if not slug: continue
+        k = str(slug); name = str(p.get("title") or k); cost = p.get("report_submission_cost")
+        meta = {z: p.get(z) for z in ("title", "type", "status", "public", "disabled", "archived", "bounty", "report_submission_cost", "last_update_at", "last_updated_at", "scopes_count")}
+        old = store.get(k); old = old if isinstance(old, dict) else None
+        marker = any(p.get(z) is not None for z in ("last_update_at", "last_updated_at", "updated_at"))
+        check = old is None or old.get("meta") != fp(meta) or old.get("detail") is None or not marker
+        detail = old.get("detail") if old else None; ok = not check
+        if check:
+            try:
+                d = get_json(YWH, "/programs/" + quote(k, safe=""), h)
+                d = attrs(d.get("data")) if isinstance(d, dict) and isinstance(d.get("data"), dict) else d
+                detail = fp({z: d.get(z) for z in ("scopes", "out_of_scope", "qualifying_vulnerability", "non_qualifying_vulnerability", "rules") if z in d}); ok = True
+            except (RuntimeError, ValueError, TypeError, KeyError): errors += 1
+        link = url_for("YesWeHack", k); rows.append({"platform":"YesWeHack", "program":name, "slug":k, "type":p.get("type",""), "status":p.get("status",""), "cost":cost if isinstance(cost,int) and not isinstance(cost,bool) else "", "requirement":"Submission cost: " + ywh_cost(cost), "url":link})
+        if old and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
+            messages=[]
+            if old.get("cost") != cost: messages.append(f"SUBMISSION COST CHANGED\nPrevious: {ywh_cost(old.get('cost'))}\nCurrent: {ywh_cost(cost)}")
+            if old.get("detail") != detail: messages.append("PROGRAM SCOPE / RULES CHANGED")
+            if not messages: messages.append("PROGRAM DETAILS CHANGED")
+            send("YesWeHack", name, link, messages, "Submission cost: " + ywh_cost(cost))
+            alerts += 1
+        elif not old and initialized:
+            send("YesWeHack", name, link, ["NEW PUBLIC PROGRAM AVAILABLE"], "Submission cost: " + ywh_cost(cost)); alerts += 1
+        store[k] = {"meta": fp(meta) if ok or not old else old.get("meta"), "detail": detail, "cost": cost}
+        state_save(state)
+    store["_initialized"] = True; state_save(state)
+    return rows, errors, alerts
+
+
+def state_save(state):
+    tmp = STATE.with_suffix(".tmp"); tmp.write_text(json.dumps(state, sort_keys=True, separators=(",", ":")), encoding="utf-8"); tmp.replace(STATE)
+
+
+def bc_base():
+    v = os.environ.get("BUGCROWD_API_URL", "").strip() or BC_US
+    if v not in (BC_US, BC_EU): raise RuntimeError("BUGCROWD_API_URL must be the official US or EU API URL")
+    return v
+
+
+def run_bugcrowd(state, token):
+    base = bc_base(); h = {"Authorization": token}; data = []; offset = 0
+    while True:
+        p = get_json(base, "/v1/engagements", h, {"limit":100,"offset":offset}); batch = items(p); data += batch
+        if not p.get("pagination", {}).get("has_more") or not batch: break
+        offset += len(batch)
+    store = state["platforms"].setdefault("bugcrowd", {}); initialized = store.get("_initialized", False)
+    rows=[]; errors=alerts=0
+    for x in data:
+        a=attrs(x); ident=x.get("id") or a.get("id") or a.get("slug")
+        if ident is None: continue
+        k=str(ident); slug=a.get("slug") or a.get("code") or k; name=str(a.get("name") or a.get("title") or a.get("program_name") or k)
+        meta={z:a.get(z) for z in ("name","title","slug","status","state","updated_at","last_updated_at","changed_at","last_activity_at","reward_range","max_severity")}
+        old=store.get(k); old=old if isinstance(old,dict) else None
+        marker=any(a.get(z) is not None for z in ("updated_at","last_updated_at","changed_at","last_activity_at"))
+        check=not old or old.get("meta") != fp(meta) or old.get("detail") is None or not marker
+        detail=old.get("detail") if old else None; ok=not check
+        if check:
+            try:
+                prefix="/v1/engagements/"+quote(k,safe="")
+                scope=get_json(base,prefix+"/scope",h); versions=get_json(base,prefix+"/brief/versions",h); announcements=get_json(base,prefix+"/announcements",h)
+                detail=fp({"scope":scope,"brief_versions":versions,"announcements":announcements}); ok=True
+            except (RuntimeError,ValueError,TypeError,KeyError): errors+=1
+        link=url_for("Bugcrowd",slug); rows.append({"platform":"Bugcrowd","program":name,"slug":str(slug),"type":a.get("type","Engagement"),"status":a.get("status",a.get("state","")),"cost":"","requirement":"No per-program Signal threshold exposed by Hacker API","url":link})
+        if old and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
+            send("Bugcrowd",name,link,["SCOPE / BRIEF / ANNOUNCEMENTS CHANGED" if old.get("detail") != detail else "ENGAGEMENT DETAILS CHANGED"],"API results are limited to engagements accessible to your account."); alerts+=1
+        elif not old and initialized:
+            send("Bugcrowd",name,link,["NEW ENGAGEMENT AVAILABLE"]); alerts+=1
+        store[k]={"meta":fp(meta) if ok or not old else old.get("meta"),"detail":detail}; state_save(state)
+    store["_initialized"]=True; state_save(state)
+    return rows,errors,alerts
+
+
+def inti_changed(token):
+    h={"Authorization":"Bearer "+token}
+    for path in ("/v1/programs/activities","/v1/program-activities"):
+        try: p=get_json(INTI,path,h,{"limit":100,"offset":0}); break
+        except RuntimeError as e:
+            if str(e)!="HTTP 404": raise
+    else: return set()
+    result=set()
+    for e in items(p):
+        if not isinstance(e,dict): continue
+        pr=e.get("program") if isinstance(e.get("program"),dict) else {}
+        ident=e.get("programId") or e.get("program_id") or pr.get("id")
+        if ident is not None: result.add(str(ident))
+    return result
+
+
+def run_intigriti(state,token):
+    h={"Authorization":"Bearer "+token}; data=[]; offset=0; limit=100
+    while True:
+        p=get_json(INTI,"/v1/programs",h,{"limit":limit,"offset":offset}); batch=items(p); data+=batch
+        if len(batch)<limit or not p.get("pagination",{}).get("hasMore",p.get("pagination",{}).get("has_more",False)): break
+        offset+=len(batch)
+    try: changed=inti_changed(token)
+    except (RuntimeError,ValueError,TypeError,KeyError): changed=set()
+    store=state["platforms"].setdefault("intigriti",{}); initialized=store.get("_initialized",False); rows=[]; errors=alerts=0
+    for x in data:
+        a=attrs(x); ident=x.get("id") or a.get("id") or a.get("programId")
+        if ident is None: continue
+        k=str(ident); slug=a.get("handle") or a.get("slug") or k; name=str(a.get("name") or a.get("companyName") or a.get("programName") or slug)
+        meta={z:a.get(z) for z in ("name","companyName","programName","handle","slug","status","statusId","type","typeId","updatedAt","lastUpdatedAt")}
+        old=store.get(k); old=old if isinstance(old,dict) else None
+        marker=any(a.get(z) is not None for z in ("updatedAt","lastUpdatedAt","updated_at","last_updated_at"))
+        check=not old or old.get("meta") != fp(meta) or old.get("detail") is None or k in changed or not marker
+        detail=old.get("detail") if old else None; ok=not check
+        if check:
+            try: detail=fp(get_json(INTI,"/v1/programs/"+quote(k,safe=""),h)); ok=True
+            except (RuntimeError,ValueError,TypeError,KeyError): errors+=1
+        link=url_for("Intigriti",slug); rows.append({"platform":"Intigriti","program":name,"slug":str(slug),"type":a.get("type",a.get("typeId","")),"status":a.get("status",a.get("statusId","")),"cost":"","requirement":"No per-program minimum Signal documented; check required skills/rules","url":link})
+        if old and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
+            send("Intigriti",name,link,["SCOPE / RULES / PROGRAM DETAILS CHANGED"]); alerts+=1
+        elif not old and initialized:
+            send("Intigriti",name,link,["NEW PROGRAM AVAILABLE"]); alerts+=1
+        store[k]={"meta":fp(meta) if ok or not old else old.get("meta"),"detail":detail}; state_save(state)
+    store["_initialized"]=True; state_save(state)
+    return rows,errors,alerts
+
+
+def write_directory(rows):
+    OUT.mkdir(parents=True,exist_ok=True); fields=["platform","program","slug","type","status","cost","requirement","url"]
+    rows.sort(key=lambda r:(r["platform"],r["cost"] if isinstance(r["cost"],int) else 10**9,str(r["program"]).casefold()))
+    with (OUT/"programs.csv").open("w",encoding="utf-8-sig",newline="") as f:
+        w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(rows)
+    lines=["# Multi-platform program directory","",f"Last checked: **{datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC}**","",f"Accessible programs: **{len(rows)}**","","Only programs returned by your authenticated researcher APIs are listed; this is not a guarantee of every platform program.","","- **YesWeHack:** submission credits (report_submission_cost), lowest cost first.","- **Bugcrowd:** accessible engagements; no documented per-program minimum Signal threshold.","- **Intigriti:** accessible programs and activity; no documented HackerOne-style minimum Signal threshold.","- **HackerOne:** see the existing [Signal directory](../signal-directory/README.md).","","[Download CSV](programs.csv)","","| Platform | Program | Type | Status | Cost / requirement |","|---|---|---|---|---|"]
+    for r in rows:
+        n=str(r["program"]).replace("|","\\|"); req=str(r["requirement"]).replace("|","\\|")
+        lines.append(f"| {r['platform']} | [{n}]({r['url']}) | {r['type']} | {r['status']} | {req} |")
+    (OUT/"README.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+
+
+def main():
+    state=json.loads(STATE.read_text()) if STATE.exists() else {"version":1,"platforms":{}}
+    state.setdefault("platforms",{}); rows=[]; configured=errors=alerts=0
+    adapters=[("YESWEHACK_REFRESH_TOKEN","YesWeHack",lambda t:run_ywh(state)),("BUGCROWD_API_TOKEN","Bugcrowd",lambda t:run_bugcrowd(state,t)),("INTIGRITI_API_TOKEN","Intigriti",lambda t:run_intigriti(state,t))]
+    for secret,label,run in adapters:
+        token=os.environ.get(secret,"").strip()
+        if not token: print(f"{label}: skipped; {secret} not configured."); continue
+        configured+=1
+        try:
+            result,failed,sent=run(token); rows+=result; errors+=failed; alerts+=sent
+            print(f"{label}: {len(result)} accessible programs, {failed} detail errors, {sent} alerts.")
+        except Exception as e:
+            errors+=1; print(f"::warning::{label} failed ({type(e).__name__}); other platforms continue.")
+    if not configured: print("No platform API secrets configured; nothing to do."); return 0
+    if rows: write_directory(rows)
+    print(f"Scan complete: {len(rows)} programs, {alerts} alerts, {errors} errors.")
+    return 1 if errors else 0
+
+
+if __name__=="__main__":
+    try: sys.exit(main())
+    except Exception as e:
+        print(f"Multi-platform ScopeWatch failed ({type(e).__name__}).",file=sys.stderr); sys.exit(1)
