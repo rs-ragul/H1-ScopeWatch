@@ -1,0 +1,46 @@
+name: Multi-platform ScopeWatch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: multi-platform-scopewatch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Offline tests
+        run: python3 -m unittest -v test_multi_platform_watch.py test_scopewatch.py
+      - name: Monitor configured platforms
+        env:
+          YESWEHACK_CLIENT_ID: ${{ secrets.YESWEHACK_CLIENT_ID }}
+          YESWEHACK_CLIENT_SECRET: ${{ secrets.YESWEHACK_CLIENT_SECRET }}
+          YESWEHACK_REFRESH_TOKEN: ${{ secrets.YESWEHACK_REFRESH_TOKEN }}
+          YESWEHACK_REDIRECT_URI: ${{ secrets.YESWEHACK_REDIRECT_URI }}
+          YESWEHACK_APP_HEADER_NAME: ${{ secrets.YESWEHACK_APP_HEADER_NAME }}
+          YESWEHACK_APP_HEADER_VALUE: ${{ secrets.YESWEHACK_APP_HEADER_VALUE }}
+          BUGCROWD_API_TOKEN: ${{ secrets.BUGCROWD_API_TOKEN }}
+          BUGCROWD_API_URL: ${{ vars.BUGCROWD_API_URL }}
+          INTIGRITI_API_TOKEN: ${{ secrets.INTIGRITI_API_TOKEN }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 multi_platform_watch.py
+      - name: Save state and directory
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -f multi_platform_state.json ]; then git add multi_platform_state.json; fi
+          if [ -d platform-directory ]; then git add platform-directory/; fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update multi-platform scope state and directory'
+            git push origin HEAD:main
+          fi
