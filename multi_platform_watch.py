@@ -13,6 +13,7 @@ YWH = "https://apps.yeswehack.com"
 BC_US = "https://hacker-api.bugcrowd.com"
 BC_EU = "https://hacker-api.eu.bugcrowd.net"
 INTI = "https://api.intigriti.com/external/researcher"
+PENDING_NOTIFICATIONS = {}
 
 
 def fp(value):
@@ -73,10 +74,26 @@ def ywh_headers():
 
 
 def send(platform, name, url, lines, note=""):
-    body = [f"ScopeWatch — {platform} — {name}"]
-    if note: body.append(note)
-    body += lines + [url]
-    notify("\n\n".join(body), f"ScopeWatch — {platform} — {name}")
+    # Queue changes and send one digest per platform after all adapters finish.
+    PENDING_NOTIFICATIONS.setdefault(platform, []).append({
+        "name": name, "url": url, "lines": list(lines), "note": note
+    })
+
+
+def flush_notifications():
+    delivered = 0
+    for platform, entries in PENDING_NOTIFICATIONS.items():
+        chunks = [f"ScopeWatch — {platform} — {len(entries)} update(s)"]
+        for entry in entries:
+            chunks.append(entry["name"])
+            if entry["note"]:
+                chunks.append(entry["note"])
+            chunks.extend(entry["lines"])
+            chunks.append(entry["url"])
+        notify("\n\n".join(chunks), f"ScopeWatch — {platform} — {len(entries)} update(s)")
+        delivered += len(entries)
+    PENDING_NOTIFICATIONS.clear()
+    return delivered
 
 
 def url_for(platform, slug):
@@ -232,6 +249,7 @@ def write_directory(rows):
 def main():
     state=json.loads(STATE.read_text()) if STATE.exists() else {"version":1,"platforms":{}}
     state.setdefault("platforms",{}); rows=[]; configured=errors=alerts=0
+    PENDING_NOTIFICATIONS.clear()
     adapters=[("YESWEHACK_REFRESH_TOKEN","YesWeHack",lambda t:run_ywh(state)),("BUGCROWD_API_TOKEN","Bugcrowd",lambda t:run_bugcrowd(state,t)),("INTIGRITI_API_TOKEN","Intigriti",lambda t:run_intigriti(state,t))]
     for secret,label,run in adapters:
         token=os.environ.get(secret,"").strip()
@@ -243,6 +261,11 @@ def main():
         except Exception as e:
             errors+=1; print(f"::warning::{label} failed ({type(e).__name__}); other platforms continue.")
     if not configured: print("No platform API secrets configured; nothing to do."); return 0
+    if PENDING_NOTIFICATIONS:
+        try: flush_notifications()
+        except Exception as e:
+            errors += 1
+            print(f"::error::Notification digest delivery failed ({type(e).__name__}).")
     if rows: write_directory(rows)
     print(f"Scan complete: {len(rows)} programs, {alerts} alerts, {errors} errors.")
     return 1 if errors else 0
