@@ -44,7 +44,8 @@ def get_json(base, path, headers=None, params=None):
             time.sleep(0.25)
             return data
         except HTTPError as e:
-            if e.code not in (429, 500, 502, 503, 504) or attempt == 3: raise RuntimeError(f"HTTP {e.code}") from None
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                raise RuntimeError(f"HTTP {e.code} at {path}") from None
             retry = e.headers.get("Retry-After", "")
             time.sleep(max(2 ** attempt, int(retry) if retry.isdigit() else 0))
         except (URLError, TimeoutError, json.JSONDecodeError):
@@ -102,7 +103,7 @@ def run_ywh(state):
         meta = {z: p.get(z) for z in ("title", "type", "status", "public", "disabled", "archived", "bounty", "report_submission_cost", "last_update_at", "last_updated_at", "scopes_count")}
         old = store.get(k); old = old if isinstance(old, dict) else None
         marker = any(p.get(z) is not None for z in ("last_update_at", "last_updated_at", "updated_at"))
-        check = old is None or old.get("meta") != fp(meta) or old.get("detail") is None or not marker
+        check = old is None or old.get("meta") != fp(meta) or old.get("detail") is None
         detail = old.get("detail") if old else None; ok = not check
         if check:
             try:
@@ -111,7 +112,7 @@ def run_ywh(state):
                 detail = fp({z: d.get(z) for z in ("scopes", "out_of_scope", "qualifying_vulnerability", "non_qualifying_vulnerability", "rules") if z in d}); ok = True
             except (RuntimeError, ValueError, TypeError, KeyError): errors += 1
         link = url_for("YesWeHack", k); rows.append({"platform":"YesWeHack", "program":name, "slug":k, "type":p.get("type",""), "status":p.get("status",""), "cost":cost if isinstance(cost,int) and not isinstance(cost,bool) else "", "requirement":"Submission cost: " + ywh_cost(cost), "url":link})
-        if old and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
+        if old and old.get("detail") is not None and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
             messages=[]
             if old.get("cost") != cost: messages.append(f"SUBMISSION COST CHANGED\nPrevious: {ywh_cost(old.get('cost'))}\nCurrent: {ywh_cost(cost)}")
             if old.get("detail") != detail: messages.append("PROGRAM SCOPE / RULES CHANGED")
@@ -151,7 +152,7 @@ def run_bugcrowd(state, token):
         meta={z:a.get(z) for z in ("name","title","slug","status","state","updated_at","last_updated_at","changed_at","last_activity_at","reward_range","max_severity")}
         old=store.get(k); old=old if isinstance(old,dict) else None
         marker=any(a.get(z) is not None for z in ("updated_at","last_updated_at","changed_at","last_activity_at"))
-        check=not old or old.get("meta") != fp(meta) or old.get("detail") is None or not marker
+        check=not old or old.get("meta") != fp(meta) or old.get("detail") is None
         detail=old.get("detail") if old else None; ok=not check
         if check:
             try:
@@ -160,7 +161,7 @@ def run_bugcrowd(state, token):
                 detail=fp({"scope":scope,"brief_versions":versions,"announcements":announcements}); ok=True
             except (RuntimeError,ValueError,TypeError,KeyError): errors+=1
         link=url_for("Bugcrowd",slug); rows.append({"platform":"Bugcrowd","program":name,"slug":str(slug),"type":a.get("type","Engagement"),"status":a.get("status",a.get("state","")),"cost":"","requirement":"No per-program Signal threshold exposed by Hacker API","url":link})
-        if old and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
+        if old and old.get("detail") is not None and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
             send("Bugcrowd",name,link,["SCOPE / BRIEF / ANNOUNCEMENTS CHANGED" if old.get("detail") != detail else "ENGAGEMENT DETAILS CHANGED"],"API results are limited to engagements accessible to your account."); alerts+=1
         elif not old and initialized:
             send("Bugcrowd",name,link,["NEW ENGAGEMENT AVAILABLE"]); alerts+=1
@@ -201,13 +202,13 @@ def run_intigriti(state,token):
         meta={z:a.get(z) for z in ("name","companyName","programName","handle","slug","status","statusId","type","typeId","updatedAt","lastUpdatedAt")}
         old=store.get(k); old=old if isinstance(old,dict) else None
         marker=any(a.get(z) is not None for z in ("updatedAt","lastUpdatedAt","updated_at","last_updated_at"))
-        check=not old or old.get("meta") != fp(meta) or old.get("detail") is None or k in changed or not marker
+        check=not old or old.get("meta") != fp(meta) or old.get("detail") is None or k in changed
         detail=old.get("detail") if old else None; ok=not check
         if check:
             try: detail=fp(get_json(INTI,"/v1/programs/"+quote(k,safe=""),h)); ok=True
             except (RuntimeError,ValueError,TypeError,KeyError): errors+=1
         link=url_for("Intigriti",slug); rows.append({"platform":"Intigriti","program":name,"slug":str(slug),"type":a.get("type",a.get("typeId","")),"status":a.get("status",a.get("statusId","")),"cost":"","requirement":"No per-program minimum Signal documented; check required skills/rules","url":link})
-        if old and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
+        if old and old.get("detail") is not None and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
             send("Intigriti",name,link,["SCOPE / RULES / PROGRAM DETAILS CHANGED"]); alerts+=1
         elif not old and initialized:
             send("Intigriti",name,link,["NEW PROGRAM AVAILABLE"]); alerts+=1
