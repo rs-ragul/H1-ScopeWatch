@@ -46,3 +46,39 @@ Run `python3 -m unittest -v test_scopewatch.py`. The live API and notification t
 - [HackerOne rate limits](https://api.hackerone.com/getting-started-hacker-api/)
 - [Google app passwords](https://support.google.com/accounts/answer/185833)
 - [GitHub Actions secrets](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets)
+
+
+## Multi-platform ScopeWatch
+
+A separate **Multi-platform ScopeWatch** workflow is included for YesWeHack, Bugcrowd, and Intigriti. It runs every 30 minutes on GitHub Actions and reuses the existing Gmail/Telegram notification configuration. The existing HackerOne monitor and Signal Directory workflows are left unchanged.
+
+- **YesWeHack:** the directory displays the program's `report_submission_cost` in credits when the API returns it. Cost changes are alerted separately from scope/rules changes. API Apps access must be enabled for your account; follow the official [API Apps guide](https://helpcenter.yeswehack.io/en/articles/508592-api-apps). The implementation uses OAuth refresh credentials and the application access header required by the API Apps setup. Obtain these values from YesWeHack support/API App setup; do not guess them.
+- **Bugcrowd:** monitors engagements visible to your authenticated Hacker API account. Access is account-scoped, not a guarantee of every public program. Choose the official US or EU API host matching your account.
+- **Intigriti:** uses the Researcher API, which is beta. The integration is experimental until validated against the exact token permissions and live response schema for your account.
+
+### Additional GitHub Secrets
+
+Open [Actions secrets](https://github.com/rs-ragul/H1-ScopeWatch/settings/secrets/actions). Add only the platforms you have API access to; missing platform credentials are skipped.
+
+| Secret | Platform | Value |
+|---|---|---|
+| `YESWEHACK_CLIENT_ID` | YesWeHack | API App client ID |
+| `YESWEHACK_CLIENT_SECRET` | YesWeHack | API App client secret |
+| `YESWEHACK_REFRESH_TOKEN` | YesWeHack | Refresh token from the initial OAuth authorization |
+| `YESWEHACK_REDIRECT_URI` | YesWeHack | Exact redirect URI configured on the API App |
+| `YESWEHACK_APP_HEADER_NAME` | YesWeHack | Application header name supplied during API Apps setup |
+| `YESWEHACK_APP_HEADER_VALUE` | YesWeHack | Application header value supplied during API Apps setup |
+| `BUGCROWD_API_TOKEN` | Bugcrowd | Hacker API token, including its required authorization prefix |
+| `INTIGRITI_API_TOKEN` | Intigriti | Researcher API personal access token |
+
+For Bugcrowd, optionally create repository variable `BUGCROWD_API_URL` with `https://hacker-api.bugcrowd.com` (US) or `https://hacker-api.eu.bugcrowd.net` (EU). If unset, the workflow defaults to the US host.
+
+### Directory and limitations
+
+After a successful run, see [the multi-platform directory](platform-directory/README.md) and [CSV](platform-directory/programs.csv). The first run creates a quiet baseline; later detected program, scope, rules, or YesWeHack credit-cost changes trigger alerts.
+
+The directory includes only programs returned by each authenticated API. It does not claim to contain every platform program. Bugcrowd and Intigriti are not assigned a made-up HackerOne-style per-program Signal minimum. YesWeHack credits are a submission cost, not a Signal score. The integrations are read-only: they do not submit reports, consume credits, or scan target assets.
+
+**Important:** the platform adapters are newly added and need live credential/API validation before relying on them for complete coverage. A platform API may change, restrict account access, or expose only selected programs. Check each workflow run for warnings and verify program details on the platform before submitting.
+
+Official references: [YesWeHack API Apps](https://helpcenter.yeswehack.io/en/articles/508592-api-apps), [YesWeHack credits](https://helpcenter.yeswehack.io/en/articles/711408-yeswehack-credits), [Bugcrowd Hacker API](https://docs.bugcrowd.com/hacker-api/getting-started/), [Intigriti Researcher API](https://kb.intigriti.com/en/articles/8529303-intigriti-researcher-api).
