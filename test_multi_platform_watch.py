@@ -86,5 +86,9 @@ class MultiPlatformTests(unittest.TestCase):
         self.assertEqual(alerts, 0)
         self.assertIn(('/v1/programs', {'limit': 50, 'offset': 50}), calls)
 
+    def test_bugcrowd_rejects_incomplete_scope_payload(self):
+        with self.assertRaises(RuntimeError):
+            watch.stable_scope({'in_scope': [], 'out_of_scope': []})
+
 if __name__ == "__main__":
     unittest.main()
