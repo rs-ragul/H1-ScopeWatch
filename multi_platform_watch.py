@@ -280,7 +280,9 @@ def main():
             result,failed,sent=run(token); rows+=result; errors+=failed; alerts+=sent
             print(f"{label}: {len(result)} accessible programs, {failed} detail errors, {sent} alerts.")
         except Exception as e:
-            errors+=1; print(f"::warning::{label} failed ({type(e).__name__}); other platforms continue.")
+            errors += 1
+            safe = str(e) if isinstance(e, RuntimeError) and (str(e).startswith("HTTP ") or str(e).startswith("OAuth refresh HTTP ")) else type(e).__name__
+            print(f"::warning::{label} failed ({safe}); other platforms continue.", flush=True)
     if not configured: print("No platform API secrets configured; nothing to do."); return 0
     if PENDING_NOTIFICATIONS:
         try: flush_notifications()
@@ -289,7 +291,8 @@ def main():
             print(f"::error::Notification digest delivery failed ({type(e).__name__}).")
     if rows: write_directory(rows)
     print(f"Scan complete: {len(rows)} programs, {alerts} alerts, {errors} errors.")
-    return 1 if errors else 0
+    successful = {r.get("platform") for r in rows}
+    return 0 if successful else 1
 
 
 if __name__=="__main__":
