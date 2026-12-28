@@ -1,6 +1,6 @@
 # Multi-platform program directory
 
-Last checked: **2026-12-28 13:02 UTC**
+Last checked: **2026-12-28 21:51 UTC**
 
 Accessible programs: **543**
 
@@ -531,7 +531,7 @@ Only programs returned by your authenticated researcher APIs are listed; this is
 | Intigriti | [Lansweeper Bug Bounty Program](https://app.intigriti.com/researcher/programs/lansweeper1) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
 | Intigriti | [MAGNIFIC VDP](https://app.intigriti.com/researcher/programs/freepikcompany) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [MijnJessa](https://app.intigriti.com/researcher/programs/mijnjessa) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
-| Intigriti | [Monzo Public Bug Bounty Program](https://app.intigriti.com/researcher/programs/monzopublicbugbountyprogram) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
+| Intigriti | [Monzo Public Bug Bounty Program](https://app.intigriti.com/researcher/programs/monzopublicbugbountyprogram) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
 | Intigriti | [My bpost app](https://app.intigriti.com/researcher/programs/bpostmailingmaker) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [Newpharma](https://app.intigriti.com/researcher/programs/newpharma) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [Nexuzhealth](https://app.intigriti.com/researcher/programs/nexuzhealth) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
