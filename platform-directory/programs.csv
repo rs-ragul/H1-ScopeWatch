@@ -492,3 +492,53 @@ Bugcrowd,Zendesk Managed Bug Bounty Engagement,zendesk,Engagement,in_progress,,N
 Bugcrowd,Ziff Davis Vulnerability Disclosure Program,ziffdavis-vdp-pro,Engagement,in_progress,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/ziffdavis-vdp-pro
 Bugcrowd,Zola Managed Bug Bounty ,zola-mbb-og,Engagement,in_progress_paused,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/zola-mbb-og
 Bugcrowd,Zoopla Vulnerability Disclosure Engagement,houseful-zoopla-vdp,Engagement,in_progress,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/houseful-zoopla-vdp
+Intigriti,Arm,arm,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/arm
+Intigriti,Atolls Vulnerability Disclosure Program (VDP),atollsvdp,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/atollsvdp
+Intigriti,Bitvavo VDP,bitvavovdp,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/bitvavovdp
+Intigriti,BorgWarner Vulnerability Disclosure Program,borgwarnervdp,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/borgwarnervdp
+Intigriti,Business Insider,insiderinc,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/insiderinc
+Intigriti,Canada Post - Responsible Disclosure Program,innovapost,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/innovapost
+Intigriti,Capture Our Flag,captureourflag,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/captureourflag
+Intigriti,Coveo VDP,coveovulnerabilitydisclosureprogram,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/coveovulnerabilitydisclosureprogram
+Intigriti,Cyber Security Coalition,cybersecuritycoalition,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/cybersecuritycoalition
+Intigriti,De Volkskrant,devolkskrant,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/devolkskrant
+Intigriti,DHL Group Vulnerability Disclosure Program,dhlvdp,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/dhlvdp
+Intigriti,Doccle Bug Bounty program,doccle,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/doccle
+Intigriti,Donorbox Vulnerability Disclosure Project,donorboxvdp,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/donorboxvdp
+Intigriti,Dstny,dstnybugbounty,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/dstnybugbounty
+Intigriti,Enviso Ticketing,gantner,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/gantner
+Intigriti,European Space Agency (ESA) VDP,europeanspaceagencyvdp,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/europeanspaceagencyvdp
+Intigriti,Fing Bug Bounty Program,fing,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/fing
+Intigriti,Flywire Vulnerability Disclose Program,flywirevulnerabilitydiscloseprogram,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/flywirevulnerabilitydiscloseprogram
+Intigriti,House of HR,houseofhrpublic,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/houseofhrpublic
+Intigriti,Ideals Bug Bounty Program,ideals,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/ideals
+Intigriti,Lansweeper Bug Bounty Program,lansweeper1,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/lansweeper1
+Intigriti,MAGNIFIC VDP,freepikcompany,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/freepikcompany
+Intigriti,MijnJessa,mijnjessa,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/mijnjessa
+Intigriti,Monzo Public Bug Bounty Program,monzopublicbugbountyprogram,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/monzopublicbugbountyprogram
+Intigriti,My bpost app,bpostmailingmaker,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/bpostmailingmaker
+Intigriti,Newpharma,newpharma,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/newpharma
+Intigriti,Nexuzhealth,nexuzhealth,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/nexuzhealth
+Intigriti,Ninja Kiwi Games Bug Bounty program,ninjakiwigames,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/ninjakiwigames
+Intigriti,NVIDIA Public Bug Bounty,nvidiapublicbugbounty,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/nvidiapublicbugbounty
+Intigriti,Online enrollment for students Bug Bounty Program,onlineinschrijvingenbetalingstoepassing,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/onlineinschrijvingenbetalingstoepassing
+Intigriti,Port of Antwerp-Bruges,portofantwerp,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/portofantwerp
+Intigriti,RAMPF Bug Bounty,rampfbugbounty,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/rampfbugbounty
+Intigriti,RIPE NCC,ripencc,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/ripencc
+Intigriti,Salto CloudWorks,salto-ks,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/salto-ks
+Intigriti,SBB - Swiss Federal Railways,sbbglobal,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/sbbglobal
+Intigriti,Signicat Responsible Disclosure,signicatresponsibledisclosure,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/signicatresponsibledisclosure
+Intigriti,SimScale,simscale,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/simscale
+Intigriti,Social Deal,socialdeal,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/socialdeal
+Intigriti,Soundtrack Technologies,soundtrackyourbrand,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/soundtrackyourbrand
+Intigriti,Superdrug,superdrug,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/superdrug
+Intigriti,The Coca-Cola Company Vulnerability Disclosure Program,coca-cola,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/coca-cola
+Intigriti,The Telegraph VDP,thetelegraphvdp,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/thetelegraphvdp
+Intigriti,Tomorrowland,tomorrowland,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/tomorrowland
+Intigriti,Torfs,torfs,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/torfs
+Intigriti,Uphold,upholdcom,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/upholdcom
+Intigriti,UZ Leuven,uzleuven,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/uzleuven
+Intigriti,VDP,vdp,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/vdp
+Intigriti,Visma,visma,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/visma
+Intigriti,Wireless Logic,wirelesslogic,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/wirelesslogic
+Intigriti,WP Engine VDP,wpengine,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/wpengine
