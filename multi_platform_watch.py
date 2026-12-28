@@ -168,7 +168,8 @@ def stable_scope(scope):
     if not isinstance(scope, dict): raise RuntimeError('Unexpected Bugcrowd scope response')
     result = {}
     for key in ('in_scope', 'out_of_scope', 'vrt_exclusions'):
-        value = scope.get(key, [])
+        if key not in scope: raise RuntimeError('Bugcrowd scope response missing field: ' + key)
+        value = scope[key]
         if not isinstance(value, list): raise RuntimeError('Unexpected Bugcrowd scope field: ' + key)
         result[key] = sorted(value, key=lambda item: json.dumps(item, sort_keys=True, separators=(',', ':'), ensure_ascii=False, default=str))
     return result
