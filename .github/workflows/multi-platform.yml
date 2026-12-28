@@ -1,5 +1,11 @@
 name: Multi-platform ScopeWatch
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'multi_platform_watch.py'
+      - 'test_multi_platform_watch.py'
+      - '.github/workflows/multi-platform.yml'
   workflow_dispatch:
   schedule:
     - cron: '17,47 * * * *'
@@ -10,6 +16,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   watch:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
