@@ -53,6 +53,15 @@ class MultiPlatformTests(unittest.TestCase):
         self.assertIn("bugcrowd.com/engagements/", watch.url_for("Bugcrowd", "demo"))
         self.assertIn("intigriti.com/researcher/programs/", watch.url_for("Intigriti", "demo"))
 
+    def test_bugcrowd_scope_fingerprint_ignores_order_and_timestamps(self):
+        first = {'engagement_id':'x','last_updated_at':'2026-01-01T00:00:00Z','in_scope':[{'type':'url','value':'a'},{'type':'domain','value':'b'}],'out_of_scope':[{'value':'c'}],'vrt_exclusions':[]}
+        second = {'engagement_id':'x','last_updated_at':'2026-02-01T00:00:00Z','in_scope':[{'type':'domain','value':'b'},{'type':'url','value':'a'}],'out_of_scope':[{'value':'c'}],'vrt_exclusions':[]}
+        self.assertEqual(watch.fp(watch.stable_scope(first)), watch.fp(watch.stable_scope(second)))
+
+    def test_bugcrowd_scope_fingerprint_detects_asset_change(self):
+        first = {'in_scope':[{'type':'domain','value':'a'}],'out_of_scope':[],'vrt_exclusions':[]}
+        second = {'in_scope':[{'type':'domain','value':'b'}],'out_of_scope':[],'vrt_exclusions':[]}
+        self.assertNotEqual(watch.fp(watch.stable_scope(first)), watch.fp(watch.stable_scope(second)))
 
 if __name__ == "__main__":
     unittest.main()
