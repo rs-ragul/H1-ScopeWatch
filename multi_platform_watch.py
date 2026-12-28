@@ -49,7 +49,7 @@ def get_json(base, path, headers=None, params=None):
             retryable = e.code in (429, 500, 502, 503, 504) or (e.code == 403 and retry.isdigit())
             if not retryable or attempt == 3:
                 raise RuntimeError(f"HTTP {e.code} at {path}") from None
-            time.sleep(max(2 ** attempt, int(retry) if retry.isdigit() else 0)))
+            time.sleep(max(2 ** attempt, int(retry) if retry.isdigit() else 0))
         except (URLError, TimeoutError, json.JSONDecodeError):
             if attempt == 3: raise RuntimeError("Network/JSON error") from None
             time.sleep(2 ** attempt)
