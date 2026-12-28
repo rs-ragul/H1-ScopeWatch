@@ -1,6 +1,6 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-27 07:46 UTC**
+Last checked: **2026-12-28 08:49 UTC**
 
 Public programs listed: **591** · Public candidates: 591 · Detail request failures: 0
 
@@ -468,7 +468,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [GetYourGuide VDP](https://hackerone.com/getyourguide_vdp) | Non-bounty / VDP | open | 1.0 |
 | [GitLab](https://hackerone.com/gitlab) | Bug bounty | open | 1.0 |
 | [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) | Bug bounty | paused | 1.0 |
-| [GoCD](https://hackerone.com/gocd) | Non-bounty / VDP | paused | 1.0 |
+| [GoCD](https://hackerone.com/gocd) | Non-bounty / VDP | open | 1.0 |
 | [Grab](https://hackerone.com/grab) | Bug bounty | open | 1.0 |
 | [Hack The Box](https://hackerone.com/hack_the_box) | Non-bounty / VDP | open | 1.0 |
 | [Helium](https://hackerone.com/helium) | Bug bounty | paused | 1.0 |
