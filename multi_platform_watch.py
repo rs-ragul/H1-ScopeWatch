@@ -154,38 +154,59 @@ def bc_base():
     return v
 
 
-def run_bugcrowd(state, token):
-    base = bc_base(); h = {"Authorization": token}; data = []; offset = 0
-    while True:
-        p = get_json(base, "/v1/engagements", h, {"limit":100,"offset":offset}); batch = items(p); data += batch
-        if not p.get("pagination", {}).get("has_more") or not batch: break
-        offset += len(batch)
-    store = state["platforms"].setdefault("bugcrowd", {}); initialized = store.get("_initialized", False)
-    rows=[]; errors=alerts=0
-    for x in data:
-        a=attrs(x); ident=x.get("id") or a.get("id") or a.get("slug")
-        if ident is None: continue
-        k=str(ident); slug=a.get("slug") or a.get("code") or k; name=str(a.get("name") or a.get("title") or a.get("program_name") or k)
-        meta={z:a.get(z) for z in ("name","title","slug","status","state","updated_at","last_updated_at","changed_at","last_activity_at","reward_range","max_severity")}
-        old=store.get(k); old=old if isinstance(old,dict) else None
-        marker=any(a.get(z) is not None for z in ("updated_at","last_updated_at","changed_at","last_activity_at"))
-        check=not old or old.get("meta") != fp(meta) or old.get("detail") is None
-        detail=old.get("detail") if old else None; ok=not check
-        if check:
-            try:
-                prefix="/v1/engagements/"+quote(k,safe="")
-                scope=get_json(base,prefix+"/scope",h); versions=get_json(base,prefix+"/brief/versions",h); announcements=get_json(base,prefix+"/announcements",h)
-                detail=fp({"scope":scope,"brief_versions":versions,"announcements":announcements}); ok=True
-            except (RuntimeError,ValueError,TypeError,KeyError): errors+=1
-        link=url_for("Bugcrowd",slug); rows.append({"platform":"Bugcrowd","program":name,"slug":str(slug),"type":a.get("type","Engagement"),"status":a.get("status",a.get("state","")),"cost":"","requirement":"No per-program Signal threshold exposed by Hacker API","url":link})
-        if old and old.get("detail") is not None and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
-            send("Bugcrowd",name,link,["SCOPE / BRIEF / ANNOUNCEMENTS CHANGED" if old.get("detail") != detail else "ENGAGEMENT DETAILS CHANGED"],"API results are limited to engagements accessible to your account."); alerts+=1
-        elif not old and initialized:
-            send("Bugcrowd",name,link,["NEW ENGAGEMENT AVAILABLE"]); alerts+=1
-        store[k]={"meta":fp(meta) if ok or not old else old.get("meta"),"detail":detail}; state_save(state)
-    store["_initialized"]=True; state_save(state)
-    return rows,errors,alerts
+BC_LAST_REQUEST = 0.0
 
+def bugcrowd_json(base, path, headers=None, params=None):
+    global BC_LAST_REQUEST
+    wait = 1.05 - (time.monotonic() - BC_LAST_REQUEST)
+    if wait > 0: time.sleep(wait)
+    BC_LAST_REQUEST = time.monotonic()
+    return get_json(base, path, headers, params)
+
+def stable_scope(scope):
+    if not isinstance(scope, dict): raise RuntimeError('Unexpected Bugcrowd scope response')
+    result = {}
+    for key in ('in_scope', 'out_of_scope', 'vrt_exclusions'):
+        value = scope.get(key, [])
+        if not isinstance(value, list): raise RuntimeError('Unexpected Bugcrowd scope field: ' + key)
+        result[key] = sorted(value, key=lambda item: json.dumps(item, sort_keys=True, separators=(',', ':'), ensure_ascii=False, default=str))
+    return result
+
+def run_bugcrowd(state, token):
+    base = bc_base(); h = {'Authorization': token}; data = []; offset = 0
+    while True:
+        p = bugcrowd_json(base, '/v1/engagements', h, {'limit': 100, 'offset': offset})
+        batch = items(p); data += batch
+        if not p.get('pagination', {}).get('has_more') or not batch: break
+        offset += len(batch)
+    store = state['platforms'].setdefault('bugcrowd', {}); initialized = store.get('_initialized', False)
+    rows = []; errors = alerts = 0
+    for x in data:
+        a = attrs(x); ident = x.get('id') or a.get('id') or a.get('slug')
+        if ident is None: continue
+        k = str(ident); slug = a.get('slug') or a.get('code') or k
+        name = str(a.get('name') or a.get('title') or a.get('program_name') or k)
+        old = store.get(k); old = old if isinstance(old, dict) else None
+        ok = False; scope_hash = None
+        try:
+            scope = bugcrowd_json(base, '/v1/engagements/' + quote(k, safe='') + '/scope', h)
+            scope_hash = fp(stable_scope(scope)); ok = True
+        except (RuntimeError, ValueError, TypeError, KeyError) as exc:
+            errors += 1
+            detail = str(exc) if isinstance(exc, RuntimeError) and str(exc).startswith('HTTP ') else type(exc).__name__
+            print('::warning::Bugcrowd scope fetch failed for ' + quote(str(slug), safe='') + ' (' + detail + ').', flush=True)
+        link = url_for('Bugcrowd', slug)
+        rows.append({'platform':'Bugcrowd','program':name,'slug':str(slug),'type':a.get('type','Engagement'),'status':a.get('status',a.get('state','')),'cost':'','requirement':'No per-program Signal threshold exposed by Hacker API','url':link})
+        comparable = old is not None and old.get('scope_schema') == 1 and old.get('scope_hash')
+        if ok and comparable and old.get('scope_hash') != scope_hash:
+            send('Bugcrowd', name, link, ['BUGCROWD SCOPE CHANGED'], 'Review in-scope targets, exclusions and VRT rules.'); alerts += 1
+        elif not old and initialized and ok:
+            send('Bugcrowd', name, link, ['NEW ENGAGEMENT AVAILABLE']); alerts += 1
+        if ok: store[k] = {'scope_schema':1,'scope_hash':scope_hash}
+        elif old is None: store[k] = {'scope_schema':1,'scope_hash':None}
+        state_save(state)
+    store['_initialized'] = True; state_save(state)
+    return rows, errors, alerts
 
 def inti_changed(token):
     h={"Authorization":"Bearer "+token}
