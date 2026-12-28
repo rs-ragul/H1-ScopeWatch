@@ -28,7 +28,7 @@ def attrs(item):
 def items(payload):
     if isinstance(payload, list): return payload
     if isinstance(payload, dict):
-        for key in ("items", "data", "programs", "engagements"):
+        for key in ("items", "records", "data", "programs", "engagements"):
             if isinstance(payload.get(key), list): return payload[key]
     raise RuntimeError("Unexpected API list response")
 
@@ -45,10 +45,11 @@ def get_json(base, path, headers=None, params=None):
             time.sleep(0.25)
             return data
         except HTTPError as e:
-            if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
-                raise RuntimeError(f"HTTP {e.code} at {path}") from None
             retry = e.headers.get("Retry-After", "")
-            time.sleep(max(2 ** attempt, int(retry) if retry.isdigit() else 0))
+            retryable = e.code in (429, 500, 502, 503, 504) or (e.code == 403 and retry.isdigit())
+            if not retryable or attempt == 3:
+                raise RuntimeError(f"HTTP {e.code} at {path}") from None
+            time.sleep(max(2 ** attempt, int(retry) if retry.isdigit() else 0)))
         except (URLError, TimeoutError, json.JSONDecodeError):
             if attempt == 3: raise RuntimeError("Network/JSON error") from None
             time.sleep(2 ** attempt)
@@ -224,36 +225,50 @@ def inti_changed(token):
     return result
 
 
-def run_intigriti(state,token):
-    h={"Authorization":"Bearer "+token}; data=[]; offset=0; limit=100
+def run_intigriti(state, token):
+    h = {'Authorization': 'Bearer ' + token}
+    data = []; offset = 0; limit = 50
     while True:
-        p=get_json(INTI,"/v1/programs",h,{"limit":limit,"offset":offset}); batch=items(p); data+=batch
-        if len(batch)<limit or not p.get("pagination",{}).get("hasMore",p.get("pagination",{}).get("has_more",False)): break
-        offset+=len(batch)
-    try: changed=inti_changed(token)
-    except (RuntimeError,ValueError,TypeError,KeyError): changed=set()
-    store=state["platforms"].setdefault("intigriti",{}); initialized=store.get("_initialized",False); rows=[]; errors=alerts=0
+        page = get_json(INTI, '/v1/programs', h, {'limit': limit, 'offset': offset})
+        batch = items(page); data.extend(batch)
+        max_count = int(page.get('max_count', offset + len(batch)))
+        if not batch or len(batch) < limit or offset + len(batch) >= max_count: break
+        offset += len(batch)
+    try: changed = inti_changed(token)
+    except (RuntimeError, ValueError, TypeError, KeyError): changed = set()
+    store = state['platforms'].setdefault('intigriti', {}); initialized = store.get('_initialized', False)
+    rows = []; errors = alerts = 0
     for x in data:
-        a=attrs(x); ident=x.get("id") or a.get("id") or a.get("programId")
+        a = attrs(x); ident = x.get('id') or a.get('id') or a.get('programId')
         if ident is None: continue
-        k=str(ident); slug=a.get("handle") or a.get("slug") or k; name=str(a.get("name") or a.get("companyName") or a.get("programName") or slug)
-        meta={z:a.get(z) for z in ("name","companyName","programName","handle","slug","status","statusId","type","typeId","updatedAt","lastUpdatedAt")}
-        old=store.get(k); old=old if isinstance(old,dict) else None
-        marker=any(a.get(z) is not None for z in ("updatedAt","lastUpdatedAt","updated_at","last_updated_at"))
-        check=not old or old.get("meta") != fp(meta) or old.get("detail") is None or k in changed
-        detail=old.get("detail") if old else None; ok=not check
+        k = str(ident); slug = a.get('handle') or a.get('slug') or k
+        name = str(a.get('name') or a.get('companyName') or a.get('programName') or slug)
+        meta = {z: a.get(z) for z in ('handle','name','following','min_bounty','max_bounty','confidentiality_level','status','type','industry')}
+        old = store.get(k); old = old if isinstance(old, dict) else None
+        meta_hash = fp(meta)
+        check = old is None or old.get('meta') != meta_hash or k in changed
+        detail = old.get('detail') if old else None; ok = not check
         if check:
-            try: detail=fp(get_json(INTI,"/v1/programs/"+quote(k,safe=""),h)); ok=True
-            except (RuntimeError,ValueError,TypeError,KeyError): errors+=1
-        link=url_for("Intigriti",slug); rows.append({"platform":"Intigriti","program":name,"slug":str(slug),"type":a.get("type",a.get("typeId","")),"status":a.get("status",a.get("statusId","")),"cost":"","requirement":"No per-program minimum Signal documented; check required skills/rules","url":link})
-        if old and old.get("detail") is not None and ok and (old.get("meta") != fp(meta) or old.get("detail") != detail):
-            send("Intigriti",name,link,["SCOPE / RULES / PROGRAM DETAILS CHANGED"]); alerts+=1
-        elif not old and initialized:
-            send("Intigriti",name,link,["NEW PROGRAM AVAILABLE"]); alerts+=1
-        store[k]={"meta":fp(meta) if ok or not old else old.get("meta"),"detail":detail}; state_save(state)
-    store["_initialized"]=True; state_save(state)
-    return rows,errors,alerts
-
+            try: detail = fp(get_json(INTI, '/v1/programs/' + quote(k, safe=''), h)); ok = True
+            except (RuntimeError, ValueError, TypeError, KeyError) as exc:
+                errors += 1
+                detail_msg = str(exc) if isinstance(exc, RuntimeError) and str(exc).startswith('HTTP ') else type(exc).__name__
+                print('::warning::Intigriti program detail failed for ' + quote(str(slug), safe='') + ' (' + detail_msg + ').', flush=True)
+        link = url_for('Intigriti', slug)
+        type_value = a.get('type', '')
+        status_value = a.get('status', '')
+        if isinstance(type_value, dict): type_value = type_value.get('value', type_value.get('id', ''))
+        if isinstance(status_value, dict): status_value = status_value.get('value', status_value.get('id', ''))
+        rows.append({'platform':'Intigriti','program':name,'slug':str(slug),'type':type_value,'status':status_value,'cost':'','requirement':'Check program bounty tiers and rules of engagement','url':link})
+        if old and old.get('detail') is not None and ok and (old.get('meta') != meta_hash or old.get('detail') != detail):
+            send('Intigriti', name, link, ['PROGRAM SCOPE / RULES / DETAILS CHANGED']); alerts += 1
+        elif not old and initialized and ok:
+            send('Intigriti', name, link, ['NEW PROGRAM AVAILABLE']); alerts += 1
+        if ok: store[k] = {'meta':meta_hash,'detail':detail}
+        elif old is None: store[k] = {'meta':None,'detail':None}
+        state_save(state)
+    store['_initialized'] = True; state_save(state)
+    return rows, errors, alerts
 
 def write_directory(rows):
     OUT.mkdir(parents=True,exist_ok=True); fields=["platform","program","slug","type","status","cost","requirement","url"]
@@ -284,15 +299,16 @@ def main():
             safe = str(e) if isinstance(e, RuntimeError) and (str(e).startswith("HTTP ") or str(e).startswith("OAuth refresh HTTP ")) else type(e).__name__
             print(f"::warning::{label} failed ({safe}); other platforms continue.", flush=True)
     if not configured: print("No platform API secrets configured; nothing to do."); return 0
+    delivery_failed = False
     if PENDING_NOTIFICATIONS:
         try: flush_notifications()
         except Exception as e:
-            errors += 1
+            errors += 1; delivery_failed = True
             print(f"::error::Notification digest delivery failed ({type(e).__name__}).")
     if rows: write_directory(rows)
     print(f"Scan complete: {len(rows)} programs, {alerts} alerts, {errors} errors.")
     successful = {r.get("platform") for r in rows}
-    return 0 if successful else 1
+    return 1 if delivery_failed or not successful else 0
 
 
 if __name__=="__main__":
