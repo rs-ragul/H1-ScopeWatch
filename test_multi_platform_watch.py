@@ -63,5 +63,28 @@ class MultiPlatformTests(unittest.TestCase):
         second = {'in_scope':[{'type':'domain','value':'b'}],'out_of_scope':[],'vrt_exclusions':[]}
         self.assertNotEqual(watch.fp(watch.stable_scope(first)), watch.fp(watch.stable_scope(second)))
 
+    def test_intigriti_records_response_shape(self):
+        self.assertEqual(watch.items({'max_count': 2, 'records': [{'id': 'a'}, {'id': 'b'}]}), [{'id': 'a'}, {'id': 'b'}])
+
+    def test_intigriti_programs_offset_pagination(self):
+        first = [{'id': f'p{i}', 'handle': f'h{i}', 'name': f'Program {i}'} for i in range(50)]
+        second = [{'id': 'p50', 'handle': 'h50', 'name': 'Program 50'}]
+        calls = []
+        def fake_get(base, path, headers=None, params=None):
+            calls.append((path, params or {}))
+            if path == '/v1/programs':
+                if (params or {}).get('offset') == 0: return {'records': first, 'max_count': 51}
+                return {'records': second, 'max_count': 51}
+            if path == '/v1/programs/activities': return {'records': [], 'max_count': 0}
+            if path.startswith('/v1/programs/'): return {'id': path.rsplit('/', 1)[-1], 'domains': {'content': []}, 'rules_of_engagement': None}
+            raise AssertionError(path)
+        state = {'platforms': {}}
+        with patch('multi_platform_watch.get_json', side_effect=fake_get), patch('multi_platform_watch.state_save'):
+            rows, errors, alerts = watch.run_intigriti(state, 'test-token')
+        self.assertEqual(len(rows), 51)
+        self.assertEqual(errors, 0)
+        self.assertEqual(alerts, 0)
+        self.assertIn(('/v1/programs', {'limit': 50, 'offset': 50}), calls)
+
 if __name__ == "__main__":
     unittest.main()
