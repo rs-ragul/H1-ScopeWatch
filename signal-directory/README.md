@@ -1,8 +1,8 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-28 08:49 UTC**
+Last checked: **2026-12-29 08:50 UTC**
 
-Public programs listed: **591** · Public candidates: 591 · Detail request failures: 0
+Public programs listed: **590** · Public candidates: 590 · Detail request failures: 0
 
 Sorted by minimum Signal (no requirement first; unknown last). Public bug bounty and non-bounty programs returned by the Hacker API, including their submission state. Private programs and personal eligibility are excluded.
 
@@ -17,7 +17,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | No requirement | 5 |
 | -1.0 | 14 |
 | 0.0 | 340 |
-| 1.0 | 170 |
+| 1.0 | 169 |
 | 1.5 | 1 |
 | 2.0 | 10 |
 | 2.5 | 2 |
@@ -227,7 +227,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [KAYAK](https://hackerone.com/kayak) | Bug bounty | open | 0.0 |
 | [KeyBank](https://hackerone.com/keybank) | Non-bounty / VDP | open | 0.0 |
 | [KKR-VDP](https://hackerone.com/kkr_vdp) | Non-bounty / VDP | open | 0.0 |
-| [Krisp](https://hackerone.com/krisp) | Bug bounty | open | 0.0 |
+| [Krisp](https://hackerone.com/krisp) | Bug bounty | paused | 0.0 |
 | [Lark Technologies](https://hackerone.com/lark_technologies) | Bug bounty | open | 0.0 |
 | [LATAM Airlines](https://hackerone.com/latamairlines) | Non-bounty / VDP | open | 0.0 |
 | [LaunchDarkly](https://hackerone.com/launchdarkly) | Bug bounty | paused | 0.0 |
@@ -426,7 +426,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Basecamp](https://hackerone.com/basecamp) | Bug bounty | open | 1.0 |
 | [Bime](https://hackerone.com/bime) | Bug bounty | paused | 1.0 |
 | [bitaccess](https://hackerone.com/bitaccess) | Bug bounty | paused | 1.0 |
-| [BitMEX](https://hackerone.com/bitmex) | Bug bounty | open | 1.0 |
 | [Bitwarden](https://hackerone.com/bitwarden) | Non-bounty / VDP | open | 1.0 |
 | [Booking.com](https://hackerone.com/bookingcom) | Bug bounty | open | 1.0 |
 | [Boozt Fashion AB](https://hackerone.com/boozt) | Bug bounty | open | 1.0 |
@@ -459,7 +458,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Exodus](https://hackerone.com/exodus) | Bug bounty | open | 1.0 |
 | [Fastify](https://hackerone.com/fastify) | Non-bounty / VDP | paused | 1.0 |
 | [Fertitta Entertainment](https://hackerone.com/fertitta_entertainment) | Non-bounty / VDP | open | 1.0 |
-| [FetLife](https://hackerone.com/fetlife) | Bug bounty | open | 1.0 |
+| [FetLife](https://hackerone.com/fetlife) | Bug bounty | paused | 1.0 |
 | [Flipkart](https://hackerone.com/flipkart) | Bug bounty | open | 1.0 |
 | [FloQast](https://hackerone.com/floqast) | Bug bounty | open | 1.0 |
 | [Ford](https://hackerone.com/ford) | Non-bounty / VDP | open | 1.0 |

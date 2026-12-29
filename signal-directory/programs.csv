@@ -182,7 +182,7 @@ Kaseya,kaseya,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/kaseya
 KAYAK,kayak,Bug bounty,open,Required,0.0,https://hackerone.com/kayak
 KeyBank,keybank,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/keybank
 KKR-VDP,kkr_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/kkr_vdp
-Krisp,krisp,Bug bounty,open,Required,0.0,https://hackerone.com/krisp
+Krisp,krisp,Bug bounty,paused,Required,0.0,https://hackerone.com/krisp
 Lark Technologies,lark_technologies,Bug bounty,open,Required,0.0,https://hackerone.com/lark_technologies
 LATAM Airlines,latamairlines,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/latamairlines
 LaunchDarkly,launchdarkly,Bug bounty,paused,Required,0.0,https://hackerone.com/launchdarkly
@@ -376,7 +376,6 @@ BankUnited,bankunited,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/b
 Basecamp,basecamp,Bug bounty,open,Required,1.0,https://hackerone.com/basecamp
 Bime,bime,Bug bounty,paused,Required,1.0,https://hackerone.com/bime
 bitaccess,bitaccess,Bug bounty,paused,Required,1.0,https://hackerone.com/bitaccess
-BitMEX,bitmex,Bug bounty,open,Required,1.0,https://hackerone.com/bitmex
 Bitwarden,bitwarden,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/bitwarden
 Booking.com,bookingcom,Bug bounty,open,Required,1.0,https://hackerone.com/bookingcom
 Boozt Fashion AB,boozt,Bug bounty,open,Required,1.0,https://hackerone.com/boozt
@@ -409,7 +408,7 @@ EXNESS,exness,Bug bounty,open,Required,1.0,https://hackerone.com/exness
 Exodus,exodus,Bug bounty,open,Required,1.0,https://hackerone.com/exodus
 Fastify,fastify,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/fastify
 Fertitta Entertainment,fertitta_entertainment,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/fertitta_entertainment
-FetLife,fetlife,Bug bounty,open,Required,1.0,https://hackerone.com/fetlife
+FetLife,fetlife,Bug bounty,paused,Required,1.0,https://hackerone.com/fetlife
 Flipkart,flipkart,Bug bounty,open,Required,1.0,https://hackerone.com/flipkart
 FloQast,floqast,Bug bounty,open,Required,1.0,https://hackerone.com/floqast
 Ford,ford,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/ford
