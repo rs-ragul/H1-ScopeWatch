@@ -366,7 +366,7 @@ Bugcrowd,Retool Vulnerability Disclosure Program,retool-vdp,Engagement,in_progre
 Bugcrowd,Revyz - Marketplace Bug Bounty Program ,revyz,Engagement,in_progress,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/revyz
 Bugcrowd,RMIT University Vulnerability Disclosure Program,rmit-university-vdp-pro,Engagement,in_progress,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/rmit-university-vdp-pro
 Bugcrowd,ROKT Vulnerability Disclosure,rokt-pte-vdp-pro,Engagement,in_progress,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/rokt-pte-vdp-pro
-Bugcrowd,Roobet Vulnerability Disclosure Program,roobet-vdp,Engagement,in_progress,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/roobet-vdp
+Bugcrowd,Roobet Vulnerability Disclosure Program,roobet-vdp,Engagement,in_progress_paused,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/roobet-vdp
 Bugcrowd,Royal Automotive Club of Victoria (RACV) Vulnerability Disclosure Engagement,racv-vdp-pro,Engagement,in_progress,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/racv-vdp-pro
 Bugcrowd,RSAC Vulnerability Disclosure Engagement ,rsac-vdp-pro,Engagement,in_progress,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/rsac-vdp-pro
 Bugcrowd,RV Softwares Marketplace Bug Bounty Program,rv-softwares,Engagement,in_progress,,No per-program Signal threshold exposed by Hacker API,https://bugcrowd.com/engagements/rv-softwares
@@ -520,7 +520,7 @@ Intigriti,My bpost app,bpostmailingmaker,Bug Bounty,Open,,Check program bounty t
 Intigriti,Newpharma,newpharma,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/newpharma
 Intigriti,Nexuzhealth,nexuzhealth,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/nexuzhealth
 Intigriti,Ninja Kiwi Games Bug Bounty program,ninjakiwigames,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/ninjakiwigames
-Intigriti,NVIDIA Public Bug Bounty,nvidiapublicbugbounty,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/nvidiapublicbugbounty
+Intigriti,NVIDIA Public Bug Bounty,nvidiapublicbugbounty,Bug Bounty,Suspended,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/nvidiapublicbugbounty
 Intigriti,Online enrollment for students Bug Bounty Program,onlineinschrijvingenbetalingstoepassing,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/onlineinschrijvingenbetalingstoepassing
 Intigriti,Port of Antwerp-Bruges,portofantwerp,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/portofantwerp
 Intigriti,RAMPF Bug Bounty,rampfbugbounty,Bug Bounty,Open,,Check program bounty tiers and rules of engagement,https://app.intigriti.com/researcher/programs/rampfbugbounty
