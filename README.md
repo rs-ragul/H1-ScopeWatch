@@ -1,11 +1,11 @@
-# H1 ScopeWatch
+# ScopeSentinel
 
-A cloud-based, **read-only** monitor for open, public HackerOne programs (bug bounties and VDPs). It reads official API metadata — never scans target assets — and sends alerts for new public programs, in-scope additions, bounty eligibility changes, and edits to in-scope asset details.
+A cloud-based, **read-only multi-platform bug bounty intelligence monitor** for HackerOne, Bugcrowd, Intigriti and YesWeHack. It tracks accessible programs, scope/rules changes and platform-specific submission requirements. It reads API metadata only — it never scans target assets or submits reports.
 
-## Start here
+## HackerOne integration (legacy monitor)
 
 1. Generate a HackerOne personal **Hacker API** token at [HackerOne API settings](https://hackerone.com/settings/api_token). Copy the API username and token shown there.
-2. For **Gmail notifications**, use a dedicated sender Gmail account if possible. Enable 2-Step Verification for that account and create a [Google app password](https://myaccount.google.com/apppasswords) named H1 ScopeWatch. Do not use your regular Google password. App passwords give ongoing Google account access and can be revoked; Google may not offer them for some accounts. Alternatively, configure Telegram (below).
+2. For **Gmail notifications**, use a dedicated sender Gmail account if possible. Enable 2-Step Verification for that account and create a [Google app password](https://myaccount.google.com/apppasswords) named ScopeSentinel. Do not use your regular Google password. App passwords give ongoing Google account access and can be revoked; Google may not offer them for some accounts. Alternatively, configure Telegram (below).
 3. Open [this repository's Actions secrets](https://github.com/rs-ragul/H1-ScopeWatch/settings/secrets/actions). Add the following secrets individually.
 
 | Name | Value |
@@ -48,7 +48,7 @@ Run `python3 -m unittest -v test_scopewatch.py`. The live API and notification t
 - [GitHub Actions secrets](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets)
 
 
-## Multi-platform ScopeWatch
+## Multi-platform monitoring
 
 A separate **Multi-platform ScopeWatch** workflow is included for YesWeHack, Bugcrowd, and Intigriti. It runs every 30 minutes on GitHub Actions and reuses the existing Gmail/Telegram notification configuration. The existing HackerOne monitor and Signal Directory workflows are left unchanged.
 
