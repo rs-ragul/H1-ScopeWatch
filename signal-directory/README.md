@@ -1,6 +1,6 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-29 08:50 UTC**
+Last checked: **2026-12-30 08:32 UTC**
 
 Public programs listed: **590** · Public candidates: 590 · Detail request failures: 0
 
@@ -16,18 +16,18 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 |---|---:|
 | No requirement | 5 |
 | -1.0 | 14 |
-| 0.0 | 340 |
-| 1.0 | 169 |
+| 0.0 | 342 |
+| 1.0 | 168 |
 | 1.5 | 1 |
 | 2.0 | 10 |
 | 2.5 | 2 |
 | 3.0 | 11 |
 | 3.2 | 1 |
 | 4.0 | 5 |
-| 5.0 | 4 |
+| 5.0 | 3 |
 | 6.0 | 2 |
-| 7.0 | 1 |
-| Unknown / unavailable | 25 |
+| 7.0 | 2 |
+| Unknown / unavailable | 24 |
 
 
 ## No requirement
@@ -76,7 +76,9 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Alohi](https://hackerone.com/alohi) | Non-bounty / VDP | open | 0.0 |
 | [ALSCO](https://hackerone.com/alsco) | Bug bounty | open | 0.0 |
 | [Alshaya](https://hackerone.com/alshaya) | Non-bounty / VDP | open | 0.0 |
+| [Amazon Vulnerability Research Program](https://hackerone.com/amazonvrp) | Bug bounty | open | 0.0 |
 | [Amitree Inc](https://hackerone.com/amitree_inc) | Non-bounty / VDP | paused | 0.0 |
+| [Anker](https://hackerone.com/anker) | Bug bounty | open | 0.0 |
 | [Anywhere Real Estate](https://hackerone.com/anywhererealestate) | Non-bounty / VDP | open | 0.0 |
 | [AODocs](https://hackerone.com/aodocs) | Non-bounty / VDP | paused | 0.0 |
 | [Aon](https://hackerone.com/aon) | Non-bounty / VDP | open | 0.0 |
@@ -417,7 +419,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Airbnb](https://hackerone.com/airbnb) | Bug bounty | open | 1.0 |
 | [Allegion](https://hackerone.com/allegion) | Non-bounty / VDP | open | 1.0 |
 | [Alvosec](https://hackerone.com/alvosec) | Bug bounty | paused | 1.0 |
-| [Anker](https://hackerone.com/anker) | Bug bounty | open | 1.0 |
 | [Arkose Labs](https://hackerone.com/arkose_labs) | Bug bounty | open | 1.0 |
 | [Aspen](https://hackerone.com/aspen) | Non-bounty / VDP | paused | 1.0 |
 | [AT&amp;T](https://hackerone.com/att) | Bug bounty | open | 1.0 |
@@ -643,7 +644,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | Program | Type | Submissions | Minimum Signal |
 |---|---|---|---:|
 | [Airtable](https://hackerone.com/airtable) | Bug bounty | open | 5.0 |
-| [Brave Software](https://hackerone.com/brave) | Bug bounty | paused | 5.0 |
 | [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) | Bug bounty | open | 5.0 |
 | [Vodafone](https://hackerone.com/vodafone) | Non-bounty / VDP | open | 5.0 |
 
@@ -658,6 +658,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 
 | Program | Type | Submissions | Minimum Signal |
 |---|---|---|---:|
+| [Brave Software](https://hackerone.com/brave) | Bug bounty | paused | 7.0 |
 | [Slack](https://hackerone.com/slack) | Bug bounty | paused | 7.0 |
 
 ## Unknown
@@ -665,7 +666,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | Program | Type | Submissions | Minimum Signal |
 |---|---|---|---:|
 | [AIG](https://hackerone.com/aig) | Non-bounty / VDP | open | — |
-| [Amazon Vulnerability Research Program](https://hackerone.com/amazonvrp) | Bug bounty | open | — |
 | [Anthropic](https://hackerone.com/anthropic) | Bug bounty | open | — |
 | [Anthropic Model Safety](https://hackerone.com/anthropic-model-safety) | Non-bounty / VDP | open | — |
 | [AWS VDP](https://hackerone.com/aws_vdp) | Non-bounty / VDP | open | — |

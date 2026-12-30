@@ -31,7 +31,9 @@ Alibaba VDP,alibaba_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com
 Alohi,alohi,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/alohi
 ALSCO,alsco,Bug bounty,open,Required,0.0,https://hackerone.com/alsco
 Alshaya,alshaya,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/alshaya
+Amazon Vulnerability Research Program,amazonvrp,Bug bounty,open,Required,0.0,https://hackerone.com/amazonvrp
 Amitree Inc,amitree_inc,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/amitree_inc
+Anker,anker,Bug bounty,open,Required,0.0,https://hackerone.com/anker
 Anywhere Real Estate,anywhererealestate,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/anywhererealestate
 AODocs,aodocs,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/aodocs
 Aon,aon,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/aon
@@ -367,7 +369,6 @@ Agoric,agoric,Bug bounty,paused,Required,1.0,https://hackerone.com/agoric
 Airbnb,airbnb,Bug bounty,open,Required,1.0,https://hackerone.com/airbnb
 Allegion,allegion,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/allegion
 Alvosec,alvosec,Bug bounty,paused,Required,1.0,https://hackerone.com/alvosec
-Anker,anker,Bug bounty,open,Required,1.0,https://hackerone.com/anker
 Arkose Labs,arkose_labs,Bug bounty,open,Required,1.0,https://hackerone.com/arkose_labs
 Aspen,aspen,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/aspen
 AT&T,att,Bug bounty,open,Required,1.0,https://hackerone.com/att
@@ -558,14 +559,13 @@ Banco Plata,banco_plata,Bug bounty,open,Required,4.0,https://hackerone.com/banco
 Northern.tech,northerntechhq,Bug bounty,paused,Required,4.0,https://hackerone.com/northerntechhq
 Wickr,wickr,Bug bounty,open,Required,4.0,https://hackerone.com/wickr
 Airtable,airtable,Bug bounty,open,Required,5.0,https://hackerone.com/airtable
-Brave Software,brave,Bug bounty,paused,Required,5.0,https://hackerone.com/brave
 Superhuman (formerly Grammarly),superhuman,Bug bounty,open,Required,5.0,https://hackerone.com/superhuman
 Vodafone,vodafone,Non-bounty / VDP,open,Required,5.0,https://hackerone.com/vodafone
 Dynatrace,dynatrace,Bug bounty,paused,Required,6.0,https://hackerone.com/dynatrace
 MongoDB,mongodb,Bug bounty,open,Required,6.0,https://hackerone.com/mongodb
+Brave Software,brave,Bug bounty,paused,Required,7.0,https://hackerone.com/brave
 Slack,slack,Bug bounty,paused,Required,7.0,https://hackerone.com/slack
 AIG,aig,Non-bounty / VDP,open,Unknown,,https://hackerone.com/aig
-Amazon Vulnerability Research Program,amazonvrp,Bug bounty,open,Unknown,,https://hackerone.com/amazonvrp
 Anthropic,anthropic,Bug bounty,open,Unknown,,https://hackerone.com/anthropic
 Anthropic Model Safety,anthropic-model-safety,Non-bounty / VDP,open,Unknown,,https://hackerone.com/anthropic-model-safety
 AWS VDP,aws_vdp,Non-bounty / VDP,open,Unknown,,https://hackerone.com/aws_vdp
