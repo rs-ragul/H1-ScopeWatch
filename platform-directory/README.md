@@ -1,6 +1,6 @@
 # Multi-platform program directory
 
-Last checked: **2026-12-30 13:23 UTC**
+Last checked: **2026-12-30 16:44 UTC**
 
 Accessible programs: **543**
 
@@ -536,7 +536,7 @@ Only programs returned by your authenticated researcher APIs are listed; this is
 | Intigriti | [Newpharma](https://app.intigriti.com/researcher/programs/newpharma) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [Nexuzhealth](https://app.intigriti.com/researcher/programs/nexuzhealth) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
 | Intigriti | [Ninja Kiwi Games Bug Bounty program](https://app.intigriti.com/researcher/programs/ninjakiwigames) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
-| Intigriti | [NVIDIA Public Bug Bounty](https://app.intigriti.com/researcher/programs/nvidiapublicbugbounty) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
+| Intigriti | [NVIDIA Public Bug Bounty](https://app.intigriti.com/researcher/programs/nvidiapublicbugbounty) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [Online enrollment for students Bug Bounty Program](https://app.intigriti.com/researcher/programs/onlineinschrijvingenbetalingstoepassing) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [Port of Antwerp-Bruges](https://app.intigriti.com/researcher/programs/portofantwerp) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [RAMPF Bug Bounty](https://app.intigriti.com/researcher/programs/rampfbugbounty) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
