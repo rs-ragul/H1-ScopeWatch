@@ -90,5 +90,24 @@ class MultiPlatformTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             watch.stable_scope({'in_scope': [], 'out_of_scope': []})
 
+    def test_intigriti_forbidden_detail_is_remembered_and_not_retried(self):
+        calls = []
+        def fake_get(base, path, headers=None, params=None):
+            calls.append(path)
+            if path == '/v1/programs': return {'records':[{'id':'p1','handle':'demo','name':'Demo'}], 'max_count':1}
+            if path == '/v1/programs/activities': return {'records':[], 'max_count':0}
+            if path == '/v1/programs/p1': raise RuntimeError('HTTP 403 at /v1/programs/p1')
+            raise AssertionError(path)
+        state = {'platforms':{}}
+        with patch('multi_platform_watch.get_json', side_effect=fake_get), patch('multi_platform_watch.state_save'), patch('multi_platform_watch.send'):
+            rows, errors, alerts = watch.run_intigriti(state, 'token')
+            self.assertEqual(errors, 0)
+            self.assertEqual(alerts, 0)
+            self.assertEqual(state['platforms']['intigriti']['p1']['detail'], 'forbidden')
+            calls.clear()
+            rows, errors, alerts = watch.run_intigriti(state, 'token')
+        self.assertEqual(errors, 0)
+        self.assertNotIn('/v1/programs/p1', calls)
+
 if __name__ == "__main__":
     unittest.main()
