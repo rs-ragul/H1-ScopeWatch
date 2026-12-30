@@ -1,4 +1,4 @@
-name: Multi-platform ScopeWatch
+name: ScopeSentinel — Multi-platform Monitor
 on:
   push:
     branches: [main]
