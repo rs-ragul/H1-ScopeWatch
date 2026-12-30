@@ -1,4 +1,4 @@
-name: H1 ScopeWatch
+name: HackerOne ScopeWatch (Legacy)
 on:
   workflow_dispatch:
     inputs:
