@@ -49,5 +49,15 @@ jobs:
           if [ -d platform-directory ]; then git add platform-directory/; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Update multi-platform scope state and directory'
-            git push origin HEAD:main
+            git fetch origin main
+            git rebase origin/main
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then exit 0; fi
+              echo "Push raced with another workflow; rebasing and retrying ($attempt/3)."
+              git fetch origin main
+              git rebase origin/main
+              sleep $((attempt * 3))
+            done
+            echo "::error::Could not publish multi-platform state after 3 retries."
+            exit 1
           fi
