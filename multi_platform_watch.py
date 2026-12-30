@@ -247,30 +247,38 @@ def run_intigriti(state, token):
         meta = {z: a.get(z) for z in ('handle','name','following','min_bounty','max_bounty','confidentiality_level','status','type','industry')}
         old = store.get(k); old = old if isinstance(old, dict) else None
         meta_hash = fp(meta)
-        check = old is None or old.get('meta') != meta_hash or k in changed
-        detail = old.get('detail') if old else None; ok = not check
+        # Once a detail endpoint returns 403, retain list-level metadata and stop
+        # retrying an endpoint the token is not permitted to access.
+        detail_forbidden = bool(old and old.get('detail') == 'forbidden')
+        check = old is None or old.get('meta') != meta_hash or (k in changed and not detail_forbidden)
+        detail = old.get('detail') if old else None; detail_ok = not check
         if check:
-            try: detail = fp(get_json(INTI, '/v1/programs/' + quote(k, safe=''), h)); ok = True
+            try:
+                detail = fp(get_json(INTI, '/v1/programs/' + quote(k, safe=''), h)); detail_ok = True
             except (RuntimeError, ValueError, TypeError, KeyError) as exc:
-                errors += 1
-                detail_msg = str(exc) if isinstance(exc, RuntimeError) and str(exc).startswith('HTTP ') else type(exc).__name__
-                print('::warning::Intigriti program detail failed for ' + quote(str(slug), safe='') + ' (' + detail_msg + ').', flush=True)
+                message = str(exc) if isinstance(exc, RuntimeError) else type(exc).__name__
+                if message.startswith('HTTP 403 '):
+                    detail = 'forbidden'; detail_ok = True
+                    print('::notice::Intigriti detail endpoint denied for ' + quote(str(slug), safe='') + '; tracking list metadata only.', flush=True)
+                else:
+                    errors += 1
+                    print('::warning::Intigriti program detail failed for ' + quote(str(slug), safe='') + ' (' + (message if message.startswith('HTTP ') else type(exc).__name__) + ').', flush=True)
         link = url_for('Intigriti', slug)
-        type_value = a.get('type', '')
-        status_value = a.get('status', '')
+        type_value = a.get('type', ''); status_value = a.get('status', '')
         if isinstance(type_value, dict): type_value = type_value.get('value', type_value.get('id', ''))
         if isinstance(status_value, dict): status_value = status_value.get('value', status_value.get('id', ''))
         rows.append({'platform':'Intigriti','program':name,'slug':str(slug),'type':type_value,'status':status_value,'cost':'','requirement':'Check program bounty tiers and rules of engagement','url':link})
-        if old and old.get('detail') is not None and ok and (old.get('meta') != meta_hash or old.get('detail') != detail):
+        meta_changed = bool(old and old.get('meta') not in (None, meta_hash))
+        detail_changed = bool(old and detail_ok and old.get('detail') not in (None, 'forbidden') and detail not in (None, 'forbidden') and old.get('detail') != detail)
+        if meta_changed or detail_changed:
             send('Intigriti', name, link, ['PROGRAM SCOPE / RULES / DETAILS CHANGED']); alerts += 1
-        elif not old and initialized and ok:
+        elif old is None and initialized:
             send('Intigriti', name, link, ['NEW PROGRAM AVAILABLE']); alerts += 1
-        if ok: store[k] = {'meta':meta_hash,'detail':detail}
+        if detail_ok: store[k] = {'meta':meta_hash,'detail':detail}
         elif old is None: store[k] = {'meta':None,'detail':None}
         state_save(state)
     store['_initialized'] = True; state_save(state)
     return rows, errors, alerts
-
 def write_directory(rows):
     OUT.mkdir(parents=True,exist_ok=True); fields=["platform","program","slug","type","status","cost","requirement","url"]
     rows.sort(key=lambda r:(r["platform"],r["cost"] if isinstance(r["cost"],int) else 10**9,str(r["program"]).casefold()))
