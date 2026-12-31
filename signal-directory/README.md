@@ -1,6 +1,6 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-30 08:32 UTC**
+Last checked: **2026-12-31 08:35 UTC**
 
 Public programs listed: **590** · Public candidates: 590 · Detail request failures: 0
 
@@ -16,8 +16,8 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 |---|---:|
 | No requirement | 5 |
 | -1.0 | 14 |
-| 0.0 | 342 |
-| 1.0 | 168 |
+| 0.0 | 341 |
+| 1.0 | 169 |
 | 1.5 | 1 |
 | 2.0 | 10 |
 | 2.5 | 2 |
@@ -78,7 +78,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Alshaya](https://hackerone.com/alshaya) | Non-bounty / VDP | open | 0.0 |
 | [Amazon Vulnerability Research Program](https://hackerone.com/amazonvrp) | Bug bounty | open | 0.0 |
 | [Amitree Inc](https://hackerone.com/amitree_inc) | Non-bounty / VDP | paused | 0.0 |
-| [Anker](https://hackerone.com/anker) | Bug bounty | open | 0.0 |
 | [Anywhere Real Estate](https://hackerone.com/anywhererealestate) | Non-bounty / VDP | open | 0.0 |
 | [AODocs](https://hackerone.com/aodocs) | Non-bounty / VDP | paused | 0.0 |
 | [Aon](https://hackerone.com/aon) | Non-bounty / VDP | open | 0.0 |
@@ -200,7 +199,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Hertz VDP](https://hackerone.com/hertz) | Non-bounty / VDP | open | 0.0 |
 | [Hotmart (VDP)](https://hackerone.com/hotmartvdp) | Non-bounty / VDP | open | 0.0 |
 | [HPE VDP](https://hackerone.com/hpe_vdp) | Non-bounty / VDP | open | 0.0 |
-| [HubSpot](https://hackerone.com/hubspot) | Bug bounty | open | 0.0 |
+| [HubSpot](https://hackerone.com/hubspot) | Bug bounty | paused | 0.0 |
 | [Hud App](https://hackerone.com/hudapp) | Non-bounty / VDP | paused | 0.0 |
 | [Hy-Vee](https://hackerone.com/hy-vee) | Non-bounty / VDP | open | 0.0 |
 | [Hyland Software](https://hackerone.com/hyland_software) | Non-bounty / VDP | open | 0.0 |
@@ -247,7 +246,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [LY Corporation](https://hackerone.com/line) | Bug bounty | paused | 0.0 |
 | [M&amp;T Bank Vulnerability Disclosure](https://hackerone.com/mtb) | Non-bounty / VDP | open | 0.0 |
 | [Mailtime Technology Inc.](https://hackerone.com/mailtime_technology_inc) | Non-bounty / VDP | paused | 0.0 |
-| [MariaDB](https://hackerone.com/mariadb) | Non-bounty / VDP | paused | 0.0 |
+| [MariaDB](https://hackerone.com/mariadb) | Non-bounty / VDP | open | 0.0 |
 | [Mars](https://hackerone.com/mars) | Non-bounty / VDP | open | 0.0 |
 | [McGraw Hill](https://hackerone.com/mcgrawhill) | Non-bounty / VDP | open | 0.0 |
 | [MCUboot](https://hackerone.com/mcuboot) | Non-bounty / VDP | paused | 0.0 |
@@ -419,6 +418,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Airbnb](https://hackerone.com/airbnb) | Bug bounty | open | 1.0 |
 | [Allegion](https://hackerone.com/allegion) | Non-bounty / VDP | open | 1.0 |
 | [Alvosec](https://hackerone.com/alvosec) | Bug bounty | paused | 1.0 |
+| [Anker](https://hackerone.com/anker) | Bug bounty | open | 1.0 |
 | [Arkose Labs](https://hackerone.com/arkose_labs) | Bug bounty | open | 1.0 |
 | [Aspen](https://hackerone.com/aspen) | Non-bounty / VDP | paused | 1.0 |
 | [AT&amp;T](https://hackerone.com/att) | Bug bounty | open | 1.0 |

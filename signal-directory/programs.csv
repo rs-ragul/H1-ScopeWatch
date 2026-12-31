@@ -33,7 +33,6 @@ ALSCO,alsco,Bug bounty,open,Required,0.0,https://hackerone.com/alsco
 Alshaya,alshaya,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/alshaya
 Amazon Vulnerability Research Program,amazonvrp,Bug bounty,open,Required,0.0,https://hackerone.com/amazonvrp
 Amitree Inc,amitree_inc,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/amitree_inc
-Anker,anker,Bug bounty,open,Required,0.0,https://hackerone.com/anker
 Anywhere Real Estate,anywhererealestate,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/anywhererealestate
 AODocs,aodocs,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/aodocs
 Aon,aon,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/aon
@@ -155,7 +154,7 @@ Hemi VDP,hemi_labs_vdp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.co
 Hertz VDP,hertz,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hertz
 Hotmart (VDP),hotmartvdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hotmartvdp
 HPE VDP,hpe_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hpe_vdp
-HubSpot,hubspot,Bug bounty,open,Required,0.0,https://hackerone.com/hubspot
+HubSpot,hubspot,Bug bounty,paused,Required,0.0,https://hackerone.com/hubspot
 Hud App,hudapp,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/hudapp
 Hy-Vee,hy-vee,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hy-vee
 Hyland Software,hyland_software,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/hyland_software
@@ -202,7 +201,7 @@ Luminor,luminor,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/luminor
 LY Corporation,line,Bug bounty,paused,Required,0.0,https://hackerone.com/line
 M&T Bank Vulnerability Disclosure,mtb,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mtb
 Mailtime Technology Inc.,mailtime_technology_inc,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/mailtime_technology_inc
-MariaDB,mariadb,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/mariadb
+MariaDB,mariadb,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mariadb
 Mars,mars,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mars
 McGraw Hill,mcgrawhill,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/mcgrawhill
 MCUboot,mcuboot,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/mcuboot
@@ -369,6 +368,7 @@ Agoric,agoric,Bug bounty,paused,Required,1.0,https://hackerone.com/agoric
 Airbnb,airbnb,Bug bounty,open,Required,1.0,https://hackerone.com/airbnb
 Allegion,allegion,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/allegion
 Alvosec,alvosec,Bug bounty,paused,Required,1.0,https://hackerone.com/alvosec
+Anker,anker,Bug bounty,open,Required,1.0,https://hackerone.com/anker
 Arkose Labs,arkose_labs,Bug bounty,open,Required,1.0,https://hackerone.com/arkose_labs
 Aspen,aspen,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/aspen
 AT&T,att,Bug bounty,open,Required,1.0,https://hackerone.com/att
