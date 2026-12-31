@@ -1,6 +1,6 @@
 # Multi-platform program directory
 
-Last checked: **2026-12-31 11:07 UTC**
+Last checked: **2026-12-31 18:56 UTC**
 
 Accessible programs: **543**
 
@@ -517,7 +517,7 @@ Only programs returned by your authenticated researcher APIs are listed; this is
 | Intigriti | [Capture Our Flag](https://app.intigriti.com/researcher/programs/captureourflag) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [Coveo VDP](https://app.intigriti.com/researcher/programs/coveovulnerabilitydisclosureprogram) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [Cyber Security Coalition](https://app.intigriti.com/researcher/programs/cybersecuritycoalition) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
-| Intigriti | [De Volkskrant](https://app.intigriti.com/researcher/programs/devolkskrant) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
+| Intigriti | [De Volkskrant](https://app.intigriti.com/researcher/programs/devolkskrant) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [DHL Group Vulnerability Disclosure Program](https://app.intigriti.com/researcher/programs/dhlvdp) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [Doccle Bug Bounty program](https://app.intigriti.com/researcher/programs/doccle) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [Donorbox Vulnerability Disclosure Project](https://app.intigriti.com/researcher/programs/donorboxvdp) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
@@ -550,7 +550,7 @@ Only programs returned by your authenticated researcher APIs are listed; this is
 | Intigriti | [Superdrug](https://app.intigriti.com/researcher/programs/superdrug) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [The Coca-Cola Company Vulnerability Disclosure Program](https://app.intigriti.com/researcher/programs/coca-cola) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [The Telegraph VDP](https://app.intigriti.com/researcher/programs/thetelegraphvdp) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
-| Intigriti | [Tomorrowland](https://app.intigriti.com/researcher/programs/tomorrowland) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
+| Intigriti | [Tomorrowland](https://app.intigriti.com/researcher/programs/tomorrowland) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
 | Intigriti | [Torfs](https://app.intigriti.com/researcher/programs/torfs) | Bug Bounty | Open | Check program bounty tiers and rules of engagement |
 | Intigriti | [Uphold](https://app.intigriti.com/researcher/programs/upholdcom) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
 | Intigriti | [UZ Leuven](https://app.intigriti.com/researcher/programs/uzleuven) | Bug Bounty | Suspended | Check program bounty tiers and rules of engagement |
