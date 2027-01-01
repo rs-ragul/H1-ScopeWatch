@@ -177,7 +177,6 @@ JamieWeb,jamieweb,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/jam
 JetBlue,jetblue,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/jetblue
 JNJ Mobile,jnj_mobile,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/jnj_mobile
 John Deere,john-deere,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/john-deere
-Judge.me ,judgeme,Bug bounty,open,Required,0.0,https://hackerone.com/judgeme
 Kartpay,kartpay,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/kartpay
 Kaseya,kaseya,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/kaseya
 KAYAK,kayak,Bug bounty,open,Required,0.0,https://hackerone.com/kayak
@@ -432,6 +431,7 @@ Instacart,instacart,Bug bounty,open,Required,1.0,https://hackerone.com/instacart
 "Invision Power Services, Inc.",ips,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/ips
 IRCCloud,irccloud,Bug bounty,paused,Required,1.0,https://hackerone.com/irccloud
 Itaú Unibanco,itau_unibanco,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/itau_unibanco
+Judge.me ,judgeme,Bug bounty,open,Required,1.0,https://hackerone.com/judgeme
 Kiwi.com,kiwicom,Bug bounty,open,Required,1.0,https://hackerone.com/kiwicom
 KIWI.KI GmbH,kiwi-ki,Bug bounty,paused,Required,1.0,https://hackerone.com/kiwi-ki
 KOHO,koho,Bug bounty,open,Required,1.0,https://hackerone.com/koho
@@ -475,7 +475,7 @@ PlayStation,playstation,Bug bounty,open,Required,1.0,https://hackerone.com/plays
 Playtika,playtika,Bug bounty,open,Required,1.0,https://hackerone.com/playtika
 PornBox,pornbox,Bug bounty,open,Required,1.0,https://hackerone.com/pornbox
 Privy (Bounty),privy-bbp,Bug bounty,open,Required,1.0,https://hackerone.com/privy-bbp
-Publitas,publitas,Non-bounty / VDP,paused,Required,1.0,https://hackerone.com/publitas
+Publitas,publitas,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/publitas
 Quora,quora,Bug bounty,open,Required,1.0,https://hackerone.com/quora
 Reddit,reddit,Bug bounty,paused,Required,1.0,https://hackerone.com/reddit
 Redis VDP,redis-vdp,Non-bounty / VDP,open,Required,1.0,https://hackerone.com/redis-vdp
@@ -547,7 +547,6 @@ Arc,arc-bbp,Bug bounty,open,Required,3.0,https://hackerone.com/arc-bbp
 "Braze, Inc.",braze_inc,Bug bounty,open,Required,3.0,https://hackerone.com/braze_inc
 Evernote,evernote,Bug bounty,open,Required,3.0,https://hackerone.com/evernote
 Files.com,files,Bug bounty,open,Required,3.0,https://hackerone.com/files
-GitHub,github,Bug bounty,open,Required,3.0,https://hackerone.com/github
 Live Nation,live_nation,Bug bounty,open,Required,3.0,https://hackerone.com/live_nation
 Tools for Humanity,toolsforhumanity,Bug bounty,open,Required,3.0,https://hackerone.com/toolsforhumanity
 Vimeo,vimeo,Bug bounty,open,Required,3.0,https://hackerone.com/vimeo
@@ -573,6 +572,7 @@ Beiersdorf,beiersdorf,Non-bounty / VDP,open,Unknown,,https://hackerone.com/beier
 Cornershop,cornershop,Bug bounty,paused,Unknown,,https://hackerone.com/cornershop
 d-you App & German EUDI Wallet Ecosystem,common_codes,Bug bounty,open,Unknown,,https://hackerone.com/common_codes
 FantasyTote,fantasytote,Non-bounty / VDP,paused,Unknown,,https://hackerone.com/fantasytote
+GitHub,github,Bug bounty,open,Unknown,,https://hackerone.com/github
 Henkel,henkel_vdp,Non-bounty / VDP,open,Unknown,,https://hackerone.com/henkel_vdp
 hostinger ,hostinger,Bug bounty,open,Unknown,,https://hackerone.com/hostinger
 IBM,ibm,Non-bounty / VDP,open,Unknown,,https://hackerone.com/ibm

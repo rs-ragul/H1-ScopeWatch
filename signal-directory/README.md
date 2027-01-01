@@ -1,6 +1,6 @@
 # HackerOne public program Signal directory
 
-Last checked: **2026-12-31 08:35 UTC**
+Last checked: **2027-01-01 08:55 UTC**
 
 Public programs listed: **590** · Public candidates: 590 · Detail request failures: 0
 
@@ -16,18 +16,18 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 |---|---:|
 | No requirement | 5 |
 | -1.0 | 14 |
-| 0.0 | 341 |
-| 1.0 | 169 |
+| 0.0 | 340 |
+| 1.0 | 170 |
 | 1.5 | 1 |
 | 2.0 | 10 |
 | 2.5 | 2 |
-| 3.0 | 11 |
+| 3.0 | 10 |
 | 3.2 | 1 |
 | 4.0 | 5 |
 | 5.0 | 3 |
 | 6.0 | 2 |
 | 7.0 | 2 |
-| Unknown / unavailable | 24 |
+| Unknown / unavailable | 25 |
 
 
 ## No requirement
@@ -222,7 +222,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [JetBlue](https://hackerone.com/jetblue) | Non-bounty / VDP | open | 0.0 |
 | [JNJ Mobile](https://hackerone.com/jnj_mobile) | Non-bounty / VDP | paused | 0.0 |
 | [John Deere](https://hackerone.com/john-deere) | Non-bounty / VDP | open | 0.0 |
-| [Judge.me](https://hackerone.com/judgeme) | Bug bounty | open | 0.0 |
 | [Kartpay](https://hackerone.com/kartpay) | Non-bounty / VDP | paused | 0.0 |
 | [Kaseya](https://hackerone.com/kaseya) | Non-bounty / VDP | open | 0.0 |
 | [KAYAK](https://hackerone.com/kayak) | Bug bounty | open | 0.0 |
@@ -482,6 +481,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Invision Power Services, Inc.](https://hackerone.com/ips) | Non-bounty / VDP | open | 1.0 |
 | [IRCCloud](https://hackerone.com/irccloud) | Bug bounty | paused | 1.0 |
 | [Itaú Unibanco](https://hackerone.com/itau_unibanco) | Non-bounty / VDP | paused | 1.0 |
+| [Judge.me](https://hackerone.com/judgeme) | Bug bounty | open | 1.0 |
 | [Kiwi.com](https://hackerone.com/kiwicom) | Bug bounty | open | 1.0 |
 | [KIWI.KI GmbH](https://hackerone.com/kiwi-ki) | Bug bounty | paused | 1.0 |
 | [KOHO](https://hackerone.com/koho) | Bug bounty | open | 1.0 |
@@ -525,7 +525,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Playtika](https://hackerone.com/playtika) | Bug bounty | open | 1.0 |
 | [PornBox](https://hackerone.com/pornbox) | Bug bounty | open | 1.0 |
 | [Privy (Bounty)](https://hackerone.com/privy-bbp) | Bug bounty | open | 1.0 |
-| [Publitas](https://hackerone.com/publitas) | Non-bounty / VDP | paused | 1.0 |
+| [Publitas](https://hackerone.com/publitas) | Non-bounty / VDP | open | 1.0 |
 | [Quora](https://hackerone.com/quora) | Bug bounty | open | 1.0 |
 | [Reddit](https://hackerone.com/reddit) | Bug bounty | paused | 1.0 |
 | [Redis VDP](https://hackerone.com/redis-vdp) | Non-bounty / VDP | open | 1.0 |
@@ -617,7 +617,6 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Braze, Inc.](https://hackerone.com/braze_inc) | Bug bounty | open | 3.0 |
 | [Evernote](https://hackerone.com/evernote) | Bug bounty | open | 3.0 |
 | [Files.com](https://hackerone.com/files) | Bug bounty | open | 3.0 |
-| [GitHub](https://hackerone.com/github) | Bug bounty | open | 3.0 |
 | [Live Nation](https://hackerone.com/live_nation) | Bug bounty | open | 3.0 |
 | [Tools for Humanity](https://hackerone.com/toolsforhumanity) | Bug bounty | open | 3.0 |
 | [Vimeo](https://hackerone.com/vimeo) | Bug bounty | open | 3.0 |
@@ -673,6 +672,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Cornershop](https://hackerone.com/cornershop) | Bug bounty | paused | — |
 | [d-you App &amp; German EUDI Wallet Ecosystem](https://hackerone.com/common_codes) | Bug bounty | open | — |
 | [FantasyTote](https://hackerone.com/fantasytote) | Non-bounty / VDP | paused | — |
+| [GitHub](https://hackerone.com/github) | Bug bounty | open | — |
 | [Henkel](https://hackerone.com/henkel_vdp) | Non-bounty / VDP | open | — |
 | [hostinger](https://hackerone.com/hostinger) | Bug bounty | open | — |
 | [IBM](https://hackerone.com/ibm) | Non-bounty / VDP | open | — |
