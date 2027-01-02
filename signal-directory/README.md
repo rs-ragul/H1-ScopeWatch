@@ -1,6 +1,6 @@
 # HackerOne public program Signal directory
 
-Last checked: **2027-01-01 08:55 UTC**
+Last checked: **2027-01-02 08:22 UTC**
 
 Public programs listed: **590** · Public candidates: 590 · Detail request failures: 0
 
@@ -71,7 +71,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Adevinta](https://hackerone.com/adevinta_vdp) | Non-bounty / VDP | open | 0.0 |
 | [Aeromexico VDP](https://hackerone.com/aeromexico_vdp) | Non-bounty / VDP | open | 0.0 |
 | [Aiven Ltd](https://hackerone.com/aiven_ltd) | Bug bounty | paused | 0.0 |
-| [Algolia](https://hackerone.com/algolia) | Bug bounty | paused | 0.0 |
+| [Algolia](https://hackerone.com/algolia) | Bug bounty | open | 0.0 |
 | [Alibaba VDP](https://hackerone.com/alibaba_vdp) | Non-bounty / VDP | open | 0.0 |
 | [Alohi](https://hackerone.com/alohi) | Non-bounty / VDP | open | 0.0 |
 | [ALSCO](https://hackerone.com/alsco) | Bug bounty | open | 0.0 |
@@ -346,7 +346,7 @@ Signal is only one submission prerequisite. Confirm current scope and program ru
 | [Spell](https://hackerone.com/spell) | Non-bounty / VDP | paused | 0.0 |
 | [Staging.every.org](https://hackerone.com/stagingdoteverydotorg) | Non-bounty / VDP | open | 0.0 |
 | [Standard Notes](https://hackerone.com/standard_notes) | Non-bounty / VDP | paused | 0.0 |
-| [Streak](https://hackerone.com/streak_com) | Non-bounty / VDP | open | 0.0 |
+| [Streak](https://hackerone.com/streak_com) | Non-bounty / VDP | paused | 0.0 |
 | [Stripchat](https://hackerone.com/stripchat) | Bug bounty | open | 0.0 |
 | [Stripo Inc](https://hackerone.com/stripo) | Non-bounty / VDP | open | 0.0 |
 | [Sweatco Ltd](https://hackerone.com/sweatco_ltd) | Non-bounty / VDP | paused | 0.0 |

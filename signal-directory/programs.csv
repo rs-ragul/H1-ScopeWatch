@@ -26,7 +26,7 @@ ABN AMRO Bank VDP,abn_amro_vdp,Non-bounty / VDP,open,Required,0.0,https://hacker
 Adevinta,adevinta_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/adevinta_vdp
 Aeromexico VDP,aeromexico_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/aeromexico_vdp
 Aiven Ltd,aiven_ltd,Bug bounty,paused,Required,0.0,https://hackerone.com/aiven_ltd
-Algolia,algolia,Bug bounty,paused,Required,0.0,https://hackerone.com/algolia
+Algolia,algolia,Bug bounty,open,Required,0.0,https://hackerone.com/algolia
 Alibaba VDP,alibaba_vdp,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/alibaba_vdp
 Alohi,alohi,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/alohi
 ALSCO,alsco,Bug bounty,open,Required,0.0,https://hackerone.com/alsco
@@ -301,7 +301,7 @@ Sorare,sorare,Bug bounty,open,Required,0.0,https://hackerone.com/sorare
 Spell,spell,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/spell
 Staging.every.org,stagingdoteverydotorg,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/stagingdoteverydotorg
 Standard Notes,standard_notes,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/standard_notes
-Streak,streak_com,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/streak_com
+Streak,streak_com,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/streak_com
 Stripchat,stripchat,Bug bounty,open,Required,0.0,https://hackerone.com/stripchat
 Stripo Inc,stripo,Non-bounty / VDP,open,Required,0.0,https://hackerone.com/stripo
 Sweatco Ltd,sweatco_ltd,Non-bounty / VDP,paused,Required,0.0,https://hackerone.com/sweatco_ltd
